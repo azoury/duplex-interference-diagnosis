@@ -1,0 +1,50 @@
+[
+  {
+    "reader": "6930",
+    "utterance": "6930-75918-0006",
+    "file": "assets/read_speech/6930-75918-0006.flac",
+    "archive_path": "LibriSpeech/test-clean/6930/75918/6930-75918-0006.flac",
+    "source": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+    "seconds": 5.85,
+    "sample_rate": 16000,
+    "sha256": "4bed112ebfdba58ec061abd3fe013f89946863e9c51e8a83b50a5eb7afb9ce65",
+    "license": "CC BY 4.0",
+    "role": "supplementary non-target interference only"
+  },
+  {
+    "reader": "1320",
+    "utterance": "1320-122617-0003",
+    "file": "assets/read_speech/1320-122617-0003.flac",
+    "archive_path": "LibriSpeech/test-clean/1320/122617/1320-122617-0003.flac",
+    "source": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+    "seconds": 6.285,
+    "sample_rate": 16000,
+    "sha256": "bbe9ef85bbe228c73a414f064c9bd992c94135d73f9900b33104ad93c07d0594",
+    "license": "CC BY 4.0",
+    "role": "supplementary non-target interference only"
+  },
+  {
+    "reader": "5639",
+    "utterance": "5639-40744-0032",
+    "file": "assets/read_speech/5639-40744-0032.flac",
+    "archive_path": "LibriSpeech/test-clean/5639/40744/5639-40744-0032.flac",
+    "source": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+    "seconds": 17.43,
+    "sample_rate": 16000,
+    "sha256": "ecba1c65406f3d2fdfe383a22385dfe19cc117b71b126817f5e20df791f22a50",
+    "license": "CC BY 4.0",
+    "role": "supplementary non-target interference only"
+  },
+  {
+    "reader": "260",
+    "utterance": "260-123440-0004",
+    "file": "assets/read_speech/260-123440-0004.flac",
+    "archive_path": "LibriSpeech/test-clean/260/123440/260-123440-0004.flac",
+    "source": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+    "seconds": 12.02,
+    "sample_rate": 16000,
+    "sha256": "288d22f60ab2527ac2e4035a16c9095438c71deed8becde769d91a964234d139",
+    "license": "CC BY 4.0",
+    "role": "supplementary non-target interference only"
+  }
+]

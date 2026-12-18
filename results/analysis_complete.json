@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-12-18T06:15:48Z",
+  "files": [
+    "summary.json",
+    "paired_comparisons.json",
+    "by_condition.json",
+    "runtime.json",
+    "inventory.json",
+    "reference_swaps.json"
+  ]
+}

@@ -1,2 +1,85 @@
-# duplex-interference-diagnosis
-Reproducible competing-speech interface diagnostics for a modular full-duplex voice controller: English course paper, code, and experimental evidence.
+# Competing-Speech Interface Diagnosis
+
+Research coursework by **Liuxu Zhou (Beijing University of Posts and
+Telecommunications)**. English paper uses the instructor's CVPR 2026 author kit.
+Repository: https://github.com/azoury/duplex-interference-diagnosis
+
+The browsable tree contains code, paper sources, and summaries. The archive
+`duplex_interference_diagnosis_code.zip` contains all per-chunk/per-episode
+evidence and the text/helper ARIS workflow snapshot. Downloaded pretrained weights
+are not redistributed. The separate full input-audio evidence archive is supplied
+with the coursework; input waveforms can also be regenerated with the scripts.
+This project is a controlled diagnostic experiment, not a newly trained end-to-end
+spoken-dialogue model or a reproduction of IRAF, SID, or HiThink Turn.
+
+## Experiment
+
+Actual Piper TTS waveforms are mixed at controlled signal-to-interferer ratios.
+Vosk performs incremental ASR; a pretrained WeSpeaker ResNet34 ONNX encoder
+matches a separately registered target voice. The controller compares VAD,
+speaker-only, lexical and held-out-template-trained TF-IDF logistic policies.
+Content-interface substitutions and privileged action ceilings are diagnostic
+conditions. Playback uses a fixed committed-tail timing model, not a sound card.
+
+The current implementation does not include Moshi inference, an LLM-generated
+follow-up answer, human recordings, or human intent annotation. Target-slot
+recovery is an input-content audit, not proof of downstream task completion.
+
+## Reproduce
+
+Use Python 3.11. All inference uses CPU; no paid API is required.
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python scripts/fetch_assets.py
+.venv\Scripts\python experiment.py prepare
+.venv\Scripts\python experiment.py features
+.venv\Scripts\python experiment.py evaluate
+.venv\Scripts\python analyze.py
+.venv\Scripts\python scripts/fetch_read_speech.py
+.venv\Scripts\python scripts/run_external.py
+.venv\Scripts\python scripts/hangover_check.py
+.venv\Scripts\python scripts/timing_trace.py
+.venv\Scripts\python scripts/prepare_figures.py
+.venv\Scripts\python scripts/make_tables.py
+.venv\Scripts\python scripts/verify_experiment.py
+```
+
+On Linux substitute `.venv/bin/python`. Downloaded pretrained weights and
+generated large audio are excluded from Git; download URLs and checksums are
+recorded in `assets/manifest.json`. Corpus waveforms are regenerated from the
+script list with zero Piper synthesis noise. Minor platform/ONNX numeric
+differences can occur. Features are cached only when the waveform digest matches.
+Do not run `prepare --pilot` after a full extraction without restoring the full
+manifest; `--pilot` is a separate smoke-test subset.
+Audio digest checks do not bind a cache to changed model weights, configuration
+or extractor code. For any such change, regenerate features in a clean checkout;
+do not reuse this run's supplied feature observations.
+
+## Evidence and provenance
+
+- `data/scripts.json`, `data/episodes.json`: exact labels and generation parameters.
+- `results/features/`: per-chunk ASR, target scores and CPU runtime.
+- `results/episodes_results.json`: every evaluated controller condition.
+- `results/summary.json`, `paired_comparisons.json`: recomputable aggregates.
+- `literature/verified_metadata.json`: official arXiv bibliographic metadata.
+- `review-stage/`: actual fresh ARIS review records and response.
+- `.aris/runs/`: upstream ARIS resumable workflow state.
+- `vendor/downloads.json`: downloaded ARIS and CVPR archive provenance.
+
+ARIS was obtained from https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
+and its Codex workflows were applied to research selection, implementation,
+fresh review, evidence-to-claim assessment, writing and numerical audit. Same-family
+reviews are provisional and are not conference review scores. See `ARIS_REPORT.md`
+for the actual completed stages and any limitations. The packaged ARIS snapshot
+retains text and helper sources; it omits upstream demonstration media.
+
+## Scope and use
+
+No natural conversational generalisation is established by synthetic scripted
+tests. The supplied components have their own upstream licenses; weights are
+downloaded from original sources rather than redistributed. Piper source/runtime
+and individual voice models have distinct licensing; see saved model cards.
+
+The original analysis code is released under the MIT License (LICENSE).

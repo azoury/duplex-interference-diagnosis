@@ -1,0 +1,15 @@
+{
+  "seed": 20261218,
+  "sample_rate": 16000,
+  "update_seconds": 0.32,
+  "speaker_window_seconds": 1.2,
+  "default_buffer_ms": 80,
+  "stop_deadline_seconds": 1.5,
+  "thresholds": {
+    "speaker_threshold": 0.3,
+    "policy_threshold": 0.35,
+    "balanced_action": 0.7607142857142857
+  },
+  "execution": "virtual sample queue",
+  "oracle_release": "whole clause only after observed clause audio has ended"
+}

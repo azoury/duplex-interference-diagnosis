@@ -1,0 +1,48 @@
+After the main analysis exposed the content-retention gap, we added an
+exploratory timing intervention. It keeps the actual ASR hypotheses, speaker
+scores, policy, and thresholds fixed, allowing admitted-text updates for a
+horizon $h$ after the last trusted active window, accepting all cumulative ASR
+updates during that horizon even if the current window is inactive or fails
+speaker verification. We report every tested horizon
+($0$, $320$, $640$, and $1280$\,ms), without selecting a test-set winner. This is
+a causal, past-only update rule but a post-hoc experiment; it is not a
+preregistered new method claim.
+
+\begin{table*}[t]
+\centering\small
+\input{tables/hangover.tex}
+\caption{Exploratory admission hangover with the learned policy. Main synthetic
+test: 296 action episodes and 288 content audits; human-read check: 54 episodes.
+The zero-horizon row is the original speaker-admission interface. All horizons
+use identical ASR and speaker observations.}
+\label{tab:hangover}
+\end{table*}
+
+On the synthetic test, a 320-ms horizon restores slot recovery from 46.9\% to
+91.7\% while aggregate action accuracy remains 76.4\%. The paired content change is
+$+44.79$ percentage points with script-bootstrap interval $[35.76,53.82]$;
+129 additional target tags are retained. The longer horizons add no further
+synthetic slot recovery. The lexical policy has the same content change, but
+its 1280-ms horizon increases false stops from 25.0\% to 26.0\%.
+
+Figure~\ref{fig:trace} illustrates one recovered tag from saved observations.
+This timing-only comparison shows that target tags already present in the ASR
+trace can be retained at this admission interface without changing the recognizer.
+It can also retain competitor words and does not establish cleaner target
+transcripts or improved speaker separation. In the human-read check,
+320\,ms yields only $+1.85$ slot points with interval $[0,5.56]$ and reduces
+learned-policy action accuracy from 70.4\% to 66.7\%; longer horizons recover at
+most 18.5\% slots. Updates cannot recover target words missing from the ASR
+hypothesis. The contrast is consistent with a timing-interface bottleneck in the
+synthetic setting and additional recognition limitations under a different
+interference condition, while retaining the observed action regressions.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/timing_trace.pdf}
+\caption{A clean episode selected by the first lexicographic ID among recovered
+tags. The dotted line is target speech end. Raw ASR eventually contains the
+destination, but the immediate admission gate does not retain it; a 320-ms
+hangover does. The plotted presence traces have small vertical offsets for
+legibility. This is an illustrative case, not a population estimate.}
+\label{fig:trace}
+\end{figure}

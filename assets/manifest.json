@@ -1,0 +1,86 @@
+[
+  {
+    "url": "https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip",
+    "file": "assets/vosk.zip",
+    "bytes": 41205931,
+    "sha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx",
+    "file": "assets/piper/en_US-lessac-medium.onnx",
+    "bytes": 63201294,
+    "sha256": "5efe09e69902187827af646e1a6e9d269dee769f9877d17b16b1b46eeaaf019f"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json",
+    "file": "assets/piper/en_US-lessac-medium.onnx.json",
+    "bytes": 4885,
+    "sha256": "efe19c417bed055f2d69908248c6ba650fa135bc868b0e6abb3da181dab690a0"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/amy/medium/en_US-amy-medium.onnx",
+    "file": "assets/piper/en_US-amy-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "cf9ccdec59f05adee47173f6fb4d89e8b0c5f30c178748d2572fe4efd1d2724c"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/amy/medium/en_US-amy-medium.onnx.json",
+    "file": "assets/piper/en_US-amy-medium.onnx.json",
+    "bytes": 6289,
+    "sha256": "27490c2197e3e7b566b051fc0b1dae21200e72b44c209731419effdbbe0789e5"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/medium/en_US-ryan-medium.onnx",
+    "file": "assets/piper/en_US-ryan-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "33b53106e049f68a51f014e4fa10bf5a04e0f7d6668692dc05228cc4554c1d71"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/medium/en_US-ryan-medium.onnx.json",
+    "file": "assets/piper/en_US-ryan-medium.onnx.json",
+    "bytes": 6382,
+    "sha256": "d29061675e660113d51f81650e922134d94cab750271f9ce2bcb05121f925a60"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/alba/medium/en_GB-alba-medium.onnx",
+    "file": "assets/piper/en_GB-alba-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "1f9da809b6da1ef4190bb5dd6cce4f4af803274539e9cf9e0693085150bac3d7"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/alba/medium/en_GB-alba-medium.onnx.json",
+    "file": "assets/piper/en_GB-alba-medium.onnx.json",
+    "bytes": 6295,
+    "sha256": "ed4b1f015a8aae5eb26d4bdeed7b712c660f5698a0dd954aa6df9c8be60b900b"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/cori/medium/en_GB-cori-medium.onnx",
+    "file": "assets/piper/en_GB-cori-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "2e0a55e140de672aa19b182602b407607bd2e6c35fc6020c0b1516053c02e995"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/cori/medium/en_GB-cori-medium.onnx.json",
+    "file": "assets/piper/en_GB-cori-medium.onnx.json",
+    "bytes": 6354,
+    "sha256": "7204f5ead17759278419129290e51ebb414f09f7ac6cd0e567532592956bbbac"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/jenny_dioco/medium/en_GB-jenny_dioco-medium.onnx",
+    "file": "assets/piper/en_GB-jenny_dioco-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "62ba183a504cfcd8816ec1b50ee856ed318ccc9dd22fd0bedd7d839c95dfa20e"
+  },
+  {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/jenny_dioco/medium/en_GB-jenny_dioco-medium.onnx.json",
+    "file": "assets/piper/en_GB-jenny_dioco-medium.onnx.json",
+    "bytes": 6375,
+    "sha256": "2d28804145e37cf6b277d17417769a2c84f6e4157273678dfe495240cc6e00e9"
+  },
+  {
+    "url": "https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34/resolve/main/voxceleb_resnet34.onnx",
+    "file": "assets/speaker.onnx",
+    "bytes": 26534127,
+    "sha256": "9fea6516d7ad6bf0a76c7689f5a49b65d330fad6dde96c91bb4435ffbfe056a1"
+  }
+]

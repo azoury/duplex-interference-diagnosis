@@ -1,0 +1,13 @@
+{
+  "seed": 20261218,
+  "replicates": 2000,
+  "generator": "numpy.random.default_rng / PCG64",
+  "reset": "Fresh generator with same seed for every interval",
+  "group_order": "Sort script IDs lexicographically; each group retains all episode values",
+  "strata_order": "Sort stratum names lexicographically; condition absent/silence -> control, otherwise original kind",
+  "sampling": "For each replicate, iterate strata in sorted order; rng.choice(sorted-group-index-array, size=number-of-groups-in-stratum, replace=True); concatenate sampled indices",
+  "statistic": "Pooled sampled group sums divided by pooled sampled group counts",
+  "interval": "numpy.quantile(replicate_values, [0.025,0.975]), default linear interpolation",
+  "software_numpy": "1.26.4",
+  "paired_delta": "after action_success minus before action_success per episode; only target-present primary episodes"
+}

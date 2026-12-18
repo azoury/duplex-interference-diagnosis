@@ -1,0 +1,20 @@
+{
+  "test_episodes": 296,
+  "test_swaps": 72,
+  "dev_episodes": 102,
+  "test_scripts": 44,
+  "test_voices": [
+    "en_GB-alba-medium",
+    "en_GB-cori-medium",
+    "en_GB-jenny_dioco-medium",
+    "en_US-ryan-medium"
+  ],
+  "counts": {
+    "clean": 72,
+    "sir_-5": 72,
+    "sir_0": 72,
+    "sir_5": 72,
+    "absent": 4,
+    "silence": 4
+  }
+}

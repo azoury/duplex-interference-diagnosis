@@ -1,0 +1,9 @@
+{
+  "audio_files": 398,
+  "audio_seconds": 2279.922937500004,
+  "extraction_seconds": 1506.3084156998084,
+  "aggregate_rtf": 0.6606839165149658,
+  "step_ms_median": 169.58759992849082,
+  "step_ms_p90": 441.1831999896094,
+  "over_320ms_fraction": 0.22092232349340227
+}

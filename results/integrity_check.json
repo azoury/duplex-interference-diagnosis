@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "episodes": 494,
+  "unique_audio_files": 398,
+  "result_rows": 10374,
+  "variants_per_episode": 21,
+  "bibliographic_records": 11,
+  "checks": [
+    "unique IDs",
+    "disjoint exact templates",
+    "audio-cache agreement",
+    "monotonic prefix times",
+    "complete result coverage",
+    "fixed-tail consistency",
+    "privileged-action ceiling",
+    "absent-target oracle",
+    "official bibliographic fields",
+    "external audio-cache agreement",
+    "external complete coverage",
+    "hangover zero-horizon equivalence"
+  ],
+  "external_episodes": 54,
+  "external_rows": 270,
+  "hangover_rows": 2800
+}

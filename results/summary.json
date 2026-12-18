@@ -1,0 +1,191 @@
+[
+  {
+    "system": "VAD",
+    "content": "ungated",
+    "policy": "vad",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 0.33783783783783783,
+    "action_ci": [
+      0.3277027027027027,
+      0.34797297297297297
+    ],
+    "yield_success": 1.0,
+    "false_stop": 0.98,
+    "slot_recovery": 0.9166666666666666,
+    "content_wer": 0.483125,
+    "tokyo_leak": 0.1284722222222222,
+    "decision_lag_median": -1.70015625
+  },
+  {
+    "system": "Speaker only",
+    "content": "ungated",
+    "policy": "speaker_only",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 0.34459459459459457,
+    "action_ci": [
+      0.33783783783783783,
+      0.35135135135135137
+    ],
+    "yield_success": 1.0,
+    "false_stop": 0.97,
+    "slot_recovery": 0.9166666666666666,
+    "content_wer": 0.483125,
+    "tokyo_leak": 0.1284722222222222,
+    "decision_lag_median": -0.9239687500000002
+  },
+  {
+    "system": "Lexical only",
+    "content": "ungated",
+    "policy": "lexical",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 0.7297297297297297,
+    "action_ci": [
+      0.6418918918918919,
+      0.8108108108108109
+    ],
+    "yield_success": 0.7291666666666666,
+    "false_stop": 0.27,
+    "slot_recovery": 0.9166666666666666,
+    "content_wer": 0.483125,
+    "tokyo_leak": 0.1284722222222222,
+    "decision_lag_median": -1.3105
+  },
+  {
+    "system": "Speaker + lexical",
+    "content": "speaker",
+    "policy": "lexical",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 0.7432432432432432,
+    "action_ci": [
+      0.6554054054054054,
+      0.8243243243243243
+    ],
+    "yield_success": 0.7291666666666666,
+    "false_stop": 0.25,
+    "slot_recovery": 0.46875,
+    "content_wer": 0.5046875,
+    "tokyo_leak": 0.11458333333333333,
+    "decision_lag_median": -1.1298124999999999
+  },
+  {
+    "system": "Speaker + learned",
+    "content": "speaker",
+    "policy": "learned",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 0.7635135135135135,
+    "action_ci": [
+      0.6655405405405406,
+      0.8547297297297297
+    ],
+    "yield_success": 0.5729166666666666,
+    "false_stop": 0.145,
+    "slot_recovery": 0.46875,
+    "content_wer": 0.5046875,
+    "tokyo_leak": 0.11458333333333333,
+    "decision_lag_median": -0.6705000000000001
+  },
+  {
+    "system": "Reference text + lexical",
+    "content": "prefix_reference",
+    "policy": "lexical",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 0.6756756756756757,
+    "action_ci": [
+      0.5405405405405406,
+      0.7837837837837838
+    ],
+    "yield_success": 1.0,
+    "false_stop": 0.48,
+    "slot_recovery": 1.0,
+    "content_wer": 0.0,
+    "tokyo_leak": 0.0,
+    "decision_lag_median": 0.15696874999999988
+  },
+  {
+    "system": "Reference text + learned",
+    "content": "prefix_reference",
+    "policy": "learned",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 0.7837837837837838,
+    "action_ci": [
+      0.6486486486486487,
+      0.8918918918918919
+    ],
+    "yield_success": 0.6666666666666666,
+    "false_stop": 0.16,
+    "slot_recovery": 1.0,
+    "content_wer": 0.0,
+    "tokyo_leak": 0.0,
+    "decision_lag_median": 0.16056249999999994
+  },
+  {
+    "system": "Privileged action ceiling",
+    "content": "speaker",
+    "policy": "privileged_action",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 1.0,
+    "action_ci": [
+      1.0,
+      1.0
+    ],
+    "yield_success": 1.0,
+    "false_stop": 0.0,
+    "slot_recovery": 0.46875,
+    "content_wer": 0.5046875,
+    "tokyo_leak": 0.11458333333333333,
+    "decision_lag_median": 0.15696874999999988
+  },
+  {
+    "system": "Both ceilings",
+    "content": "prefix_reference",
+    "policy": "privileged_action",
+    "n": 296,
+    "n_yield": 96,
+    "n_hold": 200,
+    "n_content": 288,
+    "scripts": 44,
+    "action": 1.0,
+    "action_ci": [
+      1.0,
+      1.0
+    ],
+    "yield_success": 1.0,
+    "false_stop": 0.0,
+    "slot_recovery": 1.0,
+    "content_wer": 0.0,
+    "tokyo_leak": 0.0,
+    "decision_lag_median": 0.15696874999999988
+  }
+]

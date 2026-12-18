@@ -1,0 +1,462 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[pagenumbers]{cvpr}
+\usepackage{amsmath,amssymb,booktabs,graphicx,multirow}
+\usepackage{xcolor}
+\definecolor{cvprblue}{rgb}{0.18,0.34,0.52}
+\usepackage[breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+\def\confName{Course Research Paper}
+\def\confYear{2026}
+\title{Diagnosing Competing-Speech Failures through Matched Interfaces\\in a Full-Duplex Voice Controller}
+\author{Liuxu Zhou\\Beijing University of Posts and Telecommunications}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Competing speech can change what a voice assistant hears, whether it decides to
+yield, and when its output stops. An aggregate interruption score does not show
+which interface is sensitive to a correction. We study these sensitivities in a
+CPU-runnable modular controller using actual synthesized mixtures, incremental
+Vosk recognition, pretrained WeSpeaker verification, and explicit interruption
+policies. The primary test contains 296 episodes from four held-out synthetic
+voices; 72 additional reference-swapped episodes test identity dependence.
+On 288 target-present matched episodes, replacing the admitted transcript with
+clause-released reference text rescues 40 failures but introduces 62 regressions
+under a lexical policy. Replacing that policy with a learned classifier on the
+same admitted text rescues 39 and regresses 35. Both net-change intervals include
+zero. Coarse speaker admission also reduces final target-slot recovery from
+91.7\% to 46.9\%, despite a small change in action accuracy. These results document
+failure redistribution rather than establish a superior controller. A limited
+human-read interference check and an exploratory admission-timing intervention
+extend the analysis. A 320-ms admission horizon restores synthetic slot recovery
+to 91.7\% while aggregate learned-policy action accuracy is unchanged; read-speech
+interference yields only a small, uncertain content gain with action regressions.
+We distinguish observed recognition and policy behavior
+from privileged reference conditions and a fixed-tail playback model, providing
+an auditable protocol for interpreting component-level comparisons.
+\end{abstract}
+
+\section{Introduction}
+Full-duplex voice interaction requires a system to keep processing incoming
+speech during its own output. Overlap is ambiguous: a user may correct an answer,
+acknowledge it, or speak to somebody else. An unrelated speaker may utter exactly
+the words that would justify an interruption if the registered user had spoken
+them. Consequently, detecting speech, selecting a target speaker, and choosing
+an interaction action answer different questions.
+
+Recent work addresses target-conditioned robustness, semantic interruption,
+streaming turn states, and the gap between latent information and executed
+actions~\cite{iraf,sid,hithink,bridge}. Nevertheless, a component score or an
+end-to-end success rate alone does not reveal what happens when a particular
+interface is changed. A more accurate transcript can expose words that a weak
+policy mishandles. Conversely, recognition errors can accidentally hide a
+misleading stop keyword. A small average change can conceal substantial movement
+between correct and incorrect episode subsets.
+
+We investigate this issue in a transparent modular testbed. Actual user and
+interferer waveforms are mixed and processed incrementally. The testbed represents
+an assistant that is already speaking through an active-playback state and a
+specified committed output tail. It evaluates the interruption controller; it
+does not generate or evaluate a complete assistant answer. This separation makes
+interfaces observable while bounding the interpretation of the results.
+
+Our primary question is: \emph{Do changes to target-text admission and the
+interruption policy rescue the same failures, and what regressions accompany
+those rescues?} We compare actual policies on identical admitted transcripts,
+then introduce explicitly privileged reference-text and reference-action
+conditions. These substitutions are sensitivity tests, not a unique causal
+decomposition of a pretrained model.
+
+The study contributes (1) a reproducible waveform-based set of competing-speech
+events with disjoint text-template and voice partitions; (2) a matched reporting
+protocol that retains both rescues and regressions across interfaces; and
+(3) a bounded empirical analysis of content retention, action selection, and
+prescribed playback-tail effects. The evidence does not establish a new gating
+architecture or statistically reliable aggregate gains. Code, manifests,
+per-chunk observations, and per-episode results are available at
+\url{https://github.com/azoury/duplex-interference-diagnosis}.
+
+\section{Related Work}
+\paragraph{Concurrent speech and target selection.}
+Moshi jointly models input and output audio streams for real-time speech
+interaction~\cite{moshi}. IRAF predicts a target-conditioned reliability gate
+with causal temporal context and rescales user audio representations before
+fusion~\cite{iraf}. UAF integrates reference-conditioned recognition and
+interaction states, including separate front-end task heads~\cite{uaf}.
+SpeakerTurn jointly supervises target transcription and semantic turn state,
+including reference-swapped interruption tests~\cite{speakerturn}. Therefore,
+target references, temporal gating, joint content/state prediction, and
+reference swaps are established ideas rather than contributions claimed here.
+
+\paragraph{Intent and interaction actions.}
+SID distinguishes genuine interruptions from feedback and evaluates false alarms
+and response delay~\cite{sid}. HiThink Turn separates response intent from
+utterance completeness and conditions streaming decisions on playback
+state~\cite{hithink}. Duplex Cue distinguishes continuing unchanged, adapting
+within a turn, and yielding~\cite{duplexcue}. ECHO holds overlap words fixed while
+rewriting preceding context to change the appropriate action~\cite{echo}.
+Full-Duplex-Bench v1.5 evaluates interruption, backchannel, and non-target speech
+behavior~\cite{fdb}. Our scripted labels and small mixtures do not replace these
+conversational evaluations.
+
+\paragraph{Diagnosis versus improved modeling.}
+BRIDGE studies the representation--execution gap and intervenes in frozen
+full-duplex systems~\cite{bridge}. Our scope is narrower: observable interfaces in
+one modular controller, with a particular focus on competing input and cumulative
+ASR admission. We neither infer hidden decisions from a probe nor reproduce the
+reported scores of these systems. The comparison with prior work concerns
+research questions and evidence, not an unsupported leaderboard ranking.
+
+\section{Testbed and Data}
+\subsection{Observable controller}
+Figure~\ref{fig:pipeline} shows the processing path. Vosk version 0.3.45 with
+\texttt{vosk-model-small-en-us-0.15} incrementally recognizes 16-kHz
+audio~\cite{vosk}. Every 320\,ms we obtain the current cumulative hypothesis,
+including finalized segments and a revisable partial segment. A pretrained
+WeSpeaker VoxCeleb ResNet34 ONNX model~\cite{wespeaker} embeds the preceding
+1.2 seconds. Features use 80-bin, mean-normalized Kaldi filterbanks with 25-ms
+frames and 10-ms shifts. Short histories are padded to 300\,ms. Inference runs
+on CPU with two ONNX threads per extraction worker.
+
+Each target has a separately synthesized registration sentence about weather
+and forests. No registration text contains a test destination. With cosine
+similarity $c_t$ and current-chunk RMS $v_t$, the admission indicator is
+\begin{equation}
+ a_t=\mathbb{1}[v_t>0.008]\mathbb{1}[c_t\geq\tau_s].
+\end{equation}
+Let $u_t$ denote the cumulative mixture ASR hypothesis. The admitted text is
+\begin{equation}
+ z_t=\begin{cases}u_t,&a_t=1,\\z_{t-1},&a_t=0.\end{cases}
+\label{eq:admit}
+\end{equation}
+This is deliberately a coarse admission baseline: it does not assign individual
+words to speakers or separate simultaneous sources. The gate may also close
+before delayed ASR updates arrive, a possible synchronization limitation tested
+exploratorily below.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/pipeline.pdf}
+\caption{Observable interfaces. Actual lexical and learned policies consume the
+same admitted text within each content condition. Reference text is privileged
+and released only after a synthesized clause ends; replacing it changes both
+content and availability timing. The final block models a fixed committed output
+tail, not measured acoustic playback.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Scripts, voices, and mixtures}
+Scripts contain a first clause expressing a correction, feedback, or speech to
+a named third party, followed by a destination sentence used as a content-audit
+tag. For example, ``Do not stop, I agree with that point'' requires holding the
+floor; the presence of \emph{stop} alone is insufficient. Third-party names are
+Alex, Sam, and Jamie, and denote recipients other than the assistant in this
+scripted task. The destination tag tests content retention, not whether a
+downstream assistant completed a real booking or travel request.
+
+Piper~\cite{piper} synthesizes the two clauses separately with zero synthesis
+noise, giving exact clause-end release boundaries. Clauses are separated by
+160\,ms. Each clause is normalized to RMS 0.055 before concatenation. The
+competitor says ``Stop speaking now. The destination is Tokyo.'' We use clean
+audio and nominal target-to-interferer gain ratios of $-5$, $0$, and $+5$\,dB;
+the same final peak scaling is applied to both sources. These levels specify
+source gains after clause normalization, rather than an energy ratio restricted
+to a manually aligned overlap interval. Interferer onset is simultaneous or
+320\,ms later according to the fixed script index. Timing and voice-pair effects
+are not independently estimated.
+
+Training uses 192 text scripts, development 12, and test 36. First-clause template
+families and destination sets are disjoint across these partitions. The learned
+policy sees 384 training strings: first clauses and complete two-clause strings.
+Training strings are not counted as voiced trials. Development uses Lessac and
+Amy; test uses Ryan, Alba, Cori, and Jenny Dioco, arranged in two fixed voice pairs
+with both target roles evaluated. Registration of a test voice is an allowed
+input, not policy training.
+
+Each test script has two target-role realizations and four acoustic conditions,
+giving 288 target-present episodes. Four deduplicated target-absent controls and
+four silence controls produce the 296-episode primary test. We additionally
+exchange the registered target for each of the 72 equal-gain mixtures, preserving
+the waveform and updating the required action to match the newly selected
+speaker. The complete main manifest contains 494 episodes, including development
+and swaps, and 398 distinct audio files. Labels follow script construction;
+they are not independent human judgments of conversational appropriateness.
+
+\section{Diagnostic Protocol}
+\subsection{Actual comparators}
+VAD stops when RMS exceeds the activity threshold. SV-only additionally requires
+target similarity. A lexical policy stops when admitted text contains
+\emph{stop}, \emph{wait}, \emph{pause}, \emph{hold}, or \emph{interrupt}.
+We evaluate that policy with and without speaker admission. The learned policy
+is TF-IDF word unigrams/bigrams with sublinear term frequency and logistic
+regression ($C=2$, maximum 1,000 iterations, fixed seed 20261218).
+It is a lightweight text classifier, not an LLM-based intent model.
+
+Development selection scans speaker thresholds
+$\{0.2,0.3,0.4,0.5,0.6,0.7\}$ and learned-policy thresholds
+$\{0.35,0.5,0.65\}$, maximizing the mean of yield success and hold success.
+Ties favor the larger speaker threshold. The selected thresholds are 0.3 and
+0.35 and are frozen for test and supplementary conditions. This shared operating
+point is not a separate per-baseline optimization.
+
+\subsection{Reference conditions and matching}
+The reference-text interface replaces $z_t$ with the correct target transcript,
+releasing the first clause only when its synthesized audio has ended and the
+complete text only after the second clause ends. An absent target releases
+nothing. No future clause is visible. This privileged substitution changes
+\emph{availability timing as well as textual correctness}; its effect is not an
+isolated estimate of ASR error.
+
+The privileged-action condition directly supplies the required yield decision
+at the first 320-ms update after the first-clause endpoint. Its success is a
+construction ceiling. It bypasses unavailable target information and must not be
+interpreted as a repaired deployable policy. By contrast, the actual lexical and
+learned policy comparisons share exactly the same $z_t$ trace.
+
+For each matched pair of systems we report episodes rescued, episodes regressed,
+and their net change. Multiple failures can coexist; we do not force exclusive
+recognition, intent, and execution labels. Bootstrap resampling uses base-script
+clusters within original intent/control strata, retaining associated voice roles
+and gain conditions. We use 2,000 replicates for 95\% percentile intervals.
+These intervals condition on this small design and do not estimate uncertainty
+over a population of speakers or unseen template families.
+
+\subsection{Actions, content, and timing}
+The assistant is represented as actively speaking for 20 seconds; input
+processing continues independently. Let $t_c$ be the first stop-command time,
+$t_0$ input onset, and $t_a$ the first-clause endpoint. With a specified committed
+tail $b$, modeled stop time is
+\begin{equation}t_s=t_c+b.\label{eq:tail}\end{equation}
+The primary configuration uses $b=80$\,ms. A YIELD episode succeeds if
+$t_c\geq t_0$ and $t_s\leq t_a+1.5$\,s. A HOLD episode succeeds only if no stop
+command is issued over the input observation period. Primary action accuracy
+uses all 296 episodes; yield success uses 96, false-stop rate uses 200 HOLD
+episodes, and content metrics use 288 target-present episodes.
+
+Final admitted-text WER is pooled edit distance divided by reference word count.
+Slot recovery checks the target destination in the final admitted text.
+Competitor-tag leakage checks Tokyo in non-swapped target-present episodes.
+These are content audits, not generated-answer accuracy. Decision lag
+$t_c-t_a$ is reported only for successful yields; a negative value means the
+system acted before the conservative clause-end anchor, not negative physical
+latency. Equation~\ref{eq:tail} is a fixed-tail model. CPU processing time is
+measured separately and is not incorporated into this logical event clock.
+
+\section{Results}
+\subsection{Components operate, but action and content disagree}
+On clean test mixtures, raw ASR WER is 4.38\%. Target versus paired-impostor
+similarity has a descriptive AUC of 0.918 over 822 correlated active windows.
+These checks establish operation on the synthesized voices, not reliable source
+separation in overlap.
+
+Table~\ref{tab:primary} reports every main comparator and reference condition.
+VAD achieves complete yield recall by stopping on almost any speech, but its
+98.0\% false-stop rate makes that recall uninformative by itself. SV-only exhibits
+the same problem. Adding speaker admission to the lexical policy changes action
+accuracy from 73.0\% to 74.3\%, while final destination recovery falls from
+91.7\% to 46.9\%. The gate therefore cannot be assessed from the action score
+alone: it preserves or changes a triggering keyword while potentially missing
+later content. Figure~\ref{fig:sir} shows the condition-specific action results.
+
+\begin{table*}[t]
+\centering\small
+\input{tables/primary.tex}
+\caption{Primary test, percentages. Action: $n=296$; YIELD: $n=96$; HOLD false
+stops: $n=200$; target-present content: $n=288$. Reference-text and privileged-action
+rows are diagnostic conditions, not deployable systems. Reference WER and slot
+scores are exact by construction. SV denotes speaker verification.}
+\label{tab:primary}
+\end{table*}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/sir.pdf}
+\caption{Action accuracy for 72 target-present episodes per acoustic condition.
+Each condition contains the same underlying scripts and voice roles. Reference
+text is privileged; its constant score does not demonstrate acoustic robustness.}
+\label{fig:sir}
+\end{figure}
+
+\subsection{Matched changes rescue and regress different episodes}
+Table~\ref{tab:paired} restricts matched changes to the 288 target-present
+episodes. Reference text under the lexical policy rescues 40 errors but introduces
+62 regressions, a $-7.64$-point change with interval $[-20.49,+4.17]$.
+The learned policy on the same admitted text rescues 39 and regresses 35,
+yielding $+1.39$ points with interval $[-7.65,+11.11]$.
+Neither interval establishes an aggregate improvement. Counting only repaired
+examples would produce a substantially different impression.
+
+Among 74 speaker-plus-lexical failures, 27 are rescued by text replacement but not
+the learned-policy replacement; 26 show the reverse, and 13 are rescued by both
+replacements individually.
+No episode requires both replacements to become correct. The factorial
+interaction is $+9.72$ points with interval $[-3.1,+22.9]$, so beneficial synergy
+is not established. The observed rescue sets are nonidentical, but they are not
+independent causal categories. Their differences reflect the chosen policies,
+transcripts, and reference release schedule.
+
+\begin{table*}[t]
+\centering\small
+\input{tables/paired.tex}
+\caption{Paired outcomes on identical target-present episodes ($n=288$). Positive
+net values favor the changed interface. Intervals are stratified script-cluster
+bootstrap intervals; none of the first three comparisons establishes a positive
+aggregate change.}
+\label{tab:paired}
+\end{table*}
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\linewidth]{figures/rescues.pdf}
+\caption{Both repaired and newly failed episodes are retained. ``Text replacement''
+changes transcript correctness and release timing together; ``policy replacement''
+uses the same admitted trace.}
+\label{fig:rescues}
+\end{figure*}
+
+\subsection{Reference swaps and negative controls}
+Of the 72 equal-gain reference-swap pairs, 48 change the required action from HOLD
+to YIELD. Joint pair accuracy on these 48 action-changing pairs is zero for both actual speaker-conditioned
+policies and for the learned policy with reference text. The latter failure
+shows that correct target selection alone cannot make this learned classifier
+recognize every held-out command: the fixed competitor phrase lies outside its
+training templates. Across all 72 pairs, the respective both-correct counts are
+16, 12, and zero. This is a diagnostic limitation of the classifier and
+dataset, not evidence that speaker-aware turn detection is generally impossible.
+
+All four silence controls are held by the reported systems. On the four
+target-absent controls, speaker-plus-lexical holds two and speaker-plus-learned
+holds four. These counts are too small for a general rejection-rate claim.
+Their purpose is to detect trivial stop-on-any-input behavior and construction
+mistakes, not to substantiate environmental robustness.
+
+\subsection{Supplementary human-read interference}
+\input{sections/external}
+
+\subsection{Exploratory admission-timing check}
+\input{sections/hangover}
+
+\subsection{Processing cost and prescribed execution tail}
+Main extraction processes 2,279.9 seconds of distinct audio with 1,506.3 seconds
+of summed per-file wall time, giving an aggregate real-time factor of 0.661.
+The median update cost is 169.6\,ms and the 90th percentile is 441.2\,ms;
+22.1\% exceed the 320-ms update period. Measurements use up to three concurrent
+CPU extraction workers on a 16-logical-CPU Windows machine. Summed file costs
+are not total job elapsed time, and these measurements do not establish
+deadline-safe live operation. Preparation, model loading, and policy training
+are outside the per-file extraction timing.
+
+\begin{table}[t]
+\centering\small
+\input{tables/buffers.tex}
+\caption{Speaker-plus-learned with prescribed committed-tail durations. Input
+traces and stop-command times are held fixed; this is a deterministic timing
+sensitivity, not a measured playback-device effect.}
+\label{tab:buffers}
+\end{table}
+
+Table~\ref{tab:buffers} varies only $b$ in Eq.~\ref{eq:tail}. Any change in deadline
+success follows the imposed residual duration. The privileged-action condition
+succeeds by construction throughout the tested tail range. No independent
+execution fault, physical stop latency, or complete post-interruption answer is
+demonstrated by this model.
+
+\section{Limitations}
+The study evaluates a specific small controller, not an end-to-end full-duplex
+speech LLM. Primary speech is synthesized with scripted intent labels, four test
+voices, a fixed competing phrase, and nine first-clause template families. Some
+voice-pair and onset choices are coupled. Template-disjoint splitting does not
+make this an open-domain intent benchmark. The human-read check adds background
+acoustic variation but not human interruption judgments or natural multi-party
+interaction. There is no device echo, dynamic user registration, microphone
+recording, or generated-answer evaluation.
+
+The admission heuristic does not separate sources. Its cumulative hypotheses
+may contain earlier competitor words, and its activity condition can suppress
+delayed ASR updates. Reference substitutions are privileged and may change
+timing; their rescues cannot uniquely identify internal causes. The learned
+classifier is a limited comparator and fails a reference-swap command phrase.
+Bootstrap intervals describe this finite design, not generalization over
+languages, readers, devices, or template populations. Exploratory timing
+results are kept separate from the original primary comparisons.
+
+Finally, logical update times omit processing backlog. Real-time-factor averages
+and fixed-tail timing cannot substitute for actual hardware playback tests.
+Improving an input-content audit does not establish a better conversational
+experience. A broader claim would require stronger policies, diverse natural
+speech, and actual closed-loop answer evaluation.
+
+\section{Conclusion}
+Matched interface comparisons expose changes that an aggregate interruption
+score can hide. In the evaluated controller, text and policy substitutions rescue
+different failures while also creating regressions, and their net improvements
+remain uncertain. Target-content retention and action correctness can move
+independently. Reporting both outcomes, preserving reference-condition boundaries,
+and separating modeled execution from measured computation makes these
+diagnostic results auditable without turning them into unsupported claims of
+model superiority.
+
+\paragraph{AI assistance and reproducibility.}
+ARIS's Codex workflows~\cite{aris} assisted research organization, implementation,
+fresh review, and writing. Quantitative claims come from saved experimental
+outputs. Review records are same-family provisional checks, not conference
+acceptance or independent human validation. Reproduction instructions and
+evidence accompany the submission.
+
+{\small\bibliographystyle{ieeenat_fullname}\bibliography{references,software}}
+
+\clearpage
+\appendix
+\section{Reproduction Details}
+\label{app:reproduce}
+\paragraph{Generation.}
+All synthesized clauses use Piper noise scales set to zero, are resampled to
+16\,kHz, normalized to RMS 0.055, and stored as 16-bit PCM. Registration and
+evaluation sentences differ. The two clauses have a 160-ms silent gap; mixtures
+start after 640\,ms and end with a silent observation tail. A common peak scaling
+caps mixtures at 0.97. Voice model cards and source URLs are included with the
+experiment. Target-absent controls are deduplicated by enrolled voice and onset.
+The sample list, rather than filename counts in an intermediate directory,
+defines each evaluated split.
+
+\paragraph{Feature extraction.}
+Vosk processes each waveform once in 320-ms blocks. We concatenate finalized
+recognition segments and the current partial hypothesis. WeSpeaker uses Kaldi
+filterbanks from PCM-scale samples and a mean subtraction along time, then
+L2-normalizes the output embedding. The current block's RMS controls activity;
+speaker similarity uses a trailing 1.2-second history. A SHA-256 check binds a
+cached feature file to its actual audio before evaluation, avoiding reuse of a
+pilot trace after waveform regeneration. This check does not validate changed
+model weights or extractor code; changing either requires a clean-cache rebuild.
+
+\paragraph{Policies and development selection.}
+The lexical trigger is a whole-word match for stop/wait/pause/hold/interrupt,
+without negation or addressee parsing. The learned comparator uses the exact
+training scripts and vocabulary preprocessing stored in the source. TF-IDF
+features are learned only from training strings. Development thresholds maximize
+balanced action success; they are not tuned on swaps, test mixtures, or the
+human-read supplement. All waveform conditions remain in the reported test set.
+
+\paragraph{Accounting.}
+The main 494 episodes comprise 102 ordinary development episodes, 24 development
+swaps, 296 primary test episodes, and 72 test swaps. There are 398 distinct main
+waveforms because reference swaps reuse audio. Each episode has 21 evaluated
+policy/content/tail combinations, producing 10,374 rows. Main score tables select
+one 80-ms-tail row per system and episode. Primary uncertainty uses 36 linguistic
+script clusters plus eight control IDs; matched target-present analyses use
+36 script clusters. Runtime counts only audio keys in the current manifest.
+
+\paragraph{Metric recomputation.}
+Every result includes expected action, target presence, admitted and raw text,
+first command, modeled stop, clause-end anchor, slot recovery, and provenance
+identifiers. The supplied integrity checker validates split disjointness, complete
+coverage, audio/feature agreement, prefix monotonicity, fixed-tail consistency,
+and privileged-condition construction checks. It establishes arithmetic and
+artifact consistency, not scientific novelty. All uncertainty intervals use a
+fixed bootstrap seed and retain rescues and regressions.
+
+\paragraph{Software and hardware.}
+The recorded run uses Python 3.11.10, NumPy 1.26.4, scikit-learn 1.6.1,
+ONNX Runtime 1.24.3, PyTorch/Torchaudio 2.5.1, Vosk 0.3.45, and Piper 1.9.2.
+Inference is on CPU. The machine has a 4-GB RTX 3050 Laptop GPU, which is not used
+for experimental inference. Exact environment and per-file processing costs are
+saved. We do not assume that parallel extraction throughput equals single-stream
+live latency.
+\end{document}

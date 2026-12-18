@@ -1,0 +1,67 @@
+[
+  {
+    "system": "VAD",
+    "n": 54,
+    "scripts": 9,
+    "action": 0.3333333333333333,
+    "action_ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "yield_success": 1.0,
+    "false_stop": 1.0,
+    "slot": 0.18518518518518517
+  },
+  {
+    "system": "Lexical only",
+    "n": 54,
+    "scripts": 9,
+    "action": 0.8703703703703703,
+    "action_ci": [
+      0.7777777777777778,
+      1.0
+    ],
+    "yield_success": 0.6111111111111112,
+    "false_stop": 0.0,
+    "slot": 0.18518518518518517
+  },
+  {
+    "system": "Speaker + lexical",
+    "n": 54,
+    "scripts": 9,
+    "action": 0.8518518518518519,
+    "action_ci": [
+      0.7777777777777778,
+      0.9444444444444444
+    ],
+    "yield_success": 0.5555555555555556,
+    "false_stop": 0.0,
+    "slot": 0.14814814814814814
+  },
+  {
+    "system": "Speaker + learned",
+    "n": 54,
+    "scripts": 9,
+    "action": 0.7037037037037037,
+    "action_ci": [
+      0.5370370370370371,
+      0.8703703703703703
+    ],
+    "yield_success": 0.3888888888888889,
+    "false_stop": 0.1388888888888889,
+    "slot": 0.14814814814814814
+  },
+  {
+    "system": "Reference text + learned",
+    "n": 54,
+    "scripts": 9,
+    "action": 0.7777777777777778,
+    "action_ci": [
+      0.5555555555555556,
+      1.0
+    ],
+    "yield_success": 0.6666666666666666,
+    "false_stop": 0.16666666666666666,
+    "slot": 1.0
+  }
+]

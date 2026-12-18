@@ -1,0 +1,26 @@
+We additionally evaluate a limited supplementary check:
+the first destination variant of all nine test template families, both target
+roles, and three gain levels produce 54 episodes. Target speech remains synthetic.
+The interferer is replaced by a human-read recording from LibriSpeech
+test-clean~\cite{librispeech}. We stream the archive and retain the first eligible
+clip of at least five seconds from each of four encountered readers (IDs 6930,
+1320, 5639, and 260). This convenience subset is not a standard LibriSpeech
+evaluation. Clips are truncated to the observation window and normalized before
+mixing; the main development thresholds remain fixed.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\input{tables/external.tex}
+\caption{Supplementary human-read interference, percentages. There are 54
+episodes from nine script clusters, including 18 YIELD and 36 HOLD episodes.
+Only the interfering track is human recorded.}
+\label{tab:external}
+\end{table}
+
+Table~\ref{tab:external} does not preserve the main system ranking. Speaker plus
+learned policy reaches 70.4\% action accuracy, compared with 85.2\% for speaker
+plus lexical and 87.0\% for ungated lexical. Ungated slot recovery is only
+18.5\%, versus 14.8\% with speaker admission. Thus, the synthetic competitor's
+fixed command phrase does not characterize all acoustic or linguistic
+interference. Four read-speech clips provide a limited domain check, not human
+intent validation or natural conversational evidence.

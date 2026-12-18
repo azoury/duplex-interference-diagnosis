@@ -1,0 +1,6 @@
+{
+  "clean_raw_asr_wer": 0.04375,
+  "speaker_clean_window_auc": 0.9180741293267268,
+  "speaker_windows": 822,
+  "note": "Descriptive correlated-window diagnostic on synthetic held-out voices, not a speaker-population estimate."
+}

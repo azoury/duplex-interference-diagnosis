@@ -1,0 +1,29 @@
+[
+  {
+    "system": "Speaker + lexical",
+    "all_pairs": 72,
+    "all_pair_both_correct_count": 16,
+    "all_pair_accuracy": 0.2222222222222222,
+    "action_change_pairs": 48,
+    "action_change_both_correct_count": 0,
+    "action_change_pair_accuracy": 0.0
+  },
+  {
+    "system": "Speaker + learned",
+    "all_pairs": 72,
+    "all_pair_both_correct_count": 12,
+    "all_pair_accuracy": 0.16666666666666666,
+    "action_change_pairs": 48,
+    "action_change_both_correct_count": 0,
+    "action_change_pair_accuracy": 0.0
+  },
+  {
+    "system": "Reference text + learned",
+    "all_pairs": 72,
+    "all_pair_both_correct_count": 0,
+    "all_pair_accuracy": 0.0,
+    "action_change_pairs": 48,
+    "action_change_both_correct_count": 0,
+    "action_change_pair_accuracy": 0.0
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "before": "Speaker + lexical",
+    "after": "Speaker + learned",
+    "n": 288,
+    "rescued": 39,
+    "regressed": 35,
+    "delta": 0.013888888888888888,
+    "delta_ci": [
+      -0.07647569444444445,
+      0.1111111111111111
+    ]
+  },
+  {
+    "before": "Speaker + lexical",
+    "after": "Reference text + lexical",
+    "n": 288,
+    "rescued": 40,
+    "regressed": 62,
+    "delta": -0.0763888888888889,
+    "delta_ci": [
+      -0.2048611111111111,
+      0.041666666666666664
+    ]
+  },
+  {
+    "before": "Speaker + learned",
+    "after": "Reference text + learned",
+    "n": 288,
+    "rescued": 30,
+    "regressed": 24,
+    "delta": 0.020833333333333332,
+    "delta_ci": [
+      -0.06953125,
+      0.1076388888888889
+    ]
+  },
+  {
+    "before": "Lexical only",
+    "after": "Speaker + lexical",
+    "n": 288,
+    "rescued": 2,
+    "regressed": 0,
+    "delta": 0.006944444444444444,
+    "delta_ci": [
+      0.0,
+      0.017361111111111112
+    ]
+  }
+]

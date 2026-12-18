@@ -1,0 +1,172 @@
+{
+  "moshi": {
+    "arxiv": "2410.00037",
+    "title": "Moshi: a speech-text foundation model for real-time dialogue",
+    "authors": [
+      "Défossez, Alexandre",
+      "Mazaré, Laurent",
+      "Orsini, Manu",
+      "Royer, Amélie",
+      "Pérez, Patrick",
+      "Jégou, Hervé",
+      "Grave, Edouard",
+      "Zeghidour, Neil"
+    ],
+    "date": "2024/09/17",
+    "url": "https://arxiv.org/abs/2410.00037"
+  },
+  "iraf": {
+    "arxiv": "2606.06559",
+    "title": "IRAF: Interference-Resilient Adaptive Fusion for Noise-Robust End-to-End Full-Duplex Spoken Dialogue Systems",
+    "authors": [
+      "Zhong, Tao",
+      "Deng, Jiajun",
+      "Kuzmin, Nikita",
+      "Zhu, Yinke",
+      "Cao, Tianxiang",
+      "Tsoi, Tristan",
+      "Tan, Zhili",
+      "Lui, Simon",
+      "Liu, Xunying"
+    ],
+    "date": "2026/06/04",
+    "url": "https://arxiv.org/abs/2606.06559"
+  },
+  "sid": {
+    "arxiv": "2603.24144",
+    "title": "Semantic-Aware Interruption Detection in Spoken Dialogue Systems: Benchmark, Metric, and Model",
+    "authors": [
+      "Xia, Kangxiang",
+      "Mu, Bingshen",
+      "Shi, Xian",
+      "Xu, Jin",
+      "Xie, Lei"
+    ],
+    "date": "2026/03/25",
+    "url": "https://arxiv.org/abs/2603.24144"
+  },
+  "hithink": {
+    "arxiv": "2609.34096",
+    "title": "HiThink Turn: An Intent-Aware Turn-Taking Control Module for Full-Duplex Dialogue",
+    "authors": [
+      "Chen, Feiyang",
+      "Yang, Wenhan",
+      "Wang, Bohan",
+      "Gao, Xinjian",
+      "Zhang, Rongjunchen",
+      "Wang, Jun",
+      "Hu, Xinhui"
+    ],
+    "date": "2026/09/28",
+    "url": "https://arxiv.org/abs/2609.34096"
+  },
+  "uaf": {
+    "arxiv": "2604.19221",
+    "title": "UAF: A Unified Audio Front-end LLM for Full-Duplex Speech Interaction",
+    "authors": [
+      "Li, Yadong",
+      "Wu, Guoxin",
+      "Hou, Haiping",
+      "Li, Biye"
+    ],
+    "date": "2026/04/21",
+    "url": "https://arxiv.org/abs/2604.19221"
+  },
+  "speakerturn": {
+    "arxiv": "2610.39828",
+    "title": "SpeakerTurn: Target-Speaker Semantic Turn Detection in Multi-Speaker Environments",
+    "authors": [
+      "Li, Nan",
+      "Shan, Hetao",
+      "Liang, Jintao",
+      "Yan, Jiahao",
+      "Wang, Longbiao",
+      "Huang, Tubin",
+      "Xu, Min"
+    ],
+    "date": "2026/10/29",
+    "url": "https://arxiv.org/abs/2610.39828"
+  },
+  "duplexcue": {
+    "arxiv": "2609.13117",
+    "title": "Continue, Adapt, or Yield: In-Turn Adaptation to Overlapping Speech in Full-Duplex Agents",
+    "authors": [
+      "Lu, Yunqi",
+      "Baumgartner, Tyler",
+      "Johri, Nikhil",
+      "Tai, Brandon",
+      "Fan, Candice",
+      "Debaupte, Luc",
+      "Aguilar, Ruben",
+      "Wang, Bill",
+      "Zhong, Yi"
+    ],
+    "date": "2026/09/11",
+    "url": "https://arxiv.org/abs/2609.13117"
+  },
+  "echo": {
+    "arxiv": "2609.17360",
+    "title": "Same Words, Different Actions: Paired Turn-Taking Evaluation under Rewritten Dialogue Contexts",
+    "authors": [
+      "Zhao, Shuofeng",
+      "Cai, Hongwei",
+      "Fan, Wenke",
+      "Guo, Qingxiang",
+      "Wang, Zhou",
+      "Yang, Dawei",
+      "Zhou, Zhiyang",
+      "Shang, Yingxin",
+      "Wang, Weixu",
+      "Yang, Lin",
+      "Zhou, Shuran",
+      "Song, Yang"
+    ],
+    "date": "2026/09/15",
+    "url": "https://arxiv.org/abs/2609.17360"
+  },
+  "bridge": {
+    "arxiv": "2612.07578",
+    "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+    "authors": [
+      "Zhang, Haoyu",
+      "Deng, Jiajun",
+      "Yang, Zongxian",
+      "Chen, Yulong",
+      "J, Zinco",
+      "Zhang, Yifan"
+    ],
+    "date": "2026/12/04",
+    "url": "https://arxiv.org/abs/2612.07578"
+  },
+  "wespeaker": {
+    "arxiv": "2210.17016",
+    "title": "Wespeaker: A Research and Production oriented Speaker Embedding Learning Toolkit",
+    "authors": [
+      "Wang, Hongji",
+      "Liang, Chengdong",
+      "Wang, Shuai",
+      "Chen, Zhengyang",
+      "Zhang, Binbin",
+      "Xiang, Xu",
+      "Deng, Yanlei",
+      "Qian, Yanmin"
+    ],
+    "date": "2022/10/31",
+    "url": "https://arxiv.org/abs/2210.17016"
+  },
+  "fdb": {
+    "arxiv": "2507.23159",
+    "title": "Full-Duplex-Bench v1.5: Evaluating Overlap Handling for Full-Duplex Speech Models",
+    "authors": [
+      "Lin, Guan-Ting",
+      "Kuan, Shih-Yun Shan",
+      "Wang, Qirui",
+      "Lian, Jiachen",
+      "Li, Tingle",
+      "Watanabe, Shinji",
+      "Lee, Hung-yi"
+    ],
+    "date": "2025/07/30",
+    "url": "https://arxiv.org/abs/2507.23159"
+  }
+}

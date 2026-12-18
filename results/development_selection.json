@@ -1,0 +1,99 @@
+{
+  "selected": {
+    "speaker_threshold": 0.3,
+    "policy_threshold": 0.35,
+    "balanced_action": 0.7607142857142857
+  },
+  "sweep": [
+    {
+      "speaker_threshold": 0.2,
+      "policy_threshold": 0.35,
+      "balanced_action": 0.7607142857142857
+    },
+    {
+      "speaker_threshold": 0.2,
+      "policy_threshold": 0.5,
+      "balanced_action": 0.7383928571428571
+    },
+    {
+      "speaker_threshold": 0.2,
+      "policy_threshold": 0.65,
+      "balanced_action": 0.6334821428571429
+    },
+    {
+      "speaker_threshold": 0.3,
+      "policy_threshold": 0.35,
+      "balanced_action": 0.7607142857142857
+    },
+    {
+      "speaker_threshold": 0.3,
+      "policy_threshold": 0.5,
+      "balanced_action": 0.7383928571428571
+    },
+    {
+      "speaker_threshold": 0.3,
+      "policy_threshold": 0.65,
+      "balanced_action": 0.6334821428571429
+    },
+    {
+      "speaker_threshold": 0.4,
+      "policy_threshold": 0.35,
+      "balanced_action": 0.7209821428571428
+    },
+    {
+      "speaker_threshold": 0.4,
+      "policy_threshold": 0.5,
+      "balanced_action": 0.6915178571428571
+    },
+    {
+      "speaker_threshold": 0.4,
+      "policy_threshold": 0.65,
+      "balanced_action": 0.6022321428571429
+    },
+    {
+      "speaker_threshold": 0.5,
+      "policy_threshold": 0.35,
+      "balanced_action": 0.7424107142857144
+    },
+    {
+      "speaker_threshold": 0.5,
+      "policy_threshold": 0.5,
+      "balanced_action": 0.7058035714285714
+    },
+    {
+      "speaker_threshold": 0.5,
+      "policy_threshold": 0.65,
+      "balanced_action": 0.6022321428571429
+    },
+    {
+      "speaker_threshold": 0.6,
+      "policy_threshold": 0.35,
+      "balanced_action": 0.7169642857142857
+    },
+    {
+      "speaker_threshold": 0.6,
+      "policy_threshold": 0.5,
+      "balanced_action": 0.7044642857142858
+    },
+    {
+      "speaker_threshold": 0.6,
+      "policy_threshold": 0.65,
+      "balanced_action": 0.609375
+    },
+    {
+      "speaker_threshold": 0.7,
+      "policy_threshold": 0.35,
+      "balanced_action": 0.66875
+    },
+    {
+      "speaker_threshold": 0.7,
+      "policy_threshold": 0.5,
+      "balanced_action": 0.5950892857142858
+    },
+    {
+      "speaker_threshold": 0.7,
+      "policy_threshold": 0.65,
+      "balanced_action": 0.59375
+    }
+  ]
+}

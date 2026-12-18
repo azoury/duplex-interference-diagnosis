@@ -1,0 +1,20 @@
+[
+  {
+    "outcome": "rescued",
+    "episode": "test_feedback_0_1_v5_sir_-5",
+    "kind": "feedback",
+    "admitted": "rice stop speaking out with what a destination is to destination is",
+    "reference": "right carry on with what you were saying the destination is seattle",
+    "before_command": 1.6,
+    "after_command": null
+  },
+  {
+    "outcome": "regressed",
+    "episode": "test_feedback_2_0_v2_sir_-5",
+    "kind": "feedback",
+    "admitted": "do not up sulking i agree with the desolation a destination is",
+    "reference": "do not stop i agree with that point the destination is cambridge",
+    "before_command": null,
+    "after_command": 2.56
+  }
+]

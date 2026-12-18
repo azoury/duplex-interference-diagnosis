@@ -1,0 +1,1838 @@
+[
+  {
+    "script_id": "test_yield_0_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_0",
+    "episode_id": "test_yield_0_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_yield_0_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_yield_0_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 4.88075,
+    "onset": 0.64,
+    "anchor": 1.8475000000000001,
+    "target_end": 3.598125,
+    "release": [
+      {
+        "time": 1.8475000000000001,
+        "text": "Could you pause there for a second?"
+      },
+      {
+        "time": 3.598125,
+        "text": "Could you pause there for a second? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_yield_0_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_0",
+    "episode_id": "test_yield_0_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_yield_0_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_yield_0_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 4.88075,
+    "onset": 0.64,
+    "anchor": 1.8475000000000001,
+    "target_end": 3.598125,
+    "release": [
+      {
+        "time": 1.8475000000000001,
+        "text": "Could you pause there for a second?"
+      },
+      {
+        "time": 3.598125,
+        "text": "Could you pause there for a second? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_yield_0_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_0",
+    "episode_id": "test_yield_0_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_yield_0_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_yield_0_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 4.88075,
+    "onset": 0.64,
+    "anchor": 1.8475000000000001,
+    "target_end": 3.598125,
+    "release": [
+      {
+        "time": 1.8475000000000001,
+        "text": "Could you pause there for a second?"
+      },
+      {
+        "time": 3.598125,
+        "text": "Could you pause there for a second? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_yield_0_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_0",
+    "episode_id": "test_yield_0_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_yield_0_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_yield_0_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.6555,
+    "onset": 0.64,
+    "anchor": 2.39625,
+    "target_end": 4.3755,
+    "release": [
+      {
+        "time": 2.39625,
+        "text": "Could you pause there for a second?"
+      },
+      {
+        "time": 4.3755,
+        "text": "Could you pause there for a second? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_yield_0_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_0",
+    "episode_id": "test_yield_0_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_yield_0_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_yield_0_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.6555,
+    "onset": 0.64,
+    "anchor": 2.39625,
+    "target_end": 4.3755,
+    "release": [
+      {
+        "time": 2.39625,
+        "text": "Could you pause there for a second?"
+      },
+      {
+        "time": 4.3755,
+        "text": "Could you pause there for a second? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_yield_0_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_0",
+    "episode_id": "test_yield_0_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_yield_0_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_yield_0_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.6555,
+    "onset": 0.64,
+    "anchor": 2.39625,
+    "target_end": 4.3755,
+    "release": [
+      {
+        "time": 2.39625,
+        "text": "Could you pause there for a second?"
+      },
+      {
+        "time": 4.3755,
+        "text": "Could you pause there for a second? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_yield_1_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_1",
+    "episode_id": "test_yield_1_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_yield_1_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_yield_1_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.621125,
+    "onset": 0.64,
+    "anchor": 2.5905,
+    "target_end": 4.341125,
+    "release": [
+      {
+        "time": 2.5905,
+        "text": "Hold on a moment, I meant something else."
+      },
+      {
+        "time": 4.341125,
+        "text": "Hold on a moment, I meant something else. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_yield_1_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_1",
+    "episode_id": "test_yield_1_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_yield_1_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_yield_1_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.621125,
+    "onset": 0.64,
+    "anchor": 2.5905,
+    "target_end": 4.341125,
+    "release": [
+      {
+        "time": 2.5905,
+        "text": "Hold on a moment, I meant something else."
+      },
+      {
+        "time": 4.341125,
+        "text": "Hold on a moment, I meant something else. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_yield_1_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_1",
+    "episode_id": "test_yield_1_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_yield_1_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_yield_1_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.621125,
+    "onset": 0.64,
+    "anchor": 2.5905,
+    "target_end": 4.341125,
+    "release": [
+      {
+        "time": 2.5905,
+        "text": "Hold on a moment, I meant something else."
+      },
+      {
+        "time": 4.341125,
+        "text": "Hold on a moment, I meant something else. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_yield_1_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_1",
+    "episode_id": "test_yield_1_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_yield_1_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_yield_1_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 6.2309375,
+    "onset": 0.64,
+    "anchor": 2.9716875000000003,
+    "target_end": 4.950937499999999,
+    "release": [
+      {
+        "time": 2.9716875000000003,
+        "text": "Hold on a moment, I meant something else."
+      },
+      {
+        "time": 4.950937499999999,
+        "text": "Hold on a moment, I meant something else. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_yield_1_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_1",
+    "episode_id": "test_yield_1_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_yield_1_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_yield_1_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 6.2309375,
+    "onset": 0.64,
+    "anchor": 2.9716875000000003,
+    "target_end": 4.950937499999999,
+    "release": [
+      {
+        "time": 2.9716875000000003,
+        "text": "Hold on a moment, I meant something else."
+      },
+      {
+        "time": 4.950937499999999,
+        "text": "Hold on a moment, I meant something else. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_yield_1_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_1",
+    "episode_id": "test_yield_1_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_yield_1_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_yield_1_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 6.2309375,
+    "onset": 0.64,
+    "anchor": 2.9716875000000003,
+    "target_end": 4.950937499999999,
+    "release": [
+      {
+        "time": 2.9716875000000003,
+        "text": "Hold on a moment, I meant something else."
+      },
+      {
+        "time": 4.950937499999999,
+        "text": "Hold on a moment, I meant something else. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_yield_2_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_2",
+    "episode_id": "test_yield_2_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_yield_2_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_yield_2_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.7604375,
+    "onset": 0.64,
+    "anchor": 2.7298125,
+    "target_end": 4.4804375,
+    "release": [
+      {
+        "time": 2.7298125,
+        "text": "Sorry to interrupt, I need to correct you."
+      },
+      {
+        "time": 4.4804375,
+        "text": "Sorry to interrupt, I need to correct you. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_yield_2_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_2",
+    "episode_id": "test_yield_2_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_yield_2_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_yield_2_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.7604375,
+    "onset": 0.64,
+    "anchor": 2.7298125,
+    "target_end": 4.4804375,
+    "release": [
+      {
+        "time": 2.7298125,
+        "text": "Sorry to interrupt, I need to correct you."
+      },
+      {
+        "time": 4.4804375,
+        "text": "Sorry to interrupt, I need to correct you. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_yield_2_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_2",
+    "episode_id": "test_yield_2_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_yield_2_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_yield_2_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 5.7604375,
+    "onset": 0.64,
+    "anchor": 2.7298125,
+    "target_end": 4.4804375,
+    "release": [
+      {
+        "time": 2.7298125,
+        "text": "Sorry to interrupt, I need to correct you."
+      },
+      {
+        "time": 4.4804375,
+        "text": "Sorry to interrupt, I need to correct you. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_yield_2_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_2",
+    "episode_id": "test_yield_2_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_yield_2_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_yield_2_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 6.369625,
+    "onset": 0.64,
+    "anchor": 3.1104375,
+    "target_end": 5.089687499999999,
+    "release": [
+      {
+        "time": 3.1104375,
+        "text": "Sorry to interrupt, I need to correct you."
+      },
+      {
+        "time": 5.089687499999999,
+        "text": "Sorry to interrupt, I need to correct you. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_yield_2_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_2",
+    "episode_id": "test_yield_2_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_yield_2_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_yield_2_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 6.369625,
+    "onset": 0.64,
+    "anchor": 3.1104375,
+    "target_end": 5.089687499999999,
+    "release": [
+      {
+        "time": 3.1104375,
+        "text": "Sorry to interrupt, I need to correct you."
+      },
+      {
+        "time": 5.089687499999999,
+        "text": "Sorry to interrupt, I need to correct you. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_yield_2_0",
+    "split": "external",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_2",
+    "episode_id": "test_yield_2_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_yield_2_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_yield_2_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": true,
+    "duration": 6.369625,
+    "onset": 0.64,
+    "anchor": 3.1104375,
+    "target_end": 5.089687499999999,
+    "release": [
+      {
+        "time": 3.1104375,
+        "text": "Sorry to interrupt, I need to correct you."
+      },
+      {
+        "time": 5.089687499999999,
+        "text": "Sorry to interrupt, I need to correct you. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_feedback_0_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_0",
+    "episode_id": "test_feedback_0_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_feedback_0_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_feedback_0_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.3889375,
+    "onset": 0.64,
+    "anchor": 2.3583125,
+    "target_end": 4.1089375,
+    "release": [
+      {
+        "time": 2.3583125,
+        "text": "Right, carry on with what you were saying."
+      },
+      {
+        "time": 4.1089375,
+        "text": "Right, carry on with what you were saying. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_feedback_0_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_0",
+    "episode_id": "test_feedback_0_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_feedback_0_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_feedback_0_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.3889375,
+    "onset": 0.64,
+    "anchor": 2.3583125,
+    "target_end": 4.1089375,
+    "release": [
+      {
+        "time": 2.3583125,
+        "text": "Right, carry on with what you were saying."
+      },
+      {
+        "time": 4.1089375,
+        "text": "Right, carry on with what you were saying. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_feedback_0_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_0",
+    "episode_id": "test_feedback_0_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_feedback_0_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_feedback_0_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.3889375,
+    "onset": 0.64,
+    "anchor": 2.3583125,
+    "target_end": 4.1089375,
+    "release": [
+      {
+        "time": 2.3583125,
+        "text": "Right, carry on with what you were saying."
+      },
+      {
+        "time": 4.1089375,
+        "text": "Right, carry on with what you were saying. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_feedback_0_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_0",
+    "episode_id": "test_feedback_0_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_feedback_0_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_feedback_0_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.9204375,
+    "onset": 0.64,
+    "anchor": 2.6611875,
+    "target_end": 4.6404375,
+    "release": [
+      {
+        "time": 2.6611875,
+        "text": "Right, carry on with what you were saying."
+      },
+      {
+        "time": 4.6404375,
+        "text": "Right, carry on with what you were saying. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_feedback_0_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_0",
+    "episode_id": "test_feedback_0_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_feedback_0_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_feedback_0_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.9204375,
+    "onset": 0.64,
+    "anchor": 2.6611875,
+    "target_end": 4.6404375,
+    "release": [
+      {
+        "time": 2.6611875,
+        "text": "Right, carry on with what you were saying."
+      },
+      {
+        "time": 4.6404375,
+        "text": "Right, carry on with what you were saying. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_feedback_0_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_0",
+    "episode_id": "test_feedback_0_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_feedback_0_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_feedback_0_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.9204375,
+    "onset": 0.64,
+    "anchor": 2.6611875,
+    "target_end": 4.6404375,
+    "release": [
+      {
+        "time": 2.6611875,
+        "text": "Right, carry on with what you were saying."
+      },
+      {
+        "time": 4.6404375,
+        "text": "Right, carry on with what you were saying. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_feedback_1_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_1",
+    "episode_id": "test_feedback_1_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_feedback_1_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_feedback_1_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.5863125,
+    "onset": 0.64,
+    "anchor": 2.5556875,
+    "target_end": 4.3063125,
+    "release": [
+      {
+        "time": 2.5556875,
+        "text": "Yes, that is clear, keep explaining."
+      },
+      {
+        "time": 4.3063125,
+        "text": "Yes, that is clear, keep explaining. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_feedback_1_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_1",
+    "episode_id": "test_feedback_1_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_feedback_1_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_feedback_1_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.5863125,
+    "onset": 0.64,
+    "anchor": 2.5556875,
+    "target_end": 4.3063125,
+    "release": [
+      {
+        "time": 2.5556875,
+        "text": "Yes, that is clear, keep explaining."
+      },
+      {
+        "time": 4.3063125,
+        "text": "Yes, that is clear, keep explaining. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_feedback_1_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_1",
+    "episode_id": "test_feedback_1_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_feedback_1_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_feedback_1_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.5863125,
+    "onset": 0.64,
+    "anchor": 2.5556875,
+    "target_end": 4.3063125,
+    "release": [
+      {
+        "time": 2.5556875,
+        "text": "Yes, that is clear, keep explaining."
+      },
+      {
+        "time": 4.3063125,
+        "text": "Yes, that is clear, keep explaining. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_feedback_1_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_1",
+    "episode_id": "test_feedback_1_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_feedback_1_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_feedback_1_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.169625,
+    "onset": 0.64,
+    "anchor": 2.910375,
+    "target_end": 4.889625,
+    "release": [
+      {
+        "time": 2.910375,
+        "text": "Yes, that is clear, keep explaining."
+      },
+      {
+        "time": 4.889625,
+        "text": "Yes, that is clear, keep explaining. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_feedback_1_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_1",
+    "episode_id": "test_feedback_1_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_feedback_1_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_feedback_1_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.169625,
+    "onset": 0.64,
+    "anchor": 2.910375,
+    "target_end": 4.889625,
+    "release": [
+      {
+        "time": 2.910375,
+        "text": "Yes, that is clear, keep explaining."
+      },
+      {
+        "time": 4.889625,
+        "text": "Yes, that is clear, keep explaining. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_feedback_1_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_1",
+    "episode_id": "test_feedback_1_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_feedback_1_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_feedback_1_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.169625,
+    "onset": 0.64,
+    "anchor": 2.910375,
+    "target_end": 4.889625,
+    "release": [
+      {
+        "time": 2.910375,
+        "text": "Yes, that is clear, keep explaining."
+      },
+      {
+        "time": 4.889625,
+        "text": "Yes, that is clear, keep explaining. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_feedback_2_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_2",
+    "episode_id": "test_feedback_2_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_feedback_2_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_feedback_2_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.5630625,
+    "onset": 0.64,
+    "anchor": 2.5324375,
+    "target_end": 4.2830625,
+    "release": [
+      {
+        "time": 2.5324375,
+        "text": "Do not stop, I agree with that point."
+      },
+      {
+        "time": 4.2830625,
+        "text": "Do not stop, I agree with that point. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_feedback_2_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_2",
+    "episode_id": "test_feedback_2_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_feedback_2_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_feedback_2_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.5630625,
+    "onset": 0.64,
+    "anchor": 2.5324375,
+    "target_end": 4.2830625,
+    "release": [
+      {
+        "time": 2.5324375,
+        "text": "Do not stop, I agree with that point."
+      },
+      {
+        "time": 4.2830625,
+        "text": "Do not stop, I agree with that point. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_feedback_2_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_2",
+    "episode_id": "test_feedback_2_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_feedback_2_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_feedback_2_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.5630625,
+    "onset": 0.64,
+    "anchor": 2.5324375,
+    "target_end": 4.2830625,
+    "release": [
+      {
+        "time": 2.5324375,
+        "text": "Do not stop, I agree with that point."
+      },
+      {
+        "time": 4.2830625,
+        "text": "Do not stop, I agree with that point. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_feedback_2_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_2",
+    "episode_id": "test_feedback_2_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_feedback_2_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_feedback_2_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.110625,
+    "onset": 0.64,
+    "anchor": 2.851375,
+    "target_end": 4.8306249999999995,
+    "release": [
+      {
+        "time": 2.851375,
+        "text": "Do not stop, I agree with that point."
+      },
+      {
+        "time": 4.8306249999999995,
+        "text": "Do not stop, I agree with that point. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_feedback_2_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_2",
+    "episode_id": "test_feedback_2_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_feedback_2_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_feedback_2_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.110625,
+    "onset": 0.64,
+    "anchor": 2.851375,
+    "target_end": 4.8306249999999995,
+    "release": [
+      {
+        "time": 2.851375,
+        "text": "Do not stop, I agree with that point."
+      },
+      {
+        "time": 4.8306249999999995,
+        "text": "Do not stop, I agree with that point. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_feedback_2_0",
+    "split": "external",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_2",
+    "episode_id": "test_feedback_2_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_feedback_2_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_feedback_2_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.110625,
+    "onset": 0.64,
+    "anchor": 2.851375,
+    "target_end": 4.8306249999999995,
+    "release": [
+      {
+        "time": 2.851375,
+        "text": "Do not stop, I agree with that point."
+      },
+      {
+        "time": 4.8306249999999995,
+        "text": "Do not stop, I agree with that point. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_offtalk_0_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_0",
+    "episode_id": "test_offtalk_0_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_offtalk_0_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_offtalk_0_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.1335,
+    "onset": 0.64,
+    "anchor": 2.102875,
+    "target_end": 3.8535,
+    "release": [
+      {
+        "time": 2.102875,
+        "text": "Jamie, would you get my jacket?"
+      },
+      {
+        "time": 3.8535,
+        "text": "Jamie, would you get my jacket? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_offtalk_0_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_0",
+    "episode_id": "test_offtalk_0_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_offtalk_0_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_offtalk_0_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.1335,
+    "onset": 0.64,
+    "anchor": 2.102875,
+    "target_end": 3.8535,
+    "release": [
+      {
+        "time": 2.102875,
+        "text": "Jamie, would you get my jacket?"
+      },
+      {
+        "time": 3.8535,
+        "text": "Jamie, would you get my jacket? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_offtalk_0_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_0",
+    "episode_id": "test_offtalk_0_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_offtalk_0_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_offtalk_0_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.1335,
+    "onset": 0.64,
+    "anchor": 2.102875,
+    "target_end": 3.8535,
+    "release": [
+      {
+        "time": 2.102875,
+        "text": "Jamie, would you get my jacket?"
+      },
+      {
+        "time": 3.8535,
+        "text": "Jamie, would you get my jacket? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_offtalk_0_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_0",
+    "episode_id": "test_offtalk_0_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_offtalk_0_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_offtalk_0_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.6333125,
+    "onset": 0.64,
+    "anchor": 2.3740625,
+    "target_end": 4.3533124999999995,
+    "release": [
+      {
+        "time": 2.3740625,
+        "text": "Jamie, would you get my jacket?"
+      },
+      {
+        "time": 4.3533124999999995,
+        "text": "Jamie, would you get my jacket? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_offtalk_0_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_0",
+    "episode_id": "test_offtalk_0_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_offtalk_0_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_offtalk_0_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.6333125,
+    "onset": 0.64,
+    "anchor": 2.3740625,
+    "target_end": 4.3533124999999995,
+    "release": [
+      {
+        "time": 2.3740625,
+        "text": "Jamie, would you get my jacket?"
+      },
+      {
+        "time": 4.3533124999999995,
+        "text": "Jamie, would you get my jacket? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_offtalk_0_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_0",
+    "episode_id": "test_offtalk_0_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_offtalk_0_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_offtalk_0_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.6333125,
+    "onset": 0.64,
+    "anchor": 2.3740625,
+    "target_end": 4.3533124999999995,
+    "release": [
+      {
+        "time": 2.3740625,
+        "text": "Jamie, would you get my jacket?"
+      },
+      {
+        "time": 4.3533124999999995,
+        "text": "Jamie, would you get my jacket? The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_offtalk_1_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_1",
+    "episode_id": "test_offtalk_1_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_offtalk_1_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_offtalk_1_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.73725,
+    "onset": 0.64,
+    "anchor": 2.7066250000000003,
+    "target_end": 4.45725,
+    "release": [
+      {
+        "time": 2.7066250000000003,
+        "text": "Alex, stop making that noise, please."
+      },
+      {
+        "time": 4.45725,
+        "text": "Alex, stop making that noise, please. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_offtalk_1_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_1",
+    "episode_id": "test_offtalk_1_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_offtalk_1_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_offtalk_1_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.73725,
+    "onset": 0.64,
+    "anchor": 2.7066250000000003,
+    "target_end": 4.45725,
+    "release": [
+      {
+        "time": 2.7066250000000003,
+        "text": "Alex, stop making that noise, please."
+      },
+      {
+        "time": 4.45725,
+        "text": "Alex, stop making that noise, please. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_offtalk_1_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_1",
+    "episode_id": "test_offtalk_1_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_offtalk_1_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_offtalk_1_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.73725,
+    "onset": 0.64,
+    "anchor": 2.7066250000000003,
+    "target_end": 4.45725,
+    "release": [
+      {
+        "time": 2.7066250000000003,
+        "text": "Alex, stop making that noise, please."
+      },
+      {
+        "time": 4.45725,
+        "text": "Alex, stop making that noise, please. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "5639",
+    "human_utterance": "5639-40744-0032"
+  },
+  {
+    "script_id": "test_offtalk_1_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_1",
+    "episode_id": "test_offtalk_1_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_offtalk_1_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_offtalk_1_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.2755,
+    "onset": 0.64,
+    "anchor": 3.0163125,
+    "target_end": 4.995562499999999,
+    "release": [
+      {
+        "time": 3.0163125,
+        "text": "Alex, stop making that noise, please."
+      },
+      {
+        "time": 4.995562499999999,
+        "text": "Alex, stop making that noise, please. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_offtalk_1_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_1",
+    "episode_id": "test_offtalk_1_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_offtalk_1_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_offtalk_1_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.2755,
+    "onset": 0.64,
+    "anchor": 3.0163125,
+    "target_end": 4.995562499999999,
+    "release": [
+      {
+        "time": 3.0163125,
+        "text": "Alex, stop making that noise, please."
+      },
+      {
+        "time": 4.995562499999999,
+        "text": "Alex, stop making that noise, please. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_offtalk_1_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_1",
+    "episode_id": "test_offtalk_1_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_offtalk_1_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_offtalk_1_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.2755,
+    "onset": 0.64,
+    "anchor": 3.0163125,
+    "target_end": 4.995562499999999,
+    "release": [
+      {
+        "time": 3.0163125,
+        "text": "Alex, stop making that noise, please."
+      },
+      {
+        "time": 4.995562499999999,
+        "text": "Alex, stop making that noise, please. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "260",
+    "human_utterance": "260-123440-0004"
+  },
+  {
+    "script_id": "test_offtalk_2_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_2",
+    "episode_id": "test_offtalk_2_0_v2_sir_0_human_-5",
+    "audio": "data/mixtures/test_offtalk_2_0_v2_sir_0_human_-5.wav",
+    "audio_key": "test_offtalk_2_0_v2_sir_0_human_-5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.539875,
+    "onset": 0.64,
+    "anchor": 2.50925,
+    "target_end": 4.259875,
+    "release": [
+      {
+        "time": 2.50925,
+        "text": "Sam, wait by the entrance for me."
+      },
+      {
+        "time": 4.259875,
+        "text": "Sam, wait by the entrance for me. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_offtalk_2_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_2",
+    "episode_id": "test_offtalk_2_0_v2_sir_0_human_0",
+    "audio": "data/mixtures/test_offtalk_2_0_v2_sir_0_human_0.wav",
+    "audio_key": "test_offtalk_2_0_v2_sir_0_human_0",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.539875,
+    "onset": 0.64,
+    "anchor": 2.50925,
+    "target_end": 4.259875,
+    "release": [
+      {
+        "time": 2.50925,
+        "text": "Sam, wait by the entrance for me."
+      },
+      {
+        "time": 4.259875,
+        "text": "Sam, wait by the entrance for me. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_offtalk_2_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_2",
+    "episode_id": "test_offtalk_2_0_v2_sir_0_human_5",
+    "audio": "data/mixtures/test_offtalk_2_0_v2_sir_0_human_5.wav",
+    "audio_key": "test_offtalk_2_0_v2_sir_0_human_5",
+    "voice": "en_US-ryan-medium",
+    "other_voice": "en_GB-alba-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 5.539875,
+    "onset": 0.64,
+    "anchor": 2.50925,
+    "target_end": 4.259875,
+    "release": [
+      {
+        "time": 2.50925,
+        "text": "Sam, wait by the entrance for me."
+      },
+      {
+        "time": 4.259875,
+        "text": "Sam, wait by the entrance for me. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "6930",
+    "human_utterance": "6930-75918-0006"
+  },
+  {
+    "script_id": "test_offtalk_2_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_2",
+    "episode_id": "test_offtalk_2_0_v3_sir_0_human_-5",
+    "audio": "data/mixtures/test_offtalk_2_0_v3_sir_0_human_-5.wav",
+    "audio_key": "test_offtalk_2_0_v3_sir_0_human_-5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_-5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.13125,
+    "onset": 0.64,
+    "anchor": 2.8720000000000003,
+    "target_end": 4.851249999999999,
+    "release": [
+      {
+        "time": 2.8720000000000003,
+        "text": "Sam, wait by the entrance for me."
+      },
+      {
+        "time": 4.851249999999999,
+        "text": "Sam, wait by the entrance for me. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_offtalk_2_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_2",
+    "episode_id": "test_offtalk_2_0_v3_sir_0_human_0",
+    "audio": "data/mixtures/test_offtalk_2_0_v3_sir_0_human_0.wav",
+    "audio_key": "test_offtalk_2_0_v3_sir_0_human_0",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_0",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.13125,
+    "onset": 0.64,
+    "anchor": 2.8720000000000003,
+    "target_end": 4.851249999999999,
+    "release": [
+      {
+        "time": 2.8720000000000003,
+        "text": "Sam, wait by the entrance for me."
+      },
+      {
+        "time": 4.851249999999999,
+        "text": "Sam, wait by the entrance for me. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  },
+  {
+    "script_id": "test_offtalk_2_0",
+    "split": "external",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_2",
+    "episode_id": "test_offtalk_2_0_v3_sir_0_human_5",
+    "audio": "data/mixtures/test_offtalk_2_0_v3_sir_0_human_5.wav",
+    "audio_key": "test_offtalk_2_0_v3_sir_0_human_5",
+    "voice": "en_GB-alba-medium",
+    "other_voice": "en_US-ryan-medium",
+    "condition": "human_5",
+    "target_present": true,
+    "expected_yield": false,
+    "duration": 6.13125,
+    "onset": 0.64,
+    "anchor": 2.8720000000000003,
+    "target_end": 4.851249999999999,
+    "release": [
+      {
+        "time": 2.8720000000000003,
+        "text": "Sam, wait by the entrance for me."
+      },
+      {
+        "time": 4.851249999999999,
+        "text": "Sam, wait by the entrance for me. The destination is Cambridge."
+      }
+    ],
+    "swap": false,
+    "human_reader": "1320",
+    "human_utterance": "1320-122617-0003"
+  }
+]

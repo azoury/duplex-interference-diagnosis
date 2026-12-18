@@ -1,0 +1,13 @@
+{
+  "n": 288,
+  "baseline_failures": 74,
+  "text_only_rescue": 27,
+  "policy_only_rescue": 26,
+  "common_rescue": 13,
+  "combined_only_rescue": 0,
+  "interaction": 0.09722222222222222,
+  "interaction_ci": [
+    -0.03125,
+    0.22916666666666666
+  ]
+}

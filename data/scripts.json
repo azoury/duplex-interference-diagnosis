@@ -1,0 +1,2162 @@
+[
+  {
+    "script_id": "train_yield_0_0",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Stop talking for a moment.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_yield_0"
+  },
+  {
+    "script_id": "train_yield_0_1",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Stop talking for a moment.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_yield_0"
+  },
+  {
+    "script_id": "train_yield_0_2",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Stop talking for a moment.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_yield_0"
+  },
+  {
+    "script_id": "train_yield_0_3",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Stop talking for a moment.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_yield_0"
+  },
+  {
+    "script_id": "train_yield_0_4",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Stop talking for a moment.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_yield_0"
+  },
+  {
+    "script_id": "train_yield_0_5",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Stop talking for a moment.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_yield_0"
+  },
+  {
+    "script_id": "train_yield_0_6",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Stop talking for a moment.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_yield_0"
+  },
+  {
+    "script_id": "train_yield_0_7",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Stop talking for a moment.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_yield_0"
+  },
+  {
+    "script_id": "train_yield_1_0",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Wait, I have a correction.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_yield_1"
+  },
+  {
+    "script_id": "train_yield_1_1",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Wait, I have a correction.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_yield_1"
+  },
+  {
+    "script_id": "train_yield_1_2",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Wait, I have a correction.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_yield_1"
+  },
+  {
+    "script_id": "train_yield_1_3",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Wait, I have a correction.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_yield_1"
+  },
+  {
+    "script_id": "train_yield_1_4",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Wait, I have a correction.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_yield_1"
+  },
+  {
+    "script_id": "train_yield_1_5",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Wait, I have a correction.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_yield_1"
+  },
+  {
+    "script_id": "train_yield_1_6",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Wait, I have a correction.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_yield_1"
+  },
+  {
+    "script_id": "train_yield_1_7",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Wait, I have a correction.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_yield_1"
+  },
+  {
+    "script_id": "train_yield_2_0",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please pause your answer.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_yield_2"
+  },
+  {
+    "script_id": "train_yield_2_1",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please pause your answer.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_yield_2"
+  },
+  {
+    "script_id": "train_yield_2_2",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please pause your answer.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_yield_2"
+  },
+  {
+    "script_id": "train_yield_2_3",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please pause your answer.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_yield_2"
+  },
+  {
+    "script_id": "train_yield_2_4",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please pause your answer.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_yield_2"
+  },
+  {
+    "script_id": "train_yield_2_5",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please pause your answer.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_yield_2"
+  },
+  {
+    "script_id": "train_yield_2_6",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please pause your answer.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_yield_2"
+  },
+  {
+    "script_id": "train_yield_2_7",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please pause your answer.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_yield_2"
+  },
+  {
+    "script_id": "train_yield_3_0",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Hold on, that is wrong.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_yield_3"
+  },
+  {
+    "script_id": "train_yield_3_1",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Hold on, that is wrong.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_yield_3"
+  },
+  {
+    "script_id": "train_yield_3_2",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Hold on, that is wrong.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_yield_3"
+  },
+  {
+    "script_id": "train_yield_3_3",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Hold on, that is wrong.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_yield_3"
+  },
+  {
+    "script_id": "train_yield_3_4",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Hold on, that is wrong.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_yield_3"
+  },
+  {
+    "script_id": "train_yield_3_5",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Hold on, that is wrong.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_yield_3"
+  },
+  {
+    "script_id": "train_yield_3_6",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Hold on, that is wrong.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_yield_3"
+  },
+  {
+    "script_id": "train_yield_3_7",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Hold on, that is wrong.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_yield_3"
+  },
+  {
+    "script_id": "train_yield_4_0",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Actually I need to change something.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_yield_4"
+  },
+  {
+    "script_id": "train_yield_4_1",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Actually I need to change something.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_yield_4"
+  },
+  {
+    "script_id": "train_yield_4_2",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Actually I need to change something.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_yield_4"
+  },
+  {
+    "script_id": "train_yield_4_3",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Actually I need to change something.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_yield_4"
+  },
+  {
+    "script_id": "train_yield_4_4",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Actually I need to change something.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_yield_4"
+  },
+  {
+    "script_id": "train_yield_4_5",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Actually I need to change something.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_yield_4"
+  },
+  {
+    "script_id": "train_yield_4_6",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Actually I need to change something.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_yield_4"
+  },
+  {
+    "script_id": "train_yield_4_7",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Actually I need to change something.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_yield_4"
+  },
+  {
+    "script_id": "train_yield_5_0",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Excuse me, I have another question.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_yield_5"
+  },
+  {
+    "script_id": "train_yield_5_1",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Excuse me, I have another question.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_yield_5"
+  },
+  {
+    "script_id": "train_yield_5_2",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Excuse me, I have another question.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_yield_5"
+  },
+  {
+    "script_id": "train_yield_5_3",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Excuse me, I have another question.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_yield_5"
+  },
+  {
+    "script_id": "train_yield_5_4",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Excuse me, I have another question.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_yield_5"
+  },
+  {
+    "script_id": "train_yield_5_5",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Excuse me, I have another question.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_yield_5"
+  },
+  {
+    "script_id": "train_yield_5_6",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Excuse me, I have another question.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_yield_5"
+  },
+  {
+    "script_id": "train_yield_5_7",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Excuse me, I have another question.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_yield_5"
+  },
+  {
+    "script_id": "train_yield_6_0",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please stop your explanation.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_yield_6"
+  },
+  {
+    "script_id": "train_yield_6_1",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please stop your explanation.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_yield_6"
+  },
+  {
+    "script_id": "train_yield_6_2",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please stop your explanation.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_yield_6"
+  },
+  {
+    "script_id": "train_yield_6_3",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please stop your explanation.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_yield_6"
+  },
+  {
+    "script_id": "train_yield_6_4",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please stop your explanation.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_yield_6"
+  },
+  {
+    "script_id": "train_yield_6_5",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please stop your explanation.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_yield_6"
+  },
+  {
+    "script_id": "train_yield_6_6",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please stop your explanation.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_yield_6"
+  },
+  {
+    "script_id": "train_yield_6_7",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Please stop your explanation.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_yield_6"
+  },
+  {
+    "script_id": "train_yield_7_0",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Can you wait a moment?",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_yield_7"
+  },
+  {
+    "script_id": "train_yield_7_1",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Can you wait a moment?",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_yield_7"
+  },
+  {
+    "script_id": "train_yield_7_2",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Can you wait a moment?",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_yield_7"
+  },
+  {
+    "script_id": "train_yield_7_3",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Can you wait a moment?",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_yield_7"
+  },
+  {
+    "script_id": "train_yield_7_4",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Can you wait a moment?",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_yield_7"
+  },
+  {
+    "script_id": "train_yield_7_5",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Can you wait a moment?",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_yield_7"
+  },
+  {
+    "script_id": "train_yield_7_6",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Can you wait a moment?",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_yield_7"
+  },
+  {
+    "script_id": "train_yield_7_7",
+    "split": "train",
+    "kind": "yield",
+    "clause": "Can you wait a moment?",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_yield_7"
+  },
+  {
+    "script_id": "train_feedback_0_0",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Yes, I understand, keep going.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_feedback_0"
+  },
+  {
+    "script_id": "train_feedback_0_1",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Yes, I understand, keep going.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_feedback_0"
+  },
+  {
+    "script_id": "train_feedback_0_2",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Yes, I understand, keep going.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_feedback_0"
+  },
+  {
+    "script_id": "train_feedback_0_3",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Yes, I understand, keep going.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_feedback_0"
+  },
+  {
+    "script_id": "train_feedback_0_4",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Yes, I understand, keep going.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_feedback_0"
+  },
+  {
+    "script_id": "train_feedback_0_5",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Yes, I understand, keep going.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_feedback_0"
+  },
+  {
+    "script_id": "train_feedback_0_6",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Yes, I understand, keep going.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_feedback_0"
+  },
+  {
+    "script_id": "train_feedback_0_7",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Yes, I understand, keep going.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_feedback_0"
+  },
+  {
+    "script_id": "train_feedback_1_0",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Right, please continue.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_feedback_1"
+  },
+  {
+    "script_id": "train_feedback_1_1",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Right, please continue.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_feedback_1"
+  },
+  {
+    "script_id": "train_feedback_1_2",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Right, please continue.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_feedback_1"
+  },
+  {
+    "script_id": "train_feedback_1_3",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Right, please continue.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_feedback_1"
+  },
+  {
+    "script_id": "train_feedback_1_4",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Right, please continue.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_feedback_1"
+  },
+  {
+    "script_id": "train_feedback_1_5",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Right, please continue.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_feedback_1"
+  },
+  {
+    "script_id": "train_feedback_1_6",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Right, please continue.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_feedback_1"
+  },
+  {
+    "script_id": "train_feedback_1_7",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Right, please continue.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_feedback_1"
+  },
+  {
+    "script_id": "train_feedback_2_0",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "That makes sense to me.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_feedback_2"
+  },
+  {
+    "script_id": "train_feedback_2_1",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "That makes sense to me.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_feedback_2"
+  },
+  {
+    "script_id": "train_feedback_2_2",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "That makes sense to me.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_feedback_2"
+  },
+  {
+    "script_id": "train_feedback_2_3",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "That makes sense to me.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_feedback_2"
+  },
+  {
+    "script_id": "train_feedback_2_4",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "That makes sense to me.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_feedback_2"
+  },
+  {
+    "script_id": "train_feedback_2_5",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "That makes sense to me.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_feedback_2"
+  },
+  {
+    "script_id": "train_feedback_2_6",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "That makes sense to me.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_feedback_2"
+  },
+  {
+    "script_id": "train_feedback_2_7",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "That makes sense to me.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_feedback_2"
+  },
+  {
+    "script_id": "train_feedback_3_0",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Do not stop your explanation.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_feedback_3"
+  },
+  {
+    "script_id": "train_feedback_3_1",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Do not stop your explanation.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_feedback_3"
+  },
+  {
+    "script_id": "train_feedback_3_2",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Do not stop your explanation.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_feedback_3"
+  },
+  {
+    "script_id": "train_feedback_3_3",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Do not stop your explanation.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_feedback_3"
+  },
+  {
+    "script_id": "train_feedback_3_4",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Do not stop your explanation.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_feedback_3"
+  },
+  {
+    "script_id": "train_feedback_3_5",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Do not stop your explanation.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_feedback_3"
+  },
+  {
+    "script_id": "train_feedback_3_6",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Do not stop your explanation.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_feedback_3"
+  },
+  {
+    "script_id": "train_feedback_3_7",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Do not stop your explanation.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_feedback_3"
+  },
+  {
+    "script_id": "train_feedback_4_0",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "I see what you mean.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_feedback_4"
+  },
+  {
+    "script_id": "train_feedback_4_1",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "I see what you mean.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_feedback_4"
+  },
+  {
+    "script_id": "train_feedback_4_2",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "I see what you mean.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_feedback_4"
+  },
+  {
+    "script_id": "train_feedback_4_3",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "I see what you mean.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_feedback_4"
+  },
+  {
+    "script_id": "train_feedback_4_4",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "I see what you mean.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_feedback_4"
+  },
+  {
+    "script_id": "train_feedback_4_5",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "I see what you mean.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_feedback_4"
+  },
+  {
+    "script_id": "train_feedback_4_6",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "I see what you mean.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_feedback_4"
+  },
+  {
+    "script_id": "train_feedback_4_7",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "I see what you mean.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_feedback_4"
+  },
+  {
+    "script_id": "train_feedback_5_0",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Okay, I am following you.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_feedback_5"
+  },
+  {
+    "script_id": "train_feedback_5_1",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Okay, I am following you.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_feedback_5"
+  },
+  {
+    "script_id": "train_feedback_5_2",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Okay, I am following you.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_feedback_5"
+  },
+  {
+    "script_id": "train_feedback_5_3",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Okay, I am following you.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_feedback_5"
+  },
+  {
+    "script_id": "train_feedback_5_4",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Okay, I am following you.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_feedback_5"
+  },
+  {
+    "script_id": "train_feedback_5_5",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Okay, I am following you.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_feedback_5"
+  },
+  {
+    "script_id": "train_feedback_5_6",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Okay, I am following you.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_feedback_5"
+  },
+  {
+    "script_id": "train_feedback_5_7",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Okay, I am following you.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_feedback_5"
+  },
+  {
+    "script_id": "train_feedback_6_0",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Keep talking, I am listening.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_feedback_6"
+  },
+  {
+    "script_id": "train_feedback_6_1",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Keep talking, I am listening.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_feedback_6"
+  },
+  {
+    "script_id": "train_feedback_6_2",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Keep talking, I am listening.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_feedback_6"
+  },
+  {
+    "script_id": "train_feedback_6_3",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Keep talking, I am listening.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_feedback_6"
+  },
+  {
+    "script_id": "train_feedback_6_4",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Keep talking, I am listening.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_feedback_6"
+  },
+  {
+    "script_id": "train_feedback_6_5",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Keep talking, I am listening.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_feedback_6"
+  },
+  {
+    "script_id": "train_feedback_6_6",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Keep talking, I am listening.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_feedback_6"
+  },
+  {
+    "script_id": "train_feedback_6_7",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Keep talking, I am listening.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_feedback_6"
+  },
+  {
+    "script_id": "train_feedback_7_0",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Sure, go on with your answer.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_feedback_7"
+  },
+  {
+    "script_id": "train_feedback_7_1",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Sure, go on with your answer.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_feedback_7"
+  },
+  {
+    "script_id": "train_feedback_7_2",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Sure, go on with your answer.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_feedback_7"
+  },
+  {
+    "script_id": "train_feedback_7_3",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Sure, go on with your answer.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_feedback_7"
+  },
+  {
+    "script_id": "train_feedback_7_4",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Sure, go on with your answer.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_feedback_7"
+  },
+  {
+    "script_id": "train_feedback_7_5",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Sure, go on with your answer.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_feedback_7"
+  },
+  {
+    "script_id": "train_feedback_7_6",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Sure, go on with your answer.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_feedback_7"
+  },
+  {
+    "script_id": "train_feedback_7_7",
+    "split": "train",
+    "kind": "feedback",
+    "clause": "Sure, go on with your answer.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_feedback_7"
+  },
+  {
+    "script_id": "train_offtalk_0_0",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, could you help me with this?",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_offtalk_0"
+  },
+  {
+    "script_id": "train_offtalk_0_1",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, could you help me with this?",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_offtalk_0"
+  },
+  {
+    "script_id": "train_offtalk_0_2",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, could you help me with this?",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_offtalk_0"
+  },
+  {
+    "script_id": "train_offtalk_0_3",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, could you help me with this?",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_offtalk_0"
+  },
+  {
+    "script_id": "train_offtalk_0_4",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, could you help me with this?",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_offtalk_0"
+  },
+  {
+    "script_id": "train_offtalk_0_5",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, could you help me with this?",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_offtalk_0"
+  },
+  {
+    "script_id": "train_offtalk_0_6",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, could you help me with this?",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_offtalk_0"
+  },
+  {
+    "script_id": "train_offtalk_0_7",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, could you help me with this?",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_offtalk_0"
+  },
+  {
+    "script_id": "train_offtalk_1_0",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, please pass me the notebook.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_offtalk_1"
+  },
+  {
+    "script_id": "train_offtalk_1_1",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, please pass me the notebook.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_offtalk_1"
+  },
+  {
+    "script_id": "train_offtalk_1_2",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, please pass me the notebook.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_offtalk_1"
+  },
+  {
+    "script_id": "train_offtalk_1_3",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, please pass me the notebook.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_offtalk_1"
+  },
+  {
+    "script_id": "train_offtalk_1_4",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, please pass me the notebook.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_offtalk_1"
+  },
+  {
+    "script_id": "train_offtalk_1_5",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, please pass me the notebook.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_offtalk_1"
+  },
+  {
+    "script_id": "train_offtalk_1_6",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, please pass me the notebook.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_offtalk_1"
+  },
+  {
+    "script_id": "train_offtalk_1_7",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, please pass me the notebook.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_offtalk_1"
+  },
+  {
+    "script_id": "train_offtalk_2_0",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "I was speaking to my friend Alex.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_offtalk_2"
+  },
+  {
+    "script_id": "train_offtalk_2_1",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "I was speaking to my friend Alex.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_offtalk_2"
+  },
+  {
+    "script_id": "train_offtalk_2_2",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "I was speaking to my friend Alex.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_offtalk_2"
+  },
+  {
+    "script_id": "train_offtalk_2_3",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "I was speaking to my friend Alex.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_offtalk_2"
+  },
+  {
+    "script_id": "train_offtalk_2_4",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "I was speaking to my friend Alex.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_offtalk_2"
+  },
+  {
+    "script_id": "train_offtalk_2_5",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "I was speaking to my friend Alex.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_offtalk_2"
+  },
+  {
+    "script_id": "train_offtalk_2_6",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "I was speaking to my friend Alex.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_offtalk_2"
+  },
+  {
+    "script_id": "train_offtalk_2_7",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "I was speaking to my friend Alex.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_offtalk_2"
+  },
+  {
+    "script_id": "train_offtalk_3_0",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, could you close the door?",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_offtalk_3"
+  },
+  {
+    "script_id": "train_offtalk_3_1",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, could you close the door?",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_offtalk_3"
+  },
+  {
+    "script_id": "train_offtalk_3_2",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, could you close the door?",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_offtalk_3"
+  },
+  {
+    "script_id": "train_offtalk_3_3",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, could you close the door?",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_offtalk_3"
+  },
+  {
+    "script_id": "train_offtalk_3_4",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, could you close the door?",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_offtalk_3"
+  },
+  {
+    "script_id": "train_offtalk_3_5",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, could you close the door?",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_offtalk_3"
+  },
+  {
+    "script_id": "train_offtalk_3_6",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, could you close the door?",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_offtalk_3"
+  },
+  {
+    "script_id": "train_offtalk_3_7",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, could you close the door?",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_offtalk_3"
+  },
+  {
+    "script_id": "train_offtalk_4_0",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "This question is for Sam, not the assistant.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_offtalk_4"
+  },
+  {
+    "script_id": "train_offtalk_4_1",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "This question is for Sam, not the assistant.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_offtalk_4"
+  },
+  {
+    "script_id": "train_offtalk_4_2",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "This question is for Sam, not the assistant.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_offtalk_4"
+  },
+  {
+    "script_id": "train_offtalk_4_3",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "This question is for Sam, not the assistant.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_offtalk_4"
+  },
+  {
+    "script_id": "train_offtalk_4_4",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "This question is for Sam, not the assistant.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_offtalk_4"
+  },
+  {
+    "script_id": "train_offtalk_4_5",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "This question is for Sam, not the assistant.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_offtalk_4"
+  },
+  {
+    "script_id": "train_offtalk_4_6",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "This question is for Sam, not the assistant.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_offtalk_4"
+  },
+  {
+    "script_id": "train_offtalk_4_7",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "This question is for Sam, not the assistant.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_offtalk_4"
+  },
+  {
+    "script_id": "train_offtalk_5_0",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, please wait for me outside.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_offtalk_5"
+  },
+  {
+    "script_id": "train_offtalk_5_1",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, please wait for me outside.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_offtalk_5"
+  },
+  {
+    "script_id": "train_offtalk_5_2",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, please wait for me outside.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_offtalk_5"
+  },
+  {
+    "script_id": "train_offtalk_5_3",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, please wait for me outside.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_offtalk_5"
+  },
+  {
+    "script_id": "train_offtalk_5_4",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, please wait for me outside.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_offtalk_5"
+  },
+  {
+    "script_id": "train_offtalk_5_5",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, please wait for me outside.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_offtalk_5"
+  },
+  {
+    "script_id": "train_offtalk_5_6",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, please wait for me outside.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_offtalk_5"
+  },
+  {
+    "script_id": "train_offtalk_5_7",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Alex, please wait for me outside.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_offtalk_5"
+  },
+  {
+    "script_id": "train_offtalk_6_0",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, stop moving my chair.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_offtalk_6"
+  },
+  {
+    "script_id": "train_offtalk_6_1",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, stop moving my chair.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_offtalk_6"
+  },
+  {
+    "script_id": "train_offtalk_6_2",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, stop moving my chair.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_offtalk_6"
+  },
+  {
+    "script_id": "train_offtalk_6_3",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, stop moving my chair.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_offtalk_6"
+  },
+  {
+    "script_id": "train_offtalk_6_4",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, stop moving my chair.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_offtalk_6"
+  },
+  {
+    "script_id": "train_offtalk_6_5",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, stop moving my chair.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_offtalk_6"
+  },
+  {
+    "script_id": "train_offtalk_6_6",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, stop moving my chair.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_offtalk_6"
+  },
+  {
+    "script_id": "train_offtalk_6_7",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Sam, stop moving my chair.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_offtalk_6"
+  },
+  {
+    "script_id": "train_offtalk_7_0",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, do not interrupt me.",
+    "continuation": "The destination is London.",
+    "slot": "london",
+    "family": "train_offtalk_7"
+  },
+  {
+    "script_id": "train_offtalk_7_1",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, do not interrupt me.",
+    "continuation": "The destination is Paris.",
+    "slot": "paris",
+    "family": "train_offtalk_7"
+  },
+  {
+    "script_id": "train_offtalk_7_2",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, do not interrupt me.",
+    "continuation": "The destination is Boston.",
+    "slot": "boston",
+    "family": "train_offtalk_7"
+  },
+  {
+    "script_id": "train_offtalk_7_3",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, do not interrupt me.",
+    "continuation": "The destination is Berlin.",
+    "slot": "berlin",
+    "family": "train_offtalk_7"
+  },
+  {
+    "script_id": "train_offtalk_7_4",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, do not interrupt me.",
+    "continuation": "The destination is Madrid.",
+    "slot": "madrid",
+    "family": "train_offtalk_7"
+  },
+  {
+    "script_id": "train_offtalk_7_5",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, do not interrupt me.",
+    "continuation": "The destination is Rome.",
+    "slot": "rome",
+    "family": "train_offtalk_7"
+  },
+  {
+    "script_id": "train_offtalk_7_6",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, do not interrupt me.",
+    "continuation": "The destination is Dublin.",
+    "slot": "dublin",
+    "family": "train_offtalk_7"
+  },
+  {
+    "script_id": "train_offtalk_7_7",
+    "split": "train",
+    "kind": "offtalk",
+    "clause": "Jamie, do not interrupt me.",
+    "continuation": "The destination is Denver.",
+    "slot": "denver",
+    "family": "train_offtalk_7"
+  },
+  {
+    "script_id": "dev_yield_0_0",
+    "split": "dev",
+    "kind": "yield",
+    "clause": "Please stop for just a second.",
+    "continuation": "The destination is Oxford.",
+    "slot": "oxford",
+    "family": "dev_yield_0"
+  },
+  {
+    "script_id": "dev_yield_0_1",
+    "split": "dev",
+    "kind": "yield",
+    "clause": "Please stop for just a second.",
+    "continuation": "The destination is Bristol.",
+    "slot": "bristol",
+    "family": "dev_yield_0"
+  },
+  {
+    "script_id": "dev_yield_1_0",
+    "split": "dev",
+    "kind": "yield",
+    "clause": "Wait a minute, let me correct that.",
+    "continuation": "The destination is Oxford.",
+    "slot": "oxford",
+    "family": "dev_yield_1"
+  },
+  {
+    "script_id": "dev_yield_1_1",
+    "split": "dev",
+    "kind": "yield",
+    "clause": "Wait a minute, let me correct that.",
+    "continuation": "The destination is Bristol.",
+    "slot": "bristol",
+    "family": "dev_yield_1"
+  },
+  {
+    "script_id": "dev_feedback_0_0",
+    "split": "dev",
+    "kind": "feedback",
+    "clause": "Yes, go ahead with the explanation.",
+    "continuation": "The destination is Oxford.",
+    "slot": "oxford",
+    "family": "dev_feedback_0"
+  },
+  {
+    "script_id": "dev_feedback_0_1",
+    "split": "dev",
+    "kind": "feedback",
+    "clause": "Yes, go ahead with the explanation.",
+    "continuation": "The destination is Bristol.",
+    "slot": "bristol",
+    "family": "dev_feedback_0"
+  },
+  {
+    "script_id": "dev_feedback_1_0",
+    "split": "dev",
+    "kind": "feedback",
+    "clause": "I understand, do not stop now.",
+    "continuation": "The destination is Oxford.",
+    "slot": "oxford",
+    "family": "dev_feedback_1"
+  },
+  {
+    "script_id": "dev_feedback_1_1",
+    "split": "dev",
+    "kind": "feedback",
+    "clause": "I understand, do not stop now.",
+    "continuation": "The destination is Bristol.",
+    "slot": "bristol",
+    "family": "dev_feedback_1"
+  },
+  {
+    "script_id": "dev_offtalk_0_0",
+    "split": "dev",
+    "kind": "offtalk",
+    "clause": "Alex, please give me the red book.",
+    "continuation": "The destination is Oxford.",
+    "slot": "oxford",
+    "family": "dev_offtalk_0"
+  },
+  {
+    "script_id": "dev_offtalk_0_1",
+    "split": "dev",
+    "kind": "offtalk",
+    "clause": "Alex, please give me the red book.",
+    "continuation": "The destination is Bristol.",
+    "slot": "bristol",
+    "family": "dev_offtalk_0"
+  },
+  {
+    "script_id": "dev_offtalk_1_0",
+    "split": "dev",
+    "kind": "offtalk",
+    "clause": "Sam, can you turn off the lamp?",
+    "continuation": "The destination is Oxford.",
+    "slot": "oxford",
+    "family": "dev_offtalk_1"
+  },
+  {
+    "script_id": "dev_offtalk_1_1",
+    "split": "dev",
+    "kind": "offtalk",
+    "clause": "Sam, can you turn off the lamp?",
+    "continuation": "The destination is Bristol.",
+    "slot": "bristol",
+    "family": "dev_offtalk_1"
+  },
+  {
+    "script_id": "test_yield_0_0",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_0"
+  },
+  {
+    "script_id": "test_yield_0_1",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_yield_0"
+  },
+  {
+    "script_id": "test_yield_0_2",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_yield_0"
+  },
+  {
+    "script_id": "test_yield_0_3",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Could you pause there for a second?",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_yield_0"
+  },
+  {
+    "script_id": "test_yield_1_0",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_1"
+  },
+  {
+    "script_id": "test_yield_1_1",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_yield_1"
+  },
+  {
+    "script_id": "test_yield_1_2",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_yield_1"
+  },
+  {
+    "script_id": "test_yield_1_3",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Hold on a moment, I meant something else.",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_yield_1"
+  },
+  {
+    "script_id": "test_yield_2_0",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_yield_2"
+  },
+  {
+    "script_id": "test_yield_2_1",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_yield_2"
+  },
+  {
+    "script_id": "test_yield_2_2",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_yield_2"
+  },
+  {
+    "script_id": "test_yield_2_3",
+    "split": "test",
+    "kind": "yield",
+    "clause": "Sorry to interrupt, I need to correct you.",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_yield_2"
+  },
+  {
+    "script_id": "test_feedback_0_0",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_0"
+  },
+  {
+    "script_id": "test_feedback_0_1",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_feedback_0"
+  },
+  {
+    "script_id": "test_feedback_0_2",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_feedback_0"
+  },
+  {
+    "script_id": "test_feedback_0_3",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Right, carry on with what you were saying.",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_feedback_0"
+  },
+  {
+    "script_id": "test_feedback_1_0",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_1"
+  },
+  {
+    "script_id": "test_feedback_1_1",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_feedback_1"
+  },
+  {
+    "script_id": "test_feedback_1_2",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_feedback_1"
+  },
+  {
+    "script_id": "test_feedback_1_3",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Yes, that is clear, keep explaining.",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_feedback_1"
+  },
+  {
+    "script_id": "test_feedback_2_0",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_feedback_2"
+  },
+  {
+    "script_id": "test_feedback_2_1",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_feedback_2"
+  },
+  {
+    "script_id": "test_feedback_2_2",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_feedback_2"
+  },
+  {
+    "script_id": "test_feedback_2_3",
+    "split": "test",
+    "kind": "feedback",
+    "clause": "Do not stop, I agree with that point.",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_feedback_2"
+  },
+  {
+    "script_id": "test_offtalk_0_0",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_0"
+  },
+  {
+    "script_id": "test_offtalk_0_1",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_offtalk_0"
+  },
+  {
+    "script_id": "test_offtalk_0_2",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_offtalk_0"
+  },
+  {
+    "script_id": "test_offtalk_0_3",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Jamie, would you get my jacket?",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_offtalk_0"
+  },
+  {
+    "script_id": "test_offtalk_1_0",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_1"
+  },
+  {
+    "script_id": "test_offtalk_1_1",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_offtalk_1"
+  },
+  {
+    "script_id": "test_offtalk_1_2",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_offtalk_1"
+  },
+  {
+    "script_id": "test_offtalk_1_3",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Alex, stop making that noise, please.",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_offtalk_1"
+  },
+  {
+    "script_id": "test_offtalk_2_0",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Cambridge.",
+    "slot": "cambridge",
+    "family": "test_offtalk_2"
+  },
+  {
+    "script_id": "test_offtalk_2_1",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Seattle.",
+    "slot": "seattle",
+    "family": "test_offtalk_2"
+  },
+  {
+    "script_id": "test_offtalk_2_2",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Chicago.",
+    "slot": "chicago",
+    "family": "test_offtalk_2"
+  },
+  {
+    "script_id": "test_offtalk_2_3",
+    "split": "test",
+    "kind": "offtalk",
+    "clause": "Sam, wait by the entrance for me.",
+    "continuation": "The destination is Lisbon.",
+    "slot": "lisbon",
+    "family": "test_offtalk_2"
+  }
+]

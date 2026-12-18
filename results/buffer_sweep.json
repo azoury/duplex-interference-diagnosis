@@ -1,0 +1,98 @@
+[
+  {
+    "system": "Speaker + learned",
+    "buffer_ms": 0,
+    "n": 296,
+    "action": 0.7635135135135135,
+    "yield_success": 0.5729166666666666,
+    "execution_lag_seconds": 0.0
+  },
+  {
+    "system": "Speaker + learned",
+    "buffer_ms": 80,
+    "n": 296,
+    "action": 0.7635135135135135,
+    "yield_success": 0.5729166666666666,
+    "execution_lag_seconds": 0.08
+  },
+  {
+    "system": "Speaker + learned",
+    "buffer_ms": 320,
+    "n": 296,
+    "action": 0.7533783783783784,
+    "yield_success": 0.5416666666666666,
+    "execution_lag_seconds": 0.32
+  },
+  {
+    "system": "Speaker + learned",
+    "buffer_ms": 640,
+    "n": 296,
+    "action": 0.7398648648648649,
+    "yield_success": 0.5,
+    "execution_lag_seconds": 0.64
+  },
+  {
+    "system": "Reference text + learned",
+    "buffer_ms": 0,
+    "n": 296,
+    "action": 0.7837837837837838,
+    "yield_success": 0.6666666666666666,
+    "execution_lag_seconds": 0.0
+  },
+  {
+    "system": "Reference text + learned",
+    "buffer_ms": 80,
+    "n": 296,
+    "action": 0.7837837837837838,
+    "yield_success": 0.6666666666666666,
+    "execution_lag_seconds": 0.08
+  },
+  {
+    "system": "Reference text + learned",
+    "buffer_ms": 320,
+    "n": 296,
+    "action": 0.7837837837837838,
+    "yield_success": 0.6666666666666666,
+    "execution_lag_seconds": 0.32
+  },
+  {
+    "system": "Reference text + learned",
+    "buffer_ms": 640,
+    "n": 296,
+    "action": 0.7837837837837838,
+    "yield_success": 0.6666666666666666,
+    "execution_lag_seconds": 0.64
+  },
+  {
+    "system": "Privileged action ceiling",
+    "buffer_ms": 0,
+    "n": 296,
+    "action": 1.0,
+    "yield_success": 1.0,
+    "execution_lag_seconds": 0.0
+  },
+  {
+    "system": "Privileged action ceiling",
+    "buffer_ms": 80,
+    "n": 296,
+    "action": 1.0,
+    "yield_success": 1.0,
+    "execution_lag_seconds": 0.08
+  },
+  {
+    "system": "Privileged action ceiling",
+    "buffer_ms": 320,
+    "n": 296,
+    "action": 1.0,
+    "yield_success": 1.0,
+    "execution_lag_seconds": 0.32
+  },
+  {
+    "system": "Privileged action ceiling",
+    "buffer_ms": 640,
+    "n": 296,
+    "action": 1.0,
+    "yield_success": 1.0,
+    "execution_lag_seconds": 0.64
+  }
+]
