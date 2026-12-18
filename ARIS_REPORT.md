@@ -49,5 +49,6 @@ AI review. Each corresponding Markdown record is in review-stage/.
 English paper, official LaTeX styles, experiment code, exact manifests, saved
 features/results and reproducibility instructions are packaged. Downloaded model
 weights and the Python environment are excluded. A separate evidence archive
-contains all manifest-referenced input waveforms. GitHub publication requires
-an authenticated browser session; no inaccessible or invented URL is accepted.
+contains all manifest-referenced input waveforms. Public code repository:
+https://github.com/azoury/duplex-interference-diagnosis . The repository contains
+browsable source, paper, summaries and an archive of complete saved observations.

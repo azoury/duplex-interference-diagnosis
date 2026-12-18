@@ -10,7 +10,7 @@ target=OUT/'duplex_interference_diagnosis_zhou_liuxu.pdf';shutil.copy2(pdf,targe
 # Keep only text/helper sources of the actual ARIS snapshot in the small code
 # archive. Full upstream source can be fetched with scripts/bootstrap.py.
 selected=set()
-for name in ['experiment.py','analyze.py','requirements.txt','README.md','LICENSE','ARIS_REPORT.md','RESEARCH_BRIEF.md','PAPER_PLAN.md','PAPER_ACCEPTANCE_CONTRACT.md','NARRATIVE_REPORT.md','提交说明.md']:
+for name in ['experiment.py','analyze.py','requirements.txt','README.md','.gitignore','LICENSE','ARIS_REPORT.md','RESEARCH_BRIEF.md','PAPER_PLAN.md','PAPER_ACCEPTANCE_CONTRACT.md','NARRATIVE_REPORT.md','提交说明.md']:
     selected.add(ROOT/name)
 for folder,extensions in [('scripts',{'.py'}),('idea-stage',{'.md'}),('refine-logs',{'.md'}),('review-stage',{'.md'}),('literature',{'.json','.html','.txt'}),('results',{'.json','.csv'}),('data',{'.json'}),('.aris',{'.json','.md'})]:
     for p in (ROOT/folder).rglob('*'):
