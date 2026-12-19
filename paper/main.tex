@@ -373,6 +373,7 @@ path shares actions with Immediate and is omitted in (c).}
 \label{fig:intervals}
 \end{figure}
 \input{sections/findings}
+\input{sections/probes}
 \section{Limitations}
 The study evaluates a specific small controller, not an end-to-end full-duplex
 speech LLM. Initial diagnostic speech is synthesized with scripted intent labels, four test
@@ -403,7 +404,7 @@ speech, and actual closed-loop answer evaluation.
 \input{sections/end}
 \paragraph{AI assistance and reproducibility.}
 ARIS's Codex workflows~\cite{aris} assisted research organization, implementation,
-review of the initial study, and writing. Our measurements come from saved experimental
+review, and writing. Our measurements come from saved experimental
 outputs. Review records are same-family provisional checks, not conference
 acceptance or independent human validation. Reproduction instructions and
 evidence accompany the submission.
@@ -466,4 +467,18 @@ Inference is on CPU. The machine has a 4-GB RTX 3050 Laptop GPU, which is not us
 for experimental inference. Exact environment and per-file processing costs are
 saved. We do not assume that parallel extraction throughput equals single-stream
 live latency.
+\section{Boundary Study Reproduction}
+After the initial setup run \texttt{capture.py}, \texttt{diagnose.py}
+(which runs \texttt{replay.py}), \texttt{audit\_revision.py} and
+\texttt{results\_plot.py}. Run \texttt{stress.py} for the stricter
+endpoint and service replay. The release includes saved observations.
+The four test-clean clips are 6930-75918-0006, 1320-122617-0003,
+5639-40744-0032 and 260-123440-0004. The bootstrap uses NumPy
+default\_rng with seed 20261218. Replay shifts text by block index,
+including a possibly short last block. Two silent ticks drain pending
+updates without forcing a final result. For the boundary study we
+include late commands in lag to expose endpoint delay. The earlier
+success-only lag describes responses meeting the deadline. Neither
+median includes missing commands. The added availability and
+reference-text checks are post hoc analyses of the same trials.
 \end{document}

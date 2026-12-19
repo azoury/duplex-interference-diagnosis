@@ -1,0 +1,95 @@
+\subsection{Where do failures enter?}
+\paragraph{Endpoint availability.}
+We reran the availability check on the same eight request scripts
+in isolation and at each onset (Table~\ref{tab:availability}).
+All eight clean requests produce usable final output in time.
+Even a 320-ms gap before the next speaker does not suffice here.
+Extending the budget to five seconds recovers availability throughout.
+These are upper bounds for decisions that require a finalized word,
+not predictions of how often the correct speaker or intent is identified.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Condition & $n$ & 1 s & 1.5 s & 3 s & 4 s & 5 s\\
+\midrule
+Clean &8&3&8&8&8&8\\
+Overlap &24&0&0&0&24&24\\
+At endpoint &24&0&0&0&9&24\\
+After 320 ms &24&0&0&0&0&24\\
+Read speech &32&0&0&32&32&32\\
+\bottomrule
+\end{tabular*}
+\caption{Requests with a nonempty final result by each budget,
+including 80\,ms of output tail. Repeated gains or readers reuse
+the same underlying requests.}
+\label{tab:availability}
+\end{table}
+
+\paragraph{Overlap alone.}
+Only 72 trials expose the final city to simultaneous speech.
+Table~\ref{tab:overlap} shows the gap between decision accuracy
+and joint success there. Even unfiltered final ASR retains only
+seven of 72 cities, exactly the count after alignment. Under clean
+speech the immediate gate retains 16 of 24 cities against 24 for
+both dual and unfiltered finals. Six of the eight additional
+cities coincide with correct actions, moving joint successes
+from 14 to 20. A higher WER remains possible because the audit
+checks one word and ignores deletions elsewhere. The clean city
+gain requires no speaker-specific filtering in this control.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Readout & Action & Timely & City & Leak & Joint\\
+\midrule
+Immediate &80.6&50.0&11.1&0.0&11.1\\
+Grace 640&81.9&54.2&11.1&50.0&11.1\\
+Aligned &63.9&0.0&9.7&45.8&8.3\\
+Dual path &80.6&50.0&9.7&45.8&9.7\\
+\bottomrule
+\end{tabular*}
+\caption{Overlap only, natural delivery (\%). Timely uses the 24
+requests. Other columns use all 72 trials.}
+\label{tab:overlap}
+\end{table}
+
+\paragraph{Enrollment dependence.}
+Immediate and dual decisions never switch between stopping and
+holding across the 108 opposite-label pairs. They succeed on 70
+original and 38 swapped sides. Of 72 hold-to-stop pairs, 61
+original and 11 swapped sides succeed. Of 36 stop-to-hold pairs,
+the counts are 9 and 27. Aligned final decisions switch on 24 pairs
+but still solve none jointly. A switch alone does not ensure the
+right direction or timing.
+
+As a text-only control, the frozen classifier scores the four
+competitor clauses at 0.84 (pause), 0.71 (stop), 0.34 (agreement)
+and 0.02 (negated stop). All four decisions at 0.65 are correct,
+even when appending the Tokyo clause. In contrast to the initial
+fixed phrase, clean intent classification alone cannot explain the
+pair failures here. The control removes timing and mixture errors
+together and cannot isolate speaker verification.
+
+\paragraph{Joint success excluding the competing city.}
+We additionally require Tokyo to be absent. This stricter endpoint
+still permits other intrusions. At natural delivery the default dual
+path passes 70/216 versus 121/216 for immediate admission (zero gains,
+51 losses). Within overlap it passes 6/72 versus 8/72 (zero gains,
+two losses). With 640\,ms delay it passes 66/216 versus 117/216 for
+matched grace, again with zero gains and 51 losses, including two
+losses in overlap. Raising only the record cutoff to 0.50 yields
+122/216 at natural delivery and 118/216 under delay. This post hoc
+choice needs validation on fresh speech before deployment.
+
+\paragraph{Serial service sensitivity.}
+For natural delivery, replaying each recorded extraction duration $d_j$
+in arrival order gives completion $q_j=\max(q_{j-1},t_j)+d_j$,
+where $q_0=0$ and $t_j$ is block end. We hold decisions fixed and
+charge the 80-ms tail after completion. Immediate and dual timely
+stops fall from 40 to 36 of 72. Median added delay among requests
+with commands is 307\,ms. Costs came from a three-worker run and
+exclude policy and device time. This is a queue simulation, not a
+single-stream hardware measurement.

@@ -31,6 +31,8 @@ def archive(path,files):
     print('PACKAGED',path.name,path.stat().st_size,len(files),flush=True)
 
 selected.update(ROOT/n for n in ['capture.py','replay.py','illustrate.py','results_plot.py','audit_revision.py'])
+selected.add(ROOT/'diagnose.py')
+selected.add(ROOT/'stress.py')
 selected.update((ROOT/'revision').rglob('*.json'))
 selected.add(ROOT/'revision/episodes.csv')
 archive(OUT/'duplex_interference_diagnosis_code.zip',selected)

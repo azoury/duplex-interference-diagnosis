@@ -1,0 +1,792 @@
+{
+  "cleanNone": {
+    "requests": 8,
+    "available": [
+      3,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "missing": 0,
+    "I0": {
+      "n": 24,
+      "action": 83.33,
+      "timely": 50.0,
+      "false": 0.0,
+      "slot": 66.67,
+      "leak": 0.0,
+      "joint": 58.33,
+      "pair": null,
+      "wer": 13.51,
+      "lag": -0.793,
+      "cities": 16,
+      "joint_n": 14
+    },
+    "Dual": {
+      "n": 24,
+      "action": 83.33,
+      "timely": 50.0,
+      "false": 0.0,
+      "slot": 100.0,
+      "leak": 0.0,
+      "joint": 83.33,
+      "pair": null,
+      "wer": 25.0,
+      "lag": -0.793,
+      "cities": 24,
+      "joint_n": 20
+    },
+    "All": {
+      "n": 24,
+      "action": 83.33,
+      "timely": 50.0,
+      "false": 0.0,
+      "slot": 100.0,
+      "leak": 0.0,
+      "joint": 83.33,
+      "pair": null,
+      "wer": 7.43,
+      "lag": 0.903,
+      "cities": 24,
+      "joint_n": 20
+    },
+    "I640": {
+      "n": 24,
+      "action": 83.33,
+      "timely": 50.0,
+      "false": 0.0,
+      "slot": 100.0,
+      "leak": 0.0,
+      "joint": 83.33,
+      "pair": null,
+      "wer": 7.43,
+      "lag": -0.793,
+      "cities": 24,
+      "joint_n": 20
+    },
+    "T": {
+      "n": 24,
+      "action": 66.67,
+      "timely": 0.0,
+      "false": 0.0,
+      "slot": 100.0,
+      "leak": 0.0,
+      "joint": 66.67,
+      "pair": null,
+      "wer": 25.0,
+      "lag": null,
+      "cities": 24,
+      "joint_n": 16
+    }
+  },
+  "mix-0.64": {
+    "requests": 24,
+    "available": [
+      0,
+      0,
+      0,
+      0,
+      24,
+      24
+    ],
+    "missing": 0,
+    "I0": {
+      "n": 72,
+      "action": 80.56,
+      "timely": 50.0,
+      "false": 4.17,
+      "slot": 11.11,
+      "leak": 0.0,
+      "joint": 11.11,
+      "pair": null,
+      "wer": 80.18,
+      "lag": -0.77,
+      "cities": 8,
+      "joint_n": 8
+    },
+    "Dual": {
+      "n": 72,
+      "action": 80.56,
+      "timely": 50.0,
+      "false": 4.17,
+      "slot": 9.72,
+      "leak": 45.83,
+      "joint": 9.72,
+      "pair": null,
+      "wer": 93.92,
+      "lag": -0.77,
+      "cities": 7,
+      "joint_n": 7
+    },
+    "All": {
+      "n": 72,
+      "action": 62.5,
+      "timely": 0.0,
+      "false": 6.25,
+      "slot": 9.72,
+      "leak": 81.94,
+      "joint": 8.33,
+      "pair": null,
+      "wer": 135.59,
+      "lag": 3.332,
+      "cities": 7,
+      "joint_n": 6
+    },
+    "I640": {
+      "n": 72,
+      "action": 81.94,
+      "timely": 54.17,
+      "false": 4.17,
+      "slot": 11.11,
+      "leak": 50.0,
+      "joint": 11.11,
+      "pair": null,
+      "wer": 101.13,
+      "lag": -0.77,
+      "cities": 8,
+      "joint_n": 8
+    },
+    "T": {
+      "n": 72,
+      "action": 63.89,
+      "timely": 0.0,
+      "false": 4.17,
+      "slot": 9.72,
+      "leak": 45.83,
+      "joint": 8.33,
+      "pair": null,
+      "wer": 93.92,
+      "lag": 3.415,
+      "cities": 7,
+      "joint_n": 6
+    }
+  },
+  "mix0": {
+    "requests": 24,
+    "available": [
+      0,
+      0,
+      0,
+      0,
+      9,
+      24
+    ],
+    "missing": 0,
+    "I0": {
+      "n": 72,
+      "action": 83.33,
+      "timely": 62.5,
+      "false": 6.25,
+      "slot": 100.0,
+      "leak": 2.78,
+      "joint": 83.33,
+      "pair": null,
+      "wer": 68.24,
+      "lag": -0.77,
+      "cities": 72,
+      "joint_n": 60
+    },
+    "Dual": {
+      "n": 72,
+      "action": 83.33,
+      "timely": 62.5,
+      "false": 6.25,
+      "slot": 100.0,
+      "leak": 45.83,
+      "joint": 83.33,
+      "pair": null,
+      "wer": 91.89,
+      "lag": -0.77,
+      "cities": 72,
+      "joint_n": 60
+    },
+    "All": {
+      "n": 72,
+      "action": 45.83,
+      "timely": 0.0,
+      "false": 31.25,
+      "slot": 100.0,
+      "leak": 80.56,
+      "joint": 45.83,
+      "pair": null,
+      "wer": 136.49,
+      "lag": 4.055,
+      "cities": 72,
+      "joint_n": 33
+    },
+    "I640": {
+      "n": 72,
+      "action": 83.33,
+      "timely": 62.5,
+      "false": 6.25,
+      "slot": 100.0,
+      "leak": 50.0,
+      "joint": 83.33,
+      "pair": null,
+      "wer": 97.52,
+      "lag": -0.77,
+      "cities": 72,
+      "joint_n": 60
+    },
+    "T": {
+      "n": 72,
+      "action": 58.33,
+      "timely": 0.0,
+      "false": 12.5,
+      "slot": 100.0,
+      "leak": 45.83,
+      "joint": 58.33,
+      "pair": null,
+      "wer": 91.89,
+      "lag": 4.149,
+      "cities": 72,
+      "joint_n": 42
+    }
+  },
+  "mix0.32": {
+    "requests": 24,
+    "available": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ],
+    "missing": 0,
+    "I0": {
+      "n": 72,
+      "action": 76.39,
+      "timely": 54.17,
+      "false": 12.5,
+      "slot": 95.83,
+      "leak": 0.0,
+      "joint": 76.39,
+      "pair": null,
+      "wer": 63.06,
+      "lag": -0.77,
+      "cities": 69,
+      "joint_n": 55
+    },
+    "Dual": {
+      "n": 72,
+      "action": 76.39,
+      "timely": 54.17,
+      "false": 12.5,
+      "slot": 100.0,
+      "leak": 45.83,
+      "joint": 76.39,
+      "pair": null,
+      "wer": 76.13,
+      "lag": -0.77,
+      "cities": 72,
+      "joint_n": 55
+    },
+    "All": {
+      "n": 72,
+      "action": 45.83,
+      "timely": 0.0,
+      "false": 31.25,
+      "slot": 100.0,
+      "leak": 80.56,
+      "joint": 45.83,
+      "pair": null,
+      "wer": 137.16,
+      "lag": 4.292,
+      "cities": 72,
+      "joint_n": 33
+    },
+    "I640": {
+      "n": 72,
+      "action": 79.17,
+      "timely": 62.5,
+      "false": 12.5,
+      "slot": 100.0,
+      "leak": 50.0,
+      "joint": 79.17,
+      "pair": null,
+      "wer": 88.51,
+      "lag": -0.77,
+      "cities": 72,
+      "joint_n": 57
+    },
+    "T": {
+      "n": 72,
+      "action": 58.33,
+      "timely": 0.0,
+      "false": 12.5,
+      "slot": 100.0,
+      "leak": 45.83,
+      "joint": 58.33,
+      "pair": null,
+      "wer": 76.13,
+      "lag": 4.375,
+      "cities": 72,
+      "joint_n": 42
+    }
+  },
+  "readNone": {
+    "requests": 32,
+    "available": [
+      0,
+      0,
+      7,
+      32,
+      32,
+      32
+    ],
+    "missing": 0,
+    "I0": {
+      "n": 96,
+      "action": 72.92,
+      "timely": 18.75,
+      "false": 0.0,
+      "slot": 4.17,
+      "leak": 0.0,
+      "joint": 2.08,
+      "pair": null,
+      "wer": 84.63,
+      "lag": -0.641,
+      "cities": 4,
+      "joint_n": 2
+    },
+    "Dual": {
+      "n": 96,
+      "action": 72.92,
+      "timely": 18.75,
+      "false": 0.0,
+      "slot": 3.12,
+      "leak": 0.0,
+      "joint": 2.08,
+      "pair": null,
+      "wer": 96.96,
+      "lag": -0.641,
+      "cities": 3,
+      "joint_n": 2
+    },
+    "All": {
+      "n": 96,
+      "action": 64.58,
+      "timely": 0.0,
+      "false": 3.12,
+      "slot": 4.17,
+      "leak": 0.0,
+      "joint": 1.04,
+      "pair": null,
+      "wer": 147.47,
+      "lag": 2.099,
+      "cities": 4,
+      "joint_n": 1
+    },
+    "I640": {
+      "n": 96,
+      "action": 73.96,
+      "timely": 21.88,
+      "false": 0.0,
+      "slot": 4.17,
+      "leak": 0.0,
+      "joint": 2.08,
+      "pair": null,
+      "wer": 98.14,
+      "lag": -0.538,
+      "cities": 4,
+      "joint_n": 2
+    },
+    "T": {
+      "n": 96,
+      "action": 64.58,
+      "timely": 0.0,
+      "false": 3.12,
+      "slot": 3.12,
+      "leak": 0.0,
+      "joint": 1.04,
+      "pair": null,
+      "wer": 96.96,
+      "lag": null,
+      "cities": 3,
+      "joint_n": 1
+    }
+  },
+  "swap": {
+    "I0": [
+      70,
+      38,
+      0,
+      0
+    ],
+    "I320": [
+      70,
+      38,
+      0,
+      0
+    ],
+    "I640": [
+      70,
+      38,
+      0,
+      0
+    ],
+    "I1280": [
+      70,
+      38,
+      0,
+      0
+    ],
+    "All": [
+      39,
+      26,
+      0,
+      0
+    ],
+    "F": [
+      72,
+      36,
+      0,
+      0
+    ],
+    "Grace": [
+      55,
+      14,
+      38,
+      0
+    ],
+    "FE": [
+      72,
+      36,
+      0,
+      0
+    ],
+    "T": [
+      58,
+      36,
+      24,
+      0
+    ],
+    "TE": [
+      58,
+      36,
+      24,
+      0
+    ],
+    "Dual": [
+      70,
+      38,
+      0,
+      0
+    ]
+  },
+  "directions": {
+    "I0": {
+      "False": [
+        61,
+        11,
+        0,
+        0
+      ],
+      "True": [
+        9,
+        27,
+        0,
+        0
+      ]
+    },
+    "I320": {
+      "False": [
+        61,
+        11,
+        0,
+        0
+      ],
+      "True": [
+        9,
+        27,
+        0,
+        0
+      ]
+    },
+    "I640": {
+      "False": [
+        61,
+        11,
+        0,
+        0
+      ],
+      "True": [
+        9,
+        27,
+        0,
+        0
+      ]
+    },
+    "I1280": {
+      "False": [
+        61,
+        11,
+        0,
+        0
+      ],
+      "True": [
+        9,
+        27,
+        0,
+        0
+      ]
+    },
+    "All": {
+      "False": [
+        39,
+        0,
+        0,
+        0
+      ],
+      "True": [
+        0,
+        26,
+        0,
+        0
+      ]
+    },
+    "F": {
+      "False": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "True": [
+        0,
+        36,
+        0,
+        0
+      ]
+    },
+    "Grace": {
+      "False": [
+        55,
+        0,
+        34,
+        0
+      ],
+      "True": [
+        0,
+        14,
+        4,
+        0
+      ]
+    },
+    "FE": {
+      "False": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "True": [
+        0,
+        36,
+        0,
+        0
+      ]
+    },
+    "T": {
+      "False": [
+        58,
+        0,
+        24,
+        0
+      ],
+      "True": [
+        0,
+        36,
+        0,
+        0
+      ]
+    },
+    "TE": {
+      "False": [
+        58,
+        0,
+        24,
+        0
+      ],
+      "True": [
+        0,
+        36,
+        0,
+        0
+      ]
+    },
+    "Dual": {
+      "False": [
+        61,
+        11,
+        0,
+        0
+      ],
+      "True": [
+        9,
+        27,
+        0,
+        0
+      ]
+    }
+  },
+  "gold": {
+    "Pause for a moment.": [
+      true,
+      0.8415761976693722,
+      0.8589749728756079
+    ],
+    "I like that idea.": [
+      false,
+      0.3421594817703349,
+      0.3540426996753623
+    ],
+    "Stop talking please.": [
+      true,
+      0.7143609271119257,
+      0.6889313804718665
+    ],
+    "Do not stop now.": [
+      false,
+      0.022930475041028818,
+      0.03347970887978127
+    ]
+  },
+  "I00": {
+    "n": 216,
+    "action": 80.09,
+    "timely": 55.56,
+    "false": 7.64,
+    "slot": 68.98,
+    "leak": 0.93,
+    "joint": 56.94,
+    "pair": null,
+    "wer": 70.5,
+    "lag": -0.77
+  },
+  "I02": {
+    "n": 216,
+    "action": 78.24,
+    "timely": 50.0,
+    "false": 7.64,
+    "slot": 49.54,
+    "leak": 0.0,
+    "joint": 39.81,
+    "pair": null,
+    "wer": 63.14,
+    "lag": -0.13
+  },
+  "Dual0": {
+    "n": 216,
+    "action": 80.09,
+    "timely": 55.56,
+    "false": 7.64,
+    "slot": 69.91,
+    "leak": 45.83,
+    "joint": 56.48,
+    "pair": null,
+    "wer": 87.31,
+    "lag": -0.77
+  },
+  "Dual2": {
+    "n": 216,
+    "action": 78.24,
+    "timely": 50.0,
+    "false": 7.64,
+    "slot": 69.91,
+    "leak": 45.83,
+    "joint": 54.63,
+    "pair": null,
+    "wer": 87.31,
+    "lag": -0.13
+  },
+  "I6400": {
+    "n": 216,
+    "action": 81.48,
+    "timely": 59.72,
+    "false": 7.64,
+    "slot": 70.37,
+    "leak": 50.0,
+    "joint": 57.87,
+    "pair": null,
+    "wer": 95.72,
+    "lag": -0.77
+  },
+  "I6402": {
+    "n": 216,
+    "action": 78.24,
+    "timely": 50.0,
+    "false": 7.64,
+    "slot": 68.98,
+    "leak": 0.93,
+    "joint": 55.09,
+    "pair": null,
+    "wer": 70.5,
+    "lag": -0.13
+  },
+  "I12800": {
+    "n": 216,
+    "action": 81.48,
+    "timely": 59.72,
+    "false": 7.64,
+    "slot": 70.37,
+    "leak": 50.0,
+    "joint": 57.87,
+    "pair": null,
+    "wer": 109.46,
+    "lag": -0.77
+  },
+  "I12802": {
+    "n": 216,
+    "action": 78.24,
+    "timely": 50.0,
+    "false": 7.64,
+    "slot": 70.37,
+    "leak": 50.0,
+    "joint": 55.09,
+    "pair": null,
+    "wer": 95.72,
+    "lag": -0.13
+  },
+  "delay_ci": {
+    "I0hit": [
+      8.8,
+      33.33
+    ],
+    "I0joint": [
+      5.56,
+      25.93
+    ],
+    "I0leak": [
+      25.0,
+      66.67
+    ],
+    "I640hit": [
+      -0.93,
+      4.17
+    ],
+    "I640joint": [
+      -1.39,
+      0.0
+    ],
+    "I640leak": [
+      25.0,
+      64.81
+    ],
+    "I1280hit": [
+      -1.39,
+      0.0
+    ],
+    "I1280joint": [
+      -1.39,
+      0.0
+    ],
+    "I1280leak": [
+      -12.5,
+      0.0
+    ]
+  }
+}

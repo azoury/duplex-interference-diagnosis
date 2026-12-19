@@ -1,5 +1,9 @@
 # When Words Arrive Late
 
+[Masked review rounds and changes](review-stage/AUTO_REVIEW.md) · [Additional endpoint and enrollment checks](revision/diagnostics.json)
+
+For the reviewed version run `python diagnose.py` in place of `python replay.py`. It executes the same replay and adds endpoint budgets, swap direction counts, reference text scores and matched-delay intervals. In the diagnostics file the swap arrays give original successes, swapped successes, changes in command presence and both-correct counts. Availability budgets are 1, 1.5, 2, 3, 4 and 5 seconds. The prior ARIS claim audit binds the initial version only.
+
 [English paper](paper/main.pdf) · [Boundary results](revision/summary.json) · [Paired changes](revision/paired.json)
 
 The extension adds 36 development recordings, 216 boundary mixtures, 24 clean recordings and 96 read-speech mixtures. Only the negative offset overlaps. The four read clips are reused. A shared Vosk decoder exposes incremental and finalized observations. The dual path preserves the immediate stop policy and filters finalized words by speaker activity at speech time.
