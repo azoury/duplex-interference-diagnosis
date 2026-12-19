@@ -1,143 +1,43 @@
-# Who Said Stop? Separating Evidence Timing and Speaker Attribution in Full-Duplex Interruption Control
+# Who Said Stop?
 
-[English PDF](paper/main.pdf) · [Field measurements](field/) · [ARIS review record](review-stage/FIELD_REVIEW.md)
+**Separating Evidence Timing and Speaker Attribution in Full-Duplex Interruption Control**  
+Liuxu Zhou · Beijing University of Posts and Telecommunications
 
-## Reproduce the field studies
+[Read the paper](paper/main.pdf) · [Reproduce the experiments](docs/REPRODUCE.md) · [Download the repository](https://github.com/azoury/duplex-interference-diagnosis/archive/refs/heads/main.zip) · [ARIS review log](review-stage/FIELD_REVIEW.md)
 
-Run `python field_report.py` from the repository root with NumPy and Matplotlib to print the tables, paired comparisons and robustness checks and regenerate field.pdf and contrasts.pdf. The field directory contains numeric observations and source identifiers. No SID transcripts or meeting waveforms are distributed. These diagnostics use different labels and must not be pooled.
+A voice assistant can miss an interruption because a word arrives late or because it attributes the command to the wrong speaker. We test these explanations separately with CPU-based streaming recognition, meeting speech and paired commands.
 
-For full CPU inference, use requirements.txt and the model preparation instructions below (Vosk small en-us 0.15 and speaker.onnx), plus assets/commands.zip. Use a clean working copy without the precomputed field JSONs to rebuild AMI. Install curl and run in this order.
+![A comparison of evidence timing and speaker attribution](paper/figures/overview.png)
 
-    python fetch_field.py
-    python fetch_field.py sid
-    python ami_fetch.py
-    python scripts/field_inputs.py
-    python sid_decode.py
-    python sid_eval.py
-    python sid_decode.py --pad
-    python sid_eval.py --pad
-    python sid_policy.py
-    python second.py
-    python ami_field.py
-    python joint.py
-    python joint.py --go-first
-    python joint.py --tail
-    python joint.py --offset
-    python check_field.py
-    python field_report.py
+## Findings
 
-Repeat the download step if interrupted. Expect 1,600 SID files, 16 meeting recordings, 10 eligible AMI sessions and 448 two-reader trials. Raw data and decoder caches stay under assets/field. See [SID-Bench](https://huggingface.co/datasets/kxxia/SID-bench), [AMI recordings mirror](https://huggingface.co/datasets/FluidInference/ami-corpus-mirror), [AMI annotations and licenses](https://groups.inf.ed.ac.uk/ami/download/). Credit to the AMI Consortium and the SID-Bench authors. Follow original corpus terms. AMI word-activity counts and derived window labels adapt the AMI annotations under CC BY 4.0. SID gates are descriptive and do not reproduce official benchmark metrics. The logistic regression uses exploratory five-fold cross-fitting within the English evaluation set and is unsuitable for leaderboard comparison.
+- **Recording boundaries matter.** Across 500 SID-Bench negatives, requiring a persistent first token avoided 66 false triggers on the paired Vosk run. With 960 ms of additional silence, it avoided just one. The corresponding PocketSphinx counts were 69 and zero.
+- **Speaker selection depends on the task.** A four-person margin passed both enrollment queries on 601 of 712 AMI test windows. Single-reference cosine passed 559. Meeting activity labels describe who spoke more, without establishing interruption intent.
+- **Order changes the outcome.** Using only the first 400 ms for attribution improved joint success by 17.2 percentage points when “stop” led by 400 ms. It reduced success by 23.4 points when “go” led by the same amount.
 
-## Endpointing and delivery delays
+## Quick check
 
-[Endpoint measurements](endpoint/endpoint_summary.json) · [Variable delay](endpoint/jitter.json) · [Earlier venue simulation](review-stage/ENDPOINT_REVIEW.md)
+From the repository root, use Python 3.11. The first command only needs the standard library.
 
-After preparing the boundary audio with capture.py, download [TensorFlow mini Speech Commands](https://storage.googleapis.com/download.tensorflow.org/data/mini_speech_commands.zip) as assets/commands.zip (Pete Warden, Speech Commands, CC BY 4.0, original archive and licenses apply). Check its SHA-256 against endpoint/inputs.json. Run the following from the project root in the Python environment. PocketSphinx uses its packaged English model. The endpoint script creates two local copies of the Vosk model for silence perturbations.
-
-    python endpoint.py
-    python endpoint_report.py
-    python jitter.py
-    python cues.py
-    python check_endpoint.py
-    python phrases.py
-    python phrase_report.py
-
-The last two commands use a disjoint set of 20 target IDs from the same archive for spliced sequences. In phrase_summary.json True means finals only. The split count is shared by both readouts. Endpointing and jitter experiments are separate. Timing measurements use audio clocks and do not demonstrate hardware stop latency.
-
-To inspect saved measurements without downloading models, use endpoint_report.py and check_endpoint.py with the provided archive. Endpoint rows contain counts of timely finals, timely lexical matches, any lexical matches and first matching Vosk text by deadline (the fourth count is unavailable and coded zero for PocketSphinx). Changes give gains, losses and exact two-sided paired p values vs clean for nonempty output. Jitter columns are action, city, Tokyo, strict joint. Each key contains overall percentages, overlap percentages and paired strict percentage point bounds relative to adaptive. The 0.50 speaker checks are exploratory. The cues are scripted proxies. No independent human intent annotation was collected.
-
-[Masked review rounds and changes](review-stage/AUTO_REVIEW.md) · [Additional endpoint and enrollment checks](revision/diagnostics.json)
-
-For the reviewed version run `python diagnose.py` in place of `python replay.py`. It executes the same replay and adds endpoint budgets, swap direction counts, reference text scores and matched-delay intervals. In the diagnostics file the swap arrays give original successes, swapped successes, changes in command presence and both-correct counts. Availability budgets are 1, 1.5, 2, 3, 4 and 5 seconds. The prior ARIS claim audit binds the initial version only.
-
-[English paper](paper/main.pdf) · [Boundary results](revision/summary.json) · [Paired changes](revision/paired.json)
-
-The extension adds 36 development recordings, 216 boundary mixtures, 24 clean recordings and 96 read-speech mixtures. Only the negative offset overlaps. The four read clips are reused. A shared Vosk decoder exposes incremental and finalized observations. The dual path preserves the immediate stop policy and filters finalized words by speaker activity at speech time.
-
-After the original setup below run capture.py, replay.py, audit_revision.py and results_plot.py in order with the same Python environment. Build paper/main.tex with Tectonic. To replay without acoustic inference use the code archive with its revision/traces directory and start at replay.py. For new extraction start in a fresh checkout without cached revision data. Do not mix cached traces across configurations. The earlier ARIS review and audit documents describe the initial experiment only.
-
-In revision/paired.json each array contains positive flips, negative flips, mean change and lower/upper 95% bounds in points. A positive leak change is detrimental. I denotes incremental grace in ms, F arrival, Grace finalized arrival with 1280 ms grace, T acoustic alignment, E segment readout, All unfiltered finals. Threshold sweeps are in revision/sweep.json.
-
-Research coursework by **Liuxu Zhou (Beijing University of Posts and
-Telecommunications)**. English paper uses the instructor's CVPR 2026 author kit.
-Repository: https://github.com/azoury/duplex-interference-diagnosis
-
-The browsable tree contains code, paper sources, and summaries. The archive
-`duplex_interference_diagnosis_code.zip` contains all per-chunk/per-episode
-evidence and the text/helper ARIS workflow snapshot. Downloaded pretrained weights
-are not redistributed. The separate full input-audio evidence archive is supplied
-with the coursework; input waveforms can also be regenerated with the scripts.
-This project is a controlled diagnostic experiment, not a newly trained end-to-end
-spoken-dialogue model or a reproduction of IRAF, SID, or HiThink Turn.
-
-## Experiment
-
-Actual Piper TTS waveforms are mixed at controlled signal-to-interferer ratios.
-Vosk performs incremental ASR; a pretrained WeSpeaker ResNet34 ONNX encoder
-matches a separately registered target voice. The controller compares VAD,
-speaker-only, lexical and held-out-template-trained TF-IDF logistic policies.
-Content-interface substitutions and privileged action ceilings are diagnostic
-conditions. Playback uses a fixed committed-tail timing model, not a sound card.
-
-The current implementation does not include Moshi inference, an LLM-generated
-follow-up answer, human recordings, or human intent annotation. Target-slot
-recovery is an input-content audit, not proof of downstream task completion.
-
-## Reproduce
-
-Use Python 3.11. All inference uses CPU; no paid API is required.
-
-```powershell
-python -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
-.venv\Scripts\python scripts/fetch_assets.py
-.venv\Scripts\python experiment.py prepare
-.venv\Scripts\python experiment.py features
-.venv\Scripts\python experiment.py evaluate
-.venv\Scripts\python analyze.py
-.venv\Scripts\python scripts/fetch_read_speech.py
-.venv\Scripts\python scripts/run_external.py
-.venv\Scripts\python scripts/hangover_check.py
-.venv\Scripts\python scripts/timing_trace.py
-.venv\Scripts\python scripts/prepare_figures.py
-.venv\Scripts\python scripts/make_tables.py
-.venv\Scripts\python scripts/verify_experiment.py
+```bash
+python src/check_field.py
+python -m pip install numpy matplotlib
+python src/field_report.py
 ```
 
-On Linux substitute `.venv/bin/python`. Downloaded pretrained weights and
-generated large audio are excluded from Git; download URLs and checksums are
-recorded in `assets/manifest.json`. Corpus waveforms are regenerated from the
-script list with zero Piper synthesis noise. Minor platform/ONNX numeric
-differences can occur. Features are cached only when the waveform digest matches.
-Do not run `prepare --pilot` after a full extraction without restoring the full
-manifest; `--pilot` is a separate smoke-test subset.
-Audio digest checks do not bind a cache to changed model weights, configuration
-or extractor code. For any such change, regenerate features in a clean checkout;
-do not reuse this run's supplied feature observations.
+The report uses saved observations and regenerates the two comparison figures. No models or audio downloads are required for this check.
 
-## Evidence and provenance
+## Repository guide
 
-- `data/scripts.json`, `data/episodes.json`: exact labels and generation parameters.
-- `results/features/`: per-chunk ASR, target scores and CPU runtime.
-- `results/episodes_results.json`: every evaluated controller condition.
-- `results/summary.json`, `paired_comparisons.json`: recomputable aggregates.
-- `literature/verified_metadata.json`: official arXiv bibliographic metadata.
-- `review-stage/`: actual fresh ARIS review records and response.
-- `.aris/runs/`: upstream ARIS resumable workflow state.
-- `vendor/downloads.json`: downloaded ARIS and CVPR archive provenance.
+| Start here | Contents |
+|---|---|
+| [Paper](paper/) | [PDF](paper/main.pdf), [LaTeX](paper/main.tex), references, figures and tables |
+| [Experiments](src/) | Recognition, speaker attribution, controller replay and analysis |
+| [Results](results/README.md) | Study index, event records, summaries and checks |
+| [Data](data/) and [manifests](assets/) | Scripted trial definitions and upstream asset metadata |
+| [Utilities](scripts/) | Downloads, data verification and paper build tools |
+| [Research workflow](docs/ARIS_REPORT.md) | ARIS usage, review history and archived evidence |
 
-ARIS was obtained from https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
-and its Codex workflows were applied to research selection, implementation,
-fresh review, evidence-to-claim assessment, writing and numerical audit. Same-family
-reviews are provisional and are not conference review scores. See `ARIS_REPORT.md`
-for the actual completed stages and any limitations. The packaged ARIS snapshot
-retains text and helper sources; it omits upstream demonstration media.
+The playback clock is simulated. SID results use a custom diagnostic protocol. The review records document AI simulations. No official conference decision or end-to-end speech-model performance is claimed.
 
-## Scope and use
-
-No natural conversational generalisation is established by synthetic scripted
-tests. The supplied components have their own upstream licenses; weights are
-downloaded from original sources rather than redistributed. Piper source/runtime
-and individual voice models have distinct licensing; see saved model cards.
-
-The original analysis code is released under the MIT License (LICENSE).
+Code is covered by the [repository license](LICENSE). External corpora, weights and template files retain their respective terms. See [data sources and permissions](docs/REPRODUCE.md#sources).

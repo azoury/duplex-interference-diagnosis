@@ -26,7 +26,7 @@ for r in rows:
         assert r['action_success'],'Privileged action ceiling violated configured deadline'
     if r['content']=='prefix_reference' and not r['target_present']:
         assert not r['admitted_text'],'Absent target text leaked'
-metadata=read('literature/verified_metadata.json')
+metadata=read('docs/verified_metadata.json')
 assert len(metadata)==11 and all(m.get('title') and m.get('authors') for m in metadata.values())
 report=dict(status='PASS',episodes=len(episodes),unique_audio_files=len(bykey),result_rows=len(rows),variants_per_episode=next(iter(counts.values())),bibliographic_records=len(metadata),checks=['unique IDs','disjoint exact templates','audio-cache agreement','monotonic prefix times','complete result coverage','fixed-tail consistency','privileged-action ceiling','absent-target oracle','official bibliographic fields'])
 if (ROOT/'results/external_results.json').exists():

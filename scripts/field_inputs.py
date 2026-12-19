@@ -10,7 +10,7 @@ def digest(p):
         for buff in iter(lambda:f.read(1024*1024),b''):h.update(buff)
     return h.hexdigest()
 records={p.name:digest(p) for p in files}
-out=Path('field/inputs_sha256.json')
+out=Path('results/field/inputs_sha256.json')
 if '--record' in sys.argv:
     out.write_text(json.dumps(records,indent=1),encoding='utf8')
 else:
