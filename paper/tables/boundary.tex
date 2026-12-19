@@ -1,0 +1,21 @@
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+& &\multicolumn{3}{c}{Action (\%)} & \multicolumn{3}{c}{Transcript (\%)} &\multicolumn{2}{c}{Combined (\%)} & Lag\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}
+Interface & $\theta$ & Acc.$\uparrow$ & Timely$\uparrow$ & False$\downarrow$ & City$\uparrow$ & Leak$\downarrow$ & WER$\downarrow$ & Joint$\uparrow$ & Pair$\uparrow$ & (s)\\
+\midrule
+Immediate & 0.65 & 80.1 & 55.6 & 7.6 & 69.0 & 0.9 & 70.5 & 56.9 & 0.0 & -0.77\\
+Grace 320 & 0.65 & 81.0 & 58.3 & 7.6 & 70.4 & 36.6 & 86.3 & 57.9 & 0.0 & -0.77\\
+Grace 640 & 0.65 & 81.5 & 59.7 & 7.6 & 70.4 & 50.0 & 95.7 & 57.9 & 0.0 & -0.77\\
+Grace 1280 & 0.65 & 81.5 & 59.7 & 7.6 & 70.4 & 50.0 & 109.5 & 57.9 & 0.0 & -0.77\\
+\midrule
+Unfiltered & 0.50 & 51.4 & 0.0 & 22.9 & 69.9 & 81.0 & 136.4 & 33.3 & 0.0 & 4.03\\
+Arrival & 0.20 & 66.7 & 0.0 & 0.0 & 0.0 & 0.0 & 100.0 & 0.0 & 0.0 & --\\
+Arrival + 1280 & 0.20 & 50.9 & 0.0 & 23.6 & 32.4 & 48.6 & 117.0 & 11.6 & 0.0 & 4.03\\
+Arrival / segment & 0.20 & 66.7 & 0.0 & 0.0 & 0.0 & 0.0 & 100.0 & 0.0 & 0.0 & --\\
+Aligned & 0.65 & 60.2 & 0.0 & 9.7 & 69.9 & 45.8 & 87.3 & 41.7 & 0.0 & 4.15\\
+Aligned / segment & 0.65 & 60.2 & 0.0 & 9.7 & 69.9 & 45.8 & 87.3 & 41.7 & 0.0 & 4.15\\
+\midrule
+Dual path & 0.65 & 80.1 & 55.6 & 7.6 & 69.9 & 45.8 & 87.3 & 56.5 & 0.0 & -0.77\\
+\bottomrule
+\end{tabular*}

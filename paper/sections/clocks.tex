@@ -1,0 +1,65 @@
+\section{Speech time and recognition time}
+A target city and a competing stop request can arrive in one decoder
+update (Fig.~\ref{fig:scene}). Extending the gate changes whether the
+update passes, yet still assigns both words the same decision. We test
+whether evidence from the time of speech can distinguish them.
+
+\subsection{Word admission and action readout}
+Let $I_w=[s_w,e_w)$ be the estimated acoustic interval of a finalized
+word delivered at $r_w$. With block $B_j$ and stored activity and
+verification indicator $a_j$, let $J$ index all blocks completed
+by delivery. We compute
+\begin{equation}
+ C(w)=\frac{\sum_{j\in J}a_j|I_w\cap B_j|}
+ {\max(|I_w|,10^{-6})},\quad
+ k(w)=\mathbb{1}[C(w)\ge 0.5].
+\end{equation}
+We append retained words once in decoder order. Each block uses
+1.2\,s of trailing context. Overlapping speakers can therefore share
+support. No source tracks or labeled boundaries enter the filter.
+Once every block intersecting a word has arrived, delaying its delivery
+cannot change coverage since later blocks have zero intersection.
+Stability to an artificial delay is thus an implementation check.
+A stop can still miss its deadline.
+
+A cumulative classifier sees all retained words. A segment classifier
+sees only newly admitted words in the current finalized Vosk segment.
+A segment may span both speakers. The first stop is irreversible.
+We also test a dual path that retains immediate incremental decisions
+and uses aligned finals only for the persistent transcript. Its actions
+must equal those of the immediate baseline at a common threshold.
+We ask whether the record improves on trials with correct decisions.
+Both paths share a single acoustic pass.
+
+\subsection{Boundary challenge}
+We embed the city in a single sentence. Development uses 12 new
+scripts at three offsets and equal gain. Test uses 24 other scripts,
+eight per intent, each assigned one voice and one of four interfering
+phrases. Two phrases request a stop and two permit continuation.
+The competitor then names Tokyo. We cross three nominal gain ratios
+with onsets 640\,ms before, at, or 320\,ms after target end. Only
+the first condition overlaps. This gives 216 mixtures plus 24 clean
+controls. We reuse the original test voices and some training cities.
+For 96 additional trials each target is mixed from onset with each
+of the four LibriSpeech clips at equal nominal gain, truncating the
+clip at most one second beyond target end.
+
+We freeze the classifier and 0.30 verification cutoff. Each variant
+selects its probability threshold from $\{0.20,0.35,0.50,0.65\}$
+by development balanced action accuracy, preferring lower ties.
+Incremental grace uses the same criterion over 0, 320, 640 and
+1280\,ms, preferring shorter ties.
+
+\paragraph{Replay and endpoints.}
+Only natural decoder endpoints count as finalized. We include
+1.28\,s of trailing silence and two empty delivery ticks.
+We shift text updates by zero, one or two ticks while preserving
+word times and the audio clock. The deadline is request end plus
+1.5\,s, including the 80-ms tail. For swapped references we use
+the competitor's first clause and reject stops before that speaker
+starts. Pair success requires both actions correct on opposite-label
+mixtures. Joint success requires the original action and city together.
+Tokyo occurrence measures only one kind of leakage. WER uses the
+target sentence. Paired percentile intervals resample scripts within
+intent with all nine conditions for 5,000 draws. They are descriptive
+without multiplicity correction.

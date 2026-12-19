@@ -1,0 +1,74 @@
+\paragraph{A deadline ceiling.}
+Table~\ref{tab:boundary} separates a failure of availability from a
+failure of classification. For each of 72 requests we checked whether
+any nonempty finalized result arrived before the deadline minus the
+playback tail. None did, even before filtering. A classifier restricted
+to these results cannot recover a timely stop by lowering its threshold.
+The arrival filter drops every target city. Aligned admission recovers
+151, yet all 90 joint successes for the aligned final policy are holds.
+Segment and cumulative decisions coincide. No controller solves both
+sides of any of the 108 opposite-label reference pairs.
+
+\paragraph{What changes with the comparator?}
+Against finalized arrival with 1280\,ms grace, alignment recovers 81
+additional cities ($+37.50$ points, interval $[23.15,51.85]$).
+Against unfiltered finals it preserves all recovered cities while
+removing 76 Tokyo occurrences. This comparison holds the recognized
+words fixed. WER can exceed 100\% because competing words count as
+insertions. Action comparisons also include development threshold
+selection. Immediate admission already attains perfect balanced
+development accuracy at 0.65, so the selected incremental grace is zero.
+
+Compared with that stronger baseline, the dual path gains three cities
+and loses one (Fig.~\ref{fig:intervals}). None of the gains fixes a
+joint failure and the loss breaks one success. The joint change is
+$-0.46$ points $[-1.39,0.00]$. The 97 additional Tokyo detections
+illustrate how much contamination the city score alone conceals.
+A 320-ms incremental extension also increases leakage, from 0.9\%
+to 36.6\%, for only 1.4 points of city recovery.
+
+\paragraph{Timing and level.}
+Figure~\ref{fig:profiles} shows that aligned city recovery varies
+from 68.1 to 72.2\% across nominal gains but from 9.7 to 100\% across
+onsets. The city is sentence-final, so early competition specifically
+masks the audited word. Two onset groups contain no overlap and gain
+there changes the level of the following speaker. These marginal
+comparisons cannot establish that level is unimportant in overlap.
+
+Under 640\,ms of added delay, immediate city retention falls to
+49.5\% while aligned retention remains 69.9\%. However, a matched
+640-ms grace reaches 69.0\% with only 0.9\% leakage and 55.1\% joint
+success versus 54.6\% for the dual path. A known constant lag can
+therefore be addressed by a simple duration rule in this test.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Boundary}&Clean&\multicolumn{2}{c}{Read speech}\\
+\cmidrule(lr){2-3}\cmidrule(lr){5-6}
+Record & Leak & WER & WER & City & WER\\
+\midrule
+Immediate & 0.9 &70.5 &13.5&4.2&84.6\\
+Dual 0.30&45.8&87.3&25.0&3.1&97.0\\
+Dual 0.40&12.5&72.3&29.7&3.1&96.1\\
+Dual 0.50&0.0&64.2&33.1&3.1&97.1\\
+Dual 0.60&0.0&63.3&42.6&1.0&98.0\\
+\bottomrule
+\end{tabular*}
+\caption{Exploratory record threshold sweep (\%). The action path
+stays fixed. All four dual settings retain 69.9\% of boundary cities
+and 100\% of clean cities. Read speech has no scripted Tokyo tag.}
+\label{tab:sensitivity}
+\end{table}
+
+\paragraph{Does a stricter record help?}
+After observing leakage we varied only the record cutoff
+(Table~\ref{tab:sensitivity}). At 0.50 no Tokyo marker survives,
+but clean WER rises to 33.1\%. Absence of one marker does not imply
+complete separation. On clean speech, default dual admission raises
+joint success from 58.3 to 83.3\%. Under human-read interference,
+both reach only 2.1\%. With just four reused readers this is a stress
+test of transfer. The revised extraction took a median of 122\,ms per
+block and a 90th percentile of 340\,ms across 7,036 blocks with three
+CPU workers. Processing exceeded 320\,ms on 11.3\% of blocks.

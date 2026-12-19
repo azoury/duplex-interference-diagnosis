@@ -7,35 +7,29 @@
 \usepackage[breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
 \def\confName{Course Research Paper}
 \def\confYear{2026}
-\title{Diagnosing Competing-Speech Failures through Matched Interfaces\\in a Full-Duplex Voice Controller}
+
+\title{When Words Arrive Late: Time-Aligned Speech Admission\\for Full-Duplex Interruption Control}
 \author{Liuxu Zhou\\Beijing University of Posts and Telecommunications}
 \begin{document}
 \maketitle
-
 \begin{abstract}
-Competing speech can change what a voice assistant hears, whether it decides to
-yield, and when its output stops. An aggregate interruption score does not show
-which interface is sensitive to a correction. We study these sensitivities in a
-CPU-runnable modular controller using actual synthesized mixtures, incremental
-Vosk recognition, pretrained WeSpeaker verification, and explicit interruption
-policies. The primary test contains 296 episodes from four held-out synthetic
-voices; 72 additional reference-swapped episodes test identity dependence.
-On 288 target-present matched episodes, replacing the admitted transcript with
-clause-released reference text rescues 40 failures but introduces 62 regressions
-under a lexical policy. Replacing that policy with a learned classifier on the
-same admitted text rescues 39 and regresses 35. Both net-change intervals include
-zero. Coarse speaker admission also reduces final target-slot recovery from
-91.7\% to 46.9\%, despite a small change in action accuracy. These results document
-failure redistribution rather than establish a superior controller. A limited
-human-read interference check and an exploratory admission-timing intervention
-extend the analysis. A 320-ms admission horizon restores synthetic slot recovery
-to 91.7\% while aggregate learned-policy action accuracy is unchanged; read-speech
-interference yields only a small, uncertain content gain with action regressions.
-We distinguish observed recognition and policy behavior
-from privileged reference conditions and a fixed-tail playback model, providing
-an auditable protocol for interpreting component-level comparisons.
+A streaming recognizer may emit a user's last word after another person
+has started talking. Checking identity only at delivery can discard the
+word or admit a competitor's command. A 296-episode study motivates
+a word filter that queries speaker evidence over each estimated acoustic
+interval. We compare immediate, delayed, segment and dual-path readouts
+on 216 boundary mixtures, 24 clean controls and 96 mixtures with human-read
+interference.
+\input{sections/abstract_result}
 \end{abstract}
-
+\begin{figure*}[t]
+\centering\includegraphics[width=.96\linewidth]{figures/acoustics.pdf}
+\caption{The same synthesized request in isolation and with competing speech.
+The user asks to change a flight to Boston. A second voice asks to stop and
+later names Tokyo. Shading marks 640\,ms of overlap. Both panels share
+waveform and spectral scales. Audio comes from the boundary test.}
+\label{fig:scene}
+\end{figure*}
 \section{Introduction}
 Full-duplex voice interaction requires a system to keep processing incoming
 speech during its own output. Overlap is ambiguous: a user may correct an answer,
@@ -60,22 +54,12 @@ specified committed output tail. It evaluates the interruption controller; it
 does not generate or evaluate a complete assistant answer. This separation makes
 interfaces observable while bounding the interpretation of the results.
 
-Our primary question is: \emph{Do changes to target-text admission and the
-interruption policy rescue the same failures, and what regressions accompany
-those rescues?} We compare actual policies on identical admitted transcripts,
-then introduce explicitly privileged reference-text and reference-action
-conditions. These substitutions are sensitivity tests, not a unique causal
-decomposition of a pretrained model.
-
-The study contributes (1) a reproducible waveform-based set of competing-speech
-events with disjoint text-template and voice partitions; (2) a matched reporting
-protocol that retains both rescues and regressions across interfaces; and
-(3) a bounded empirical analysis of content retention, action selection, and
-prescribed playback-tail effects. The evidence does not establish a new gating
-architecture or statistically reliable aggregate gains. Code, manifests,
-per-chunk observations, and per-episode results are available at
+We first count errors repaired or introduced by changing the text
+or policy. We then ask whether a controller can preserve delayed
+user words without giving every late word permission to interrupt.
+We cross competitor onset with relative level, and separately delay
+recognition updates on identical audio. Code and observations are at
 \url{https://github.com/azoury/duplex-interference-diagnosis}.
-
 \section{Related Work}
 \paragraph{Concurrent speech and target selection.}
 Moshi jointly models input and output audio streams for real-time speech
@@ -107,6 +91,26 @@ ASR admission. We neither infer hidden decisions from a probe nor reproduce the
 reported scores of these systems. The comparison with prior work concerns
 research questions and evidence, not an unsupported leaderboard ranking.
 
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Study & Published endpoint & Value\\
+\midrule
+Moshi~\cite{moshi} & Practical latency & 200\,ms\\
+IRAF~\cite{iraf} & Stop success & 99.8\%\\
+SID~\cite{sid} & APT reduction factor & nearly 3\\
+HiThink Turn~\cite{hithink} & Interruption success & 98\%\\
+SpeakerTurn~\cite{speakerturn} & Five-state macro F1 & 0.811\\
+\bottomrule
+\end{tabular*}
+\caption{Published context only. Each row uses its own evaluation.
+IRAF uses InstructS2S-200K with speech interference only (their Table 2).
+SID reports an approximate relative reduction in average penalty time.
+HiThink Turn uses intent-prefix triggering. These values cannot be
+ranked against one another or our controller.}
+\end{table}
 \section{Testbed and Data}
 \subsection{Observable controller}
 Figure~\ref{fig:pipeline} shows the processing path. Vosk version 0.3.45 with
@@ -134,16 +138,15 @@ words to speakers or separate simultaneous sources. The gate may also close
 before delayed ASR updates arrive, a possible synchronization limitation tested
 exploratorily below.
 
+
 \begin{figure*}[t]
-\centering\includegraphics[width=\textwidth]{figures/pipeline.pdf}
-\caption{Observable interfaces. Actual lexical and learned policies consume the
-same admitted text within each content condition. Reference text is privileged
-and released only after a synthesized clause ends; replacing it changes both
-content and availability timing. The final block models a fixed committed output
-tail, not measured acoustic playback.}
+\centering\includegraphics[width=\linewidth]{figures/architecture.pdf}
+\caption{Time-aligned filtering with segment readout. Enrollment and
+mixture observations determine which blocks support each word.
+The dual path instead takes its action from the incremental gate.
+All variants share frozen encoders.}
 \label{fig:pipeline}
 \end{figure*}
-
 \subsection{Scripts, voices, and mixtures}
 Scripts contain a first clause expressing a correction, feedback, or speech to
 a named third party, followed by a destination sentence used as a content-audit
@@ -241,7 +244,8 @@ system acted before the conservative clause-end anchor, not negative physical
 latency. Equation~\ref{eq:tail} is a fixed-tail model. CPU processing time is
 measured separately and is not incorporated into this logical event clock.
 
-\section{Results}
+
+\section{Diagnostic results}
 \subsection{Components operate, but action and content disagree}
 On clean test mixtures, raw ASR WER is 4.38\%. Target versus paired-impostor
 similarity has a descriptive AUC of 0.918 over 822 correlated active windows.
@@ -255,7 +259,7 @@ the same problem. Adding speaker admission to the lexical policy changes action
 accuracy from 73.0\% to 74.3\%, while final destination recovery falls from
 91.7\% to 46.9\%. The gate therefore cannot be assessed from the action score
 alone: it preserves or changes a triggering keyword while potentially missing
-later content. Figure~\ref{fig:sir} shows the condition-specific action results.
+later content. 
 
 \begin{table*}[t]
 \centering\small
@@ -266,14 +270,6 @@ rows are diagnostic conditions, not deployable systems. Reference WER and slot
 scores are exact by construction. SV denotes speaker verification.}
 \label{tab:primary}
 \end{table*}
-
-\begin{figure}[t]
-\centering\includegraphics[width=\linewidth]{figures/sir.pdf}
-\caption{Action accuracy for 72 target-present episodes per acoustic condition.
-Each condition contains the same underlying scripts and voice roles. Reference
-text is privileged; its constant score does not demonstrate acoustic robustness.}
-\label{fig:sir}
-\end{figure}
 
 \subsection{Matched changes rescue and regress different episodes}
 Table~\ref{tab:paired} restricts matched changes to the 288 target-present
@@ -302,14 +298,6 @@ bootstrap intervals; none of the first three comparisons establishes a positive
 aggregate change.}
 \label{tab:paired}
 \end{table*}
-
-\begin{figure*}[t]
-\centering\includegraphics[width=\linewidth]{figures/rescues.pdf}
-\caption{Both repaired and newly failed episodes are retained. ``Text replacement''
-changes transcript correctness and release timing together; ``policy replacement''
-uses the same admitted trace.}
-\label{fig:rescues}
-\end{figure*}
 
 \subsection{Reference swaps and negative controls}
 Of the 72 equal-gain reference-swap pairs, 48 change the required action from HOLD
@@ -358,9 +346,36 @@ succeeds by construction throughout the tested tail range. No independent
 execution fault, physical stop latency, or complete post-interruption answer is
 demonstrated by this model.
 
+
+\input{sections/clocks}
+\section{Boundary results}
+\begin{table*}[t]
+\centering\small
+\input{tables/boundary}
+\caption{Boundary mixtures ($n=216$). Incremental readouts use revisable text
+with grace in ms. The middle group uses finalized words. Arrival tests
+the current block, with optional 1280-ms grace. Aligned tests word
+coverage. Segment limits action context. Lag is median command time
+relative to target end among requests with a command, including late stops.
+Missing commands count against timely success. Pair uses opposite labels.}
+\label{tab:boundary}
+\end{table*}
+\begin{figure*}[t]
+\centering\includegraphics[width=.98\linewidth]{figures/profiles.pdf}
+\caption{Boundary sensitivity. Each onset or gain averages 72 trials.
+The delay sweep replays all 216 mixtures at each setting. The dual
+path shares actions with Immediate and is omitted in (c).}
+\label{fig:profiles}
+\end{figure*}
+\begin{figure}[t]
+\centering\includegraphics[width=.94\linewidth]{figures/intervals.pdf}
+\caption{Paired changes and 95\% script bootstrap intervals. All denotes unfiltered finalized words.}
+\label{fig:intervals}
+\end{figure}
+\input{sections/findings}
 \section{Limitations}
 The study evaluates a specific small controller, not an end-to-end full-duplex
-speech LLM. Primary speech is synthesized with scripted intent labels, four test
+speech LLM. Initial diagnostic speech is synthesized with scripted intent labels, four test
 voices, a fixed competing phrase, and nine first-clause template families. Some
 voice-pair and onset choices are coupled. Template-disjoint splitting does not
 make this an open-domain intent benchmark. The human-read check adds background
@@ -383,28 +398,20 @@ Improving an input-content audit does not establish a better conversational
 experience. A broader claim would require stronger policies, diverse natural
 speech, and actual closed-loop answer evaluation.
 
-\section{Conclusion}
-Matched interface comparisons expose changes that an aggregate interruption
-score can hide. In the evaluated controller, text and policy substitutions rescue
-different failures while also creating regressions, and their net improvements
-remain uncertain. Target-content retention and action correctness can move
-independently. Reporting both outcomes, preserving reference-condition boundaries,
-and separating modeled execution from measured computation makes these
-diagnostic results auditable without turning them into unsupported claims of
-model superiority.
 
+\section{Conclusion}
+\input{sections/end}
 \paragraph{AI assistance and reproducibility.}
 ARIS's Codex workflows~\cite{aris} assisted research organization, implementation,
-fresh review, and writing. Quantitative claims come from saved experimental
+review of the initial study, and writing. Our measurements come from saved experimental
 outputs. Review records are same-family provisional checks, not conference
 acceptance or independent human validation. Reproduction instructions and
 evidence accompany the submission.
 
 {\small\bibliographystyle{ieeenat_fullname}\bibliography{references,software}}
 
-\clearpage
 \appendix
-\section{Reproduction Details}
+\section{Initial Study Reproduction Details}
 \label{app:reproduce}
 \paragraph{Generation.}
 All synthesized clauses use Piper noise scales set to zero, are resampled to

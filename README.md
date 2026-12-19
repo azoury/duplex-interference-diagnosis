@@ -1,4 +1,12 @@
-# Competing-Speech Interface Diagnosis
+# When Words Arrive Late
+
+[English paper](paper/main.pdf) · [Boundary results](revision/summary.json) · [Paired changes](revision/paired.json)
+
+The extension adds 36 development recordings, 216 boundary mixtures, 24 clean recordings and 96 read-speech mixtures. Only the negative offset overlaps. The four read clips are reused. A shared Vosk decoder exposes incremental and finalized observations. The dual path preserves the immediate stop policy and filters finalized words by speaker activity at speech time.
+
+After the original setup below run capture.py, replay.py, audit_revision.py and results_plot.py in order with the same Python environment. Build paper/main.tex with Tectonic. To replay without acoustic inference use the code archive with its revision/traces directory and start at replay.py. For new extraction start in a fresh checkout without cached revision data. Do not mix cached traces across configurations. The earlier ARIS review and audit documents describe the initial experiment only.
+
+In revision/paired.json each array contains positive flips, negative flips, mean change and lower/upper 95% bounds in points. A positive leak change is detrimental. I denotes incremental grace in ms, F arrival, Grace finalized arrival with 1280 ms grace, T acoustic alignment, E segment readout, All unfiltered finals. Threshold sweeps are in revision/sweep.json.
 
 Research coursework by **Liuxu Zhou (Beijing University of Posts and
 Telecommunications)**. English paper uses the instructor's CVPR 2026 author kit.

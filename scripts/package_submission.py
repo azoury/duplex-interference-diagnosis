@@ -30,8 +30,12 @@ def archive(path,files):
     with zipfile.ZipFile(path) as z:assert z.testzip() is None
     print('PACKAGED',path.name,path.stat().st_size,len(files),flush=True)
 
+selected.update(ROOT/n for n in ['capture.py','replay.py','illustrate.py','results_plot.py','audit_revision.py'])
+selected.update((ROOT/'revision').rglob('*.json'))
+selected.add(ROOT/'revision/episodes.csv')
 archive(OUT/'duplex_interference_diagnosis_code.zip',selected)
 evidence=set(selected)
+evidence.update((ROOT/'revision/audio').glob('*.wav'))
 for ep in read('data/episodes.json')+read('data/external_episodes.json'):evidence.add(ROOT/ep['audio'])
 for p in (ROOT/'data/enrollment').glob('*.wav'):evidence.add(p)
 for item in read('assets/read_speech/manifest.json'):evidence.add(ROOT/item['file'])
