@@ -1,0 +1,78 @@
+\section{Variable delivery and evidence timing}
+\paragraph{Does word alignment beat an adaptive window?}
+We replay the same 216 mixtures under variable delay. For source
+tick $j$ draw $d_j$ independently and uniformly from 0 to 3 ticks.
+Deliver in order at $r_j=\max(r_{j-1},j+d_j)$, processing ties in
+source order. Unlike the two-tick constant-delay replay, this
+event loop visits every scheduled release through the last arrival,
+including those beyond the audio stream. No updates are censored.
+No new trusted blocks are added after audio ends.
+A tick is 320\,ms. The receiver sees the source tick
+at delivery but cannot predict future draws. The adaptive baseline
+accepts cumulative text when the last trusted tick is at least $j$,
+equivalent to a grace of $r_j-j$ at delivery. This needs capture
+timestamps, not word alignments. It can still admit old competitor
+words when a later trusted block appears.
+
+All record policies share an immediate stop path evaluated at
+delivery, so only records differ. A midpoint comparator tests the
+block containing each finalized word's midpoint. Span uses the
+half-coverage rule. On 36 development mixtures we maximize strict
+joint success (correct action, target city present, Tokyo absent),
+then minimize leakage and prefer the first remaining grid entry.
+Fixed grace selects 1280\,ms from the original four durations.
+Midpoint and span select 0.30 from 0.30 to 0.60 in 0.10 steps.
+Development leakage was zero throughout, making transfer uncertain.
+Ten schedules per waveform use seeds 103 and 107 for development and
+test. We average within script before the stratified bootstrap
+(5,000 draws, seed 109). The original test was already examined,
+so these are exploratory paired comparisons.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Record & City & Leak & Strict & Overlap strict\\
+\midrule
+Immediate & 50.1 & 0.1 &39.4&2.9\\
+Fixed &70.4&46.6&31.9&9.7\\
+Adaptive &69.0&0.9&54.4&11.1\\
+Midpoint &69.9&45.8&30.6&8.3\\
+Span &69.9&45.8&30.6&8.3\\
+\midrule
+Midpoint or span, 0.50 &69.9&0.0&54.9&9.7\\
+\bottomrule
+\end{tabular*}
+\caption{FIFO delivery perturbation, percentages. The last column
+restricts to 72 overlapping mixtures. The last row is a post hoc
+speaker threshold check. All paths have 78.5\% action accuracy.}
+\label{tab:fifo}
+\end{table}
+
+The adaptive rule beats the selected span rule by 23.75 points
+in strict success (paired 95\% interval 12.64 to 35.32).
+At the exploratory 0.50 similarity cutoff the direction reverses
+by only 0.46 points (interval $[-0.93,2.78]$). Midpoint and span
+tie on these endpoints at both cutoffs. The sensitivity to speaker
+threshold is larger than the observed difference between the two
+word assignment rules. We cannot establish a benefit at equal leakage.
+
+\paragraph{How early is too early?}
+We use the clean ASR end times of script cues as retrospective
+proxies. In script order the cues end at wait, pause, on, stop,
+need, switch, wait and answer. The last proxy uses the later word
+because the clean decoder missed pause. Of 72 immediate request
+trials, 40 commands occur from cue end through the deadline
+(including playback tail), three miss the deadline and 29 are
+missing. Moving the earliest allowable command one tick later
+reclassifies 27 of the 40 as early. This sensitivity check cannot
+replace independent human judgments of earliest discernible intent.
+
+\paragraph{Destination confounding.}
+The boundary script generator assigns Boston to requests, Berlin
+to feedback and Denver to third-party speech. Substituting each
+of four cities in the 24 complete reference sentences never changes
+the 0.65 decision. Removing these city words from incremental text
+changes the first crossing index in three of 216 mixtures.
+These controls cannot remove acoustic or lexical confounding.
+City retention should be compared within scripts.

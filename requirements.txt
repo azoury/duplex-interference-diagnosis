@@ -9,3 +9,4 @@ onnxruntime==1.24.3
 torch==2.5.1
 torchaudio==2.5.1
 requests==2.32.3
+pocketsphinx==5.1.1

@@ -1,5 +1,23 @@
 # When Words Arrive Late
 
+## Endpointing and delivery delays
+
+[Paper](paper/main.pdf) · [Endpoint measurements](endpoint/endpoint_summary.json) · [Variable delay](endpoint/jitter.json) · [Latest venue simulation](review-stage/ENDPOINT_REVIEW.md)
+
+After preparing the boundary audio with capture.py, download [TensorFlow mini Speech Commands](https://storage.googleapis.com/download.tensorflow.org/data/mini_speech_commands.zip) as assets/commands.zip (Pete Warden, Speech Commands, CC BY 4.0, original archive and licenses apply). Check its SHA-256 against endpoint/inputs.json. Run the following from the project root in the Python environment. PocketSphinx uses its packaged English model. The endpoint script creates two local copies of the Vosk model for silence perturbations.
+
+    python endpoint.py
+    python endpoint_report.py
+    python jitter.py
+    python cues.py
+    python check_endpoint.py
+    python phrases.py
+    python phrase_report.py
+
+The last two commands use a disjoint set of 20 target IDs from the same archive for spliced sequences. In phrase_summary.json True means finals only. The split count is shared by both readouts. Endpointing and jitter experiments are separate. Timing measurements use audio clocks and do not demonstrate hardware stop latency.
+
+To inspect saved measurements without downloading models, use endpoint_report.py and check_endpoint.py with the provided archive. Endpoint rows contain counts of timely finals, timely lexical matches, any lexical matches and first matching Vosk text by deadline (the fourth count is unavailable and coded zero for PocketSphinx). Changes give gains, losses and exact two-sided paired p values vs clean for nonempty output. Jitter columns are action, city, Tokyo, strict joint. Each key contains overall percentages, overlap percentages and paired strict percentage point bounds relative to adaptive. The 0.50 speaker checks are exploratory. The cues are scripted proxies. No independent human intent annotation was collected.
+
 [Masked review rounds and changes](review-stage/AUTO_REVIEW.md) · [Additional endpoint and enrollment checks](revision/diagnostics.json)
 
 For the reviewed version run `python diagnose.py` in place of `python replay.py`. It executes the same replay and adds endpoint budgets, swap direction counts, reference text scores and matched-delay intervals. In the diagnostics file the swap arrays give original successes, swapped successes, changes in command presence and both-correct counts. Availability budgets are 1, 1.5, 2, 3, 4 and 5 seconds. The prior ARIS claim audit binds the initial version only.

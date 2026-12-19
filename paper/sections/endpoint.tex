@@ -1,0 +1,60 @@
+\section{When does the first final result arrive?}
+\label{sec:human}
+Two delays can look identical at the controller. A decoder may
+still be waiting for silence, or an already computed hypothesis may
+be waiting for delivery. We manipulate the former here and the latter
+in the controller study. Endpointing is itself a modeling choice
+\cite{bijwadia}. Word assignment also has a substantial literature
+in speaker-attributed recognition \cite{yu}. Our focus is the point
+at which a controller can act on the evidence.
+
+\paragraph{Paired human recordings.}
+From the TensorFlow mini subset of Speech Commands~\cite{warden}
+we take one recorded stop per speaker ID for 32 distinct targets.
+The same utterance appears alone and with a sequence of go, right
+and yes from non-target IDs, separated by 50\,ms. These are spliced
+isolated words. The sequence can involve multiple voices.
+We trim each clip to the first and last samples above 5\% of peak
+absolute amplitude and normalize RMS to 0.055. The sequence starts
+160\,ms before, at, or 320 or 800\,ms after the trimmed target end.
+Only the negative offset overlaps. We use a common peak cap of
+0.97 and a 640-ms lead-in. Each matched set fixes the interfering
+clips. No human conversation or speaker enrollment is assumed here.
+
+\paragraph{Endpoint interventions.}
+Vosk small English 0.15 consumes 320-ms chunks. Its default minimum
+trailing silences for rules 2--4 are 0.50, 0.75 and 1.00\,s. We
+replace all three with 0.20 or 1.10\,s without changing other rules.
+PocketSphinx 5.1.1 uses its bundled English decoder and default
+voice activity endpointer (30-ms frames, 300-ms window, ratio 0.9).
+We round its natural segment releases up to the same 320-ms grid.
+We do not force completion at file end. The systems differ in
+acoustic and language models as well as endpoint logic. Only
+within-Vosk contrasts hold the decoder family fixed.
+
+\paragraph{Two availability measures.}
+By 1.5\,s after the trimmed endpoint, allowing 80\,ms for the
+modeled playback tail, we ask whether any nonempty final segment
+has arrived and whether a final segment contains the exact word
+stop. A nonempty result can describe a competitor. Even an exact
+match does not prove speaker attribution. Neither measure tests
+the assistant's response. These are logical audio times, excluding
+computation. All 32 target recordings are retained, including
+clean recognition errors.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.95\linewidth]{figures/endpoints.pdf}
+\caption{Recorded stop commands under four endpoint configurations.
+Each point uses the same 32 target speakers. Clean is shown separately
+from the four ordered gap conditions. Curves connect categorical
+conditions. The right panel additionally requires lexical recovery.}
+\label{fig:endpoints}
+\end{figure*}
+\begin{table}[t]
+\centering\footnotesize
+\input{tables/endpoints.tex}
+\caption{Nonempty / stop-containing final outputs by deadline, out of
+32 per cell. Columns after Clean give competitor onset in ms.}
+\label{tab:endpoints}
+\end{table}
+\input{sections/endpoint_result.tex}

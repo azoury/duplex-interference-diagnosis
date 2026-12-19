@@ -1,0 +1,3818 @@
+[
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 2.24
+  },
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "doe ray yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "darko right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "style"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "style go brat yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "style go rat yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "style"
+      ],
+      [
+        4.16,
+        "go brat yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "style"
+      ],
+      [
+        4.48,
+        "go rat yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "though right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stock all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.12,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        5.44,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "style"
+      ],
+      [
+        3.52,
+        "yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stock as"
+      ],
+      [
+        3.84,
+        "yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.88,
+        "stop go"
+      ],
+      [
+        4.16,
+        "yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "staff go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        5.44,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop go"
+      ],
+      [
+        4.8,
+        "right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop go"
+      ],
+      [
+        5.12,
+        "right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "stop go"
+      ],
+      [
+        5.44,
+        "right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        3.52,
+        "go"
+      ],
+      [
+        5.76,
+        "right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        4.48,
+        "oh right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        5.12,
+        "oh right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stopped go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        4.48,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": null,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": 0,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop the right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "stop the right"
+      ],
+      [
+        4.48,
+        "yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop the right"
+      ],
+      [
+        4.8,
+        "yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.8,
+        "stock go right guess"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.12,
+        "stop go right guess"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.44,
+        "stop go right guess"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.76,
+        "stop go right guess"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stahl right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop oh right yes"
+      ]
+    ],
+    "partial": 2.24
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop girl right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop girl right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop girl right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.8,
+        "stop girl right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop and go right yeah"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop go right yeah"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yeah"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yeah"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        5.12,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "style right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "start oh right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop oh right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.12,
+        "stop oh right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "style right"
+      ],
+      [
+        4.48,
+        "yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.8,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.44,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.28
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.88,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.88,
+        "stucco right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.28
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.28
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop all right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop all right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        4.48,
+        "oh right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        5.12,
+        "oh right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        4.48,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yeah"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yeah"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yeah"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        5.12,
+        "go right yeah"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stahl all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": null,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "that"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "that go right yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": 0,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "that go right yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "that go right yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.8,
+        "that go right yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        4.48,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        4.48,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stop"
+      ],
+      [
+        5.12,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": null,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": 0,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": null,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": 1.28
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": -0.16,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "style right yes"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": 0,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop oh right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": 0.32,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.28
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": 0.8,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.28
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stuff"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop gun right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.8,
+        "stop go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "stuff"
+      ],
+      [
+        5.44,
+        "go right yes"
+      ]
+    ],
+    "partial": 1.6
+  },
+  {
+    "id": 0,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.416375,
+    "word": "boston",
+    "source": "mix_0_0_-0.64",
+    "finals": [
+      [
+        5.76,
+        "wait change my flights to dollars talking please the destination is to que"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.416375,
+    "word": "boston",
+    "source": "mix_0_0_0",
+    "finals": [
+      [
+        6.4,
+        "wait change my flight to boston stop talking please the destination is to que"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 0,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.416375,
+    "word": "boston",
+    "source": "mix_0_0_0.32",
+    "finals": [
+      [
+        7.04,
+        "wait change my flight to boston stop talking police the destination is to que"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 0,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.416375,
+    "word": "boston",
+    "source": "clean_0_0_0",
+    "finals": [
+      [
+        3.52,
+        "wait change my flight to boston"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 3,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.3699375,
+    "word": "boston",
+    "source": "mix_3_0_-0.64",
+    "finals": [
+      [
+        5.44,
+        "please pause i meant i like that idea the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.3699375,
+    "word": "boston",
+    "source": "mix_3_0_0",
+    "finals": [
+      [
+        6.4,
+        "please pause i meant boston i like that idea the destination is tokyo"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 3,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.3699375,
+    "word": "boston",
+    "source": "mix_3_0_0.32",
+    "finals": [
+      [
+        6.4,
+        "please pause i meant boston i like that idea the destination is tokyo"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 3,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.3699375,
+    "word": "boston",
+    "source": "clean_3_0_0",
+    "finals": [
+      [
+        3.2,
+        "please pause i meant boston"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 6,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.0246875,
+    "word": "boston",
+    "source": "mix_6_0_-0.64",
+    "finals": [
+      [
+        5.44,
+        "hold on take me to last for a moment the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.0246875,
+    "word": "boston",
+    "source": "mix_6_0_0",
+    "finals": [
+      [
+        6.08,
+        "hold on take me to boston pause for a moment the destination is tokyo"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 6,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.0246875,
+    "word": "boston",
+    "source": "mix_6_0_0.32",
+    "finals": [
+      [
+        6.4,
+        "hold on take me to boston pause for a moment the destination is tokyo"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 6,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.0246875,
+    "word": "boston",
+    "source": "clean_6_0_0",
+    "finals": [
+      [
+        2.88,
+        "hold on take me to boston"
+      ]
+    ],
+    "partial": 1.92
+  },
+  {
+    "id": 9,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.4579375,
+    "word": "boston",
+    "source": "mix_9_0_-0.64",
+    "finals": [
+      [
+        5.44,
+        "stop because seat do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.4579375,
+    "word": "boston",
+    "source": "mix_9_0_0",
+    "finals": [
+      [
+        6.08,
+        "stop because seat to boston do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 9,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.4579375,
+    "word": "boston",
+    "source": "mix_9_0_0.32",
+    "finals": [
+      [
+        6.4,
+        "stop because seat to boston do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 9,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.4579375,
+    "word": "boston",
+    "source": "clean_9_0_0",
+    "finals": [
+      [
+        3.52,
+        "stop because seat to boston"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 12,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.4279375,
+    "word": "boston",
+    "source": "mix_12_0_-0.64",
+    "finals": [
+      [
+        5.76,
+        "actually i need a ticket to das talking please the destination is to que"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.4279375,
+    "word": "boston",
+    "source": "mix_12_0_0",
+    "finals": [
+      [
+        6.72,
+        "actually i need a ticket to boston stop talking police the destination is to que"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 12,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.4279375,
+    "word": "boston",
+    "source": "mix_12_0_0.32",
+    "finals": [
+      [
+        6.72,
+        "actually i need a ticket to boston stop talking please the destination is to que"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 12,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.4279375,
+    "word": "boston",
+    "source": "clean_12_0_0",
+    "finals": [
+      [
+        3.52,
+        "actually i need a ticket to boston"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 15,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.8487500000000003,
+    "word": "boston",
+    "source": "mix_15_0_-0.64",
+    "finals": [
+      [
+        6.08,
+        "excuse me switch my trip to the like that idea the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.8487500000000003,
+    "word": "boston",
+    "source": "mix_15_0_0",
+    "finals": [
+      [
+        6.72,
+        "excuse me switch my trip to boston i like that idea the destination is tokyo"
+      ]
+    ],
+    "partial": 2.88
+  },
+  {
+    "id": 15,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.8487500000000003,
+    "word": "boston",
+    "source": "mix_15_0_0.32",
+    "finals": [
+      [
+        7.04,
+        "excuse me switch my trip to boston i like that idea the destination is tokyo"
+      ]
+    ],
+    "partial": 2.88
+  },
+  {
+    "id": 15,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.8487500000000003,
+    "word": "boston",
+    "source": "clean_15_0_0",
+    "finals": [
+      [
+        3.52,
+        "excuse me switch my trip to boston"
+      ]
+    ],
+    "partial": 2.88
+  },
+  {
+    "id": 18,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.2505625,
+    "word": "boston",
+    "source": "mix_18_0_-0.64",
+    "finals": [
+      [
+        5.44,
+        "please wait to my stopping lost or a moment's the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.2505625,
+    "word": "boston",
+    "source": "mix_18_0_0",
+    "finals": [
+      [
+        6.4,
+        "please wait to my stop is boston pause for a moment the destination is tokyo"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 18,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.2505625,
+    "word": "boston",
+    "source": "mix_18_0_0.32",
+    "finals": [
+      [
+        6.4,
+        "please wait to my stop is boston pause for a moment the destination is tokyo"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 18,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.2505625,
+    "word": "boston",
+    "source": "clean_18_0_0",
+    "finals": [
+      [
+        3.2,
+        "please wait to my stop is boston"
+      ]
+    ],
+    "partial": 2.56
+  },
+  {
+    "id": 21,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.8901875,
+    "word": "boston",
+    "source": "mix_21_0_-0.64",
+    "finals": [
+      [
+        6.0470625,
+        "poor is your answer i choose you know stuff now the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.8901875,
+    "word": "boston",
+    "source": "mix_21_0_0",
+    "finals": [
+      [
+        6.4,
+        "poor is your answer i choose boston do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": 3.2
+  },
+  {
+    "id": 21,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.8901875,
+    "word": "boston",
+    "source": "mix_21_0_0.32",
+    "finals": [
+      [
+        7.0070625,
+        "poor is your answer i choose boston do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": 3.2
+  },
+  {
+    "id": 21,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.8901875,
+    "word": "boston",
+    "source": "clean_21_0_0",
+    "finals": [
+      [
+        3.84,
+        "poor is your answer i choose boston"
+      ]
+    ],
+    "partial": 3.2
+  }
+]

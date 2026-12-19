@@ -8,18 +8,11 @@
 \def\confName{Course Research Paper}
 \def\confYear{2026}
 
-\title{When Words Arrive Late: Time-Aligned Speech Admission\\for Full-Duplex Interruption Control}
+\title{When Words Arrive Late: Endpointing and Delivery Delays\\in Full-Duplex Interruption Control}
 \author{Liuxu Zhou\\Beijing University of Posts and Telecommunications}
 \begin{document}
 \maketitle
 \begin{abstract}
-A streaming recognizer may emit a user's last word after another person
-has started talking. Checking identity only at delivery can discard the
-word or admit a competitor's command. A 296-episode study motivates
-a word filter that queries speaker evidence over each estimated acoustic
-interval. We compare immediate, delayed, segment and dual-path readouts
-on 216 boundary mixtures, 24 clean controls and 96 mixtures with human-read
-interference.
 \input{sections/abstract_result}
 \end{abstract}
 \begin{figure*}[t]
@@ -54,11 +47,12 @@ specified committed output tail. It evaluates the interruption controller; it
 does not generate or evaluate a complete assistant answer. This separation makes
 interfaces observable while bounding the interpretation of the results.
 
-We first count errors repaired or introduced by changing the text
-or policy. We then ask whether a controller can preserve delayed
-user words without giving every late word permission to interrupt.
-We cross competitor onset with relative level, and separately delay
-recognition updates on identical audio. Code and observations are at
+We ask whether a following voice prevents a final result from
+arriving in time even without overlap. We vary endpoint settings
+and inter-speaker gaps on recorded commands, then use a separate
+controller experiment to distinguish delayed delivery from failure
+to recognize target content. We compare word coverage with an
+adaptive window under variable delay. Code and observations are at
 \url{https://github.com/azoury/duplex-interference-diagnosis}.
 \section{Related Work}
 \paragraph{Concurrent speech and target selection.}
@@ -92,26 +86,24 @@ reported scores of these systems. The comparison with prior work concerns
 research questions and evidence, not an unsupported leaderboard ranking.
 
 
-\begin{table}[t]
-\centering\footnotesize
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llr@{}}
-\toprule
-Study & Published endpoint & Value\\
-\midrule
-Moshi~\cite{moshi} & Practical latency & 200\,ms\\
-IRAF~\cite{iraf} & Stop success & 99.8\%\\
-SID~\cite{sid} & APT reduction factor & nearly 3\\
-HiThink Turn~\cite{hithink} & Interruption success & 98\%\\
-SpeakerTurn~\cite{speakerturn} & Five-state macro F1 & 0.811\\
-\bottomrule
-\end{tabular*}
-\caption{Published context only. Each row uses its own evaluation.
-IRAF uses InstructS2S-200K with speech interference only (their Table 2).
-SID reports an approximate relative reduction in average penalty time.
-HiThink Turn uses intent-prefix triggering. These values cannot be
-ranked against one another or our controller.}
-\end{table}
-\section{Testbed and Data}
+\paragraph{Endpointing and attribution.}
+Chang et al.~\cite{chang} study the accuracy--latency tradeoff
+when an end-to-end decoder also signals completion.
+Bijwadia et al.~\cite{bijwadia} share acoustic representations
+between recognition and endpointing. These approaches can change
+when a final result exists. Our paired test instead varies the
+silence available before an unrelated voice, with the same recorded
+target and a fixed decoder within each comparison. Yu et al.~\cite{yu}
+compare speaker-attributed meeting transcription systems. Our
+midpoint and span controls test simpler assignments using the same
+block scores. They offer no guarantee of word-level separation.
+The partial trigger below requires one recognized command word,
+whereas HiThink Turn learns when a prefix expresses sufficient
+intent~\cite{hithink}.
+
+\input{sections/endpoint}
+\input{sections/phrases}
+\section{Controller Testbed and Data}
 \subsection{Observable controller}
 Figure~\ref{fig:pipeline} shows the processing path. Vosk version 0.3.45 with
 \texttt{vosk-model-small-en-us-0.15} incrementally recognizes 16-kHz
@@ -147,6 +139,90 @@ The dual path instead takes its action from the incremental gate.
 All variants share frozen encoders.}
 \label{fig:pipeline}
 \end{figure*}
+
+\paragraph{From commands to a selective controller.}
+The endpoint study above uses no identity filter. To examine which
+words a controller retains, we now use Vosk with the default
+endpoint and a frozen TF-IDF unigram/bigram logistic classifier
+trained on 384 synthetic text strings. The controller chooses
+between stopping (yield) and continuing (hold). Its input may
+contain feedback or speech addressed to a third party. We process
+all input for the content audit even after a stop. The assistant
+is represented by active playback and an 80-ms output tail.
+The initial 296-episode study in Appendix~\ref{app:initial}
+motivated this analysis: immediate speaker gating reduced the
+fraction retaining a target city from 91.7 to 46.9\% despite
+a small increase in lexical action accuracy. The following
+boundary study uses new scripts and its own development grid.
+The read-speech conditions reuse four LibriSpeech test-clean
+clips detailed in Appendix~\ref{app:initial}.
+\input{sections/clocks}
+\section{Boundary results}
+\begin{table*}[t]
+\centering\small
+\input{tables/boundary}
+\caption{Boundary mixtures ($n=216$). Incremental readouts use revisable text
+with grace in ms. The middle group uses finalized words. Arrival tests
+the current block, with optional 1280-ms grace. Aligned tests word
+coverage. Segment limits action context. Lag is median command time
+relative to target end among requests with a command, including late stops.
+Missing commands count against timely success. Pair uses opposite labels.}
+\label{tab:boundary}
+\end{table*}
+\begin{figure*}[t]
+\centering\includegraphics[width=.98\linewidth]{figures/profiles.pdf}
+\caption{Boundary sensitivity. Each onset or gain averages 72 trials.
+The delay sweep replays all 216 mixtures at each setting. The dual
+path shares actions with Immediate and is omitted in (c).}
+\label{fig:profiles}
+\end{figure*}
+\begin{figure}[t]
+\centering\includegraphics[width=.94\linewidth]{figures/intervals.pdf}
+\caption{Paired changes and 95\% script bootstrap intervals. All denotes unfiltered finalized words.}
+\label{fig:intervals}
+\end{figure}
+\input{sections/findings}
+\input{sections/probes}
+\input{sections/variable}
+\section{Limitations}
+The study evaluates a specific small controller, not an end-to-end full-duplex
+speech LLM. Initial diagnostic speech is synthesized with scripted intent labels, four test
+voices, a fixed competing phrase, and nine first-clause template families. Some
+voice-pair and onset choices are coupled. Template-disjoint splitting does not
+make this an open-domain intent benchmark. The human-read check adds background
+acoustic variation but not human interruption judgments or natural multi-party
+interaction. There is no device echo, dynamic user registration, microphone
+recording, or generated-answer evaluation.
+
+The admission heuristic does not separate sources. Its cumulative hypotheses
+may contain earlier competitor words, and its activity condition can suppress
+delayed ASR updates. Reference substitutions are privileged and may change
+timing; their rescues cannot uniquely identify internal causes. The learned
+classifier is a limited comparator and fails a reference-swap command phrase.
+Bootstrap intervals describe this finite design, not generalization over
+languages, readers, devices, or template populations. Exploratory timing
+results are kept separate from the original primary comparisons.
+
+Finally, logical update times omit processing backlog. Real-time-factor averages
+and fixed-tail timing cannot substitute for actual hardware playback tests.
+Improving an input-content audit does not establish a better conversational
+experience. A broader claim would require stronger policies, diverse natural
+speech, and actual closed-loop answer evaluation.
+
+
+\section{Conclusion}
+\input{sections/end}
+\paragraph{AI assistance and reproducibility.}
+ARIS's Codex workflows~\cite{aris} assisted research organization, implementation,
+review, and writing. Our measurements come from saved experimental
+outputs. Review records are same-family provisional checks, not conference
+acceptance or independent human validation. Reproduction instructions and
+evidence accompany the submission.
+
+{\small\bibliographystyle{ieeenat_fullname}\bibliography{references,software}}
+
+\appendix
+\section{Initial study design}\label{app:initial}
 \subsection{Scripts, voices, and mixtures}
 Scripts contain a first clause expressing a correction, feedback, or speech to
 a named third party, followed by a destination sentence used as a content-audit
@@ -347,71 +423,6 @@ execution fault, physical stop latency, or complete post-interruption answer is
 demonstrated by this model.
 
 
-\input{sections/clocks}
-\section{Boundary results}
-\begin{table*}[t]
-\centering\small
-\input{tables/boundary}
-\caption{Boundary mixtures ($n=216$). Incremental readouts use revisable text
-with grace in ms. The middle group uses finalized words. Arrival tests
-the current block, with optional 1280-ms grace. Aligned tests word
-coverage. Segment limits action context. Lag is median command time
-relative to target end among requests with a command, including late stops.
-Missing commands count against timely success. Pair uses opposite labels.}
-\label{tab:boundary}
-\end{table*}
-\begin{figure*}[t]
-\centering\includegraphics[width=.98\linewidth]{figures/profiles.pdf}
-\caption{Boundary sensitivity. Each onset or gain averages 72 trials.
-The delay sweep replays all 216 mixtures at each setting. The dual
-path shares actions with Immediate and is omitted in (c).}
-\label{fig:profiles}
-\end{figure*}
-\begin{figure}[t]
-\centering\includegraphics[width=.94\linewidth]{figures/intervals.pdf}
-\caption{Paired changes and 95\% script bootstrap intervals. All denotes unfiltered finalized words.}
-\label{fig:intervals}
-\end{figure}
-\input{sections/findings}
-\input{sections/probes}
-\section{Limitations}
-The study evaluates a specific small controller, not an end-to-end full-duplex
-speech LLM. Initial diagnostic speech is synthesized with scripted intent labels, four test
-voices, a fixed competing phrase, and nine first-clause template families. Some
-voice-pair and onset choices are coupled. Template-disjoint splitting does not
-make this an open-domain intent benchmark. The human-read check adds background
-acoustic variation but not human interruption judgments or natural multi-party
-interaction. There is no device echo, dynamic user registration, microphone
-recording, or generated-answer evaluation.
-
-The admission heuristic does not separate sources. Its cumulative hypotheses
-may contain earlier competitor words, and its activity condition can suppress
-delayed ASR updates. Reference substitutions are privileged and may change
-timing; their rescues cannot uniquely identify internal causes. The learned
-classifier is a limited comparator and fails a reference-swap command phrase.
-Bootstrap intervals describe this finite design, not generalization over
-languages, readers, devices, or template populations. Exploratory timing
-results are kept separate from the original primary comparisons.
-
-Finally, logical update times omit processing backlog. Real-time-factor averages
-and fixed-tail timing cannot substitute for actual hardware playback tests.
-Improving an input-content audit does not establish a better conversational
-experience. A broader claim would require stronger policies, diverse natural
-speech, and actual closed-loop answer evaluation.
-
-
-\section{Conclusion}
-\input{sections/end}
-\paragraph{AI assistance and reproducibility.}
-ARIS's Codex workflows~\cite{aris} assisted research organization, implementation,
-review, and writing. Our measurements come from saved experimental
-outputs. Review records are same-family provisional checks, not conference
-acceptance or independent human validation. Reproduction instructions and
-evidence accompany the submission.
-
-{\small\bibliographystyle{ieeenat_fullname}\bibliography{references,software}}
-
-\appendix
 \section{Initial Study Reproduction Details}
 \label{app:reproduce}
 \paragraph{Generation.}
@@ -481,4 +492,11 @@ include late commands in lag to expose endpoint delay. The earlier
 success-only lag describes responses meeting the deadline. Neither
 median includes missing commands. The added availability and
 reference-text checks are post hoc analyses of the same trials.
+\paragraph{Additional experiments.}
+Run \texttt{endpoint.py}, \texttt{endpoint\_report.py},
+\texttt{jitter.py}, \texttt{cues.py}, \texttt{check\_endpoint.py},
+\texttt{phrases.py} and \texttt{phrase\_report.py}.
+The archive includes final transcripts, delivery times, selected
+clip paths, jitter counts and the development grid. The endpoint
+study is separate from the original Vosk controller replay.
 \end{document}

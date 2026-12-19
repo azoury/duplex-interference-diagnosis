@@ -1,0 +1,52 @@
+\subsection{Triggering before finalization}
+Does the lost availability change a decision? Consider a literal
+stop trigger that acts on the first occurrence of the whole word,
+either in any partial or final result, or only in finals. In the
+32 zero-gap recorded mixtures, default Vosk would meet the deadline
+on 26 versus zero trials. These positive-only trials cannot reveal
+false alarms. We therefore add two controls.
+
+\paragraph{Pauses within a sequence.}
+We reserve 20 other speaker IDs from the same mini corpus,
+excluding all IDs used in the first probe. For each we splice
+that person's go and right with 80\,ms between them, then add
+100 or 550\,ms of silence before either stop or yes. This yields
+80 command sequences, with one positive and one negative per
+speaker and pause. We count a nonempty final before last-word
+onset as a split, regardless of the eventual trigger. A stop before
+that onset is early. The upper bound remains 1.5\,s after word end
+including the modeled tail. The split measure concerns the recorded
+sequence and need not correspond to a perceptually wrong boundary.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Vosk & Pause (ms)& Any & Final & Split\\
+\midrule
+Default &100&17&16&4\\
+Short &100&18&17&10\\
+Default &550&17&17&8\\
+Short &550&17&17&16\\
+\bottomrule
+\end{tabular*}
+\caption{Timely triggers on 20 positive sequences per row using
+any hypothesis or finals only. Splits use all 40 sequences per row.
+Each negative and positive pair shares its prefix.}
+\label{tab:phrases}
+\end{table}
+
+No early or late triggers occur and the yes controls produce no
+false triggers. All remaining positive failures are misses.
+Table~\ref{tab:phrases} shows little gain from partials when
+silence follows the command. Short endpointing increases the
+split count at both pauses. These are paired descriptive counts,
+not 80 independent speakers or spontaneous instructions.
+
+\paragraph{When another voice says stop.}
+In 36 synthetic hold trials of the boundary study below, the
+competitor explicitly says stop and the target never does.
+Both ungated keyword readouts falsely trigger on 12 trials
+within the observation window. Shorter waits cannot resolve
+whose command was heard. The simple keyword tests are separate
+from the learned policy.

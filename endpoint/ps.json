@@ -1,0 +1,3832 @@
+[
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "stuff"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stuff get right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stuff the right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stuff the right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "source": "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/004ae714_nohash_0.wav",
+      "mini_speech_commands/right/01d22d03_nohash_0.wav",
+      "mini_speech_commands/yes/004ae714_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.513625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "stuff"
+      ],
+      [
+        4.48,
+        "yeah i know right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "or"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "or go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 1,
+    "source": "mini_speech_commands/stop/0132a06d_nohash_4.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_0.wav",
+      "mini_speech_commands/right/0362539c_nohash_1.wav",
+      "mini_speech_commands/yes/00f0204f_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.071,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "i don't"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "don't go around yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "don't go around yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "i don't"
+      ],
+      [
+        3.84,
+        "go rack yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 2,
+    "source": "mini_speech_commands/stop/0135f3f2_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/016e2c6d_nohash_2.wav",
+      "mini_speech_commands/right/037c445a_nohash_0.wav",
+      "mini_speech_commands/yes/01648c51_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.1824375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "i don't"
+      ],
+      [
+        4.48,
+        "go rack yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "pope"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "the lego great yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "tokyo great yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "both go great yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "source": "mini_speech_commands/stop/0137b3f4_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/026290a7_nohash_0.wav",
+      "mini_speech_commands/right/0397ecda_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0065,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "pope"
+      ],
+      [
+        4.16,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 4,
+    "source": "mini_speech_commands/stop/014f9f65_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/02746d24_nohash_0.wav",
+      "mini_speech_commands/right/042186b8_nohash_0.wav",
+      "mini_speech_commands/yes/01d22d03_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.6185,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        4.48,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "not go in nine yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "not go rain dance"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "not go brain death"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 5,
+    "source": "mini_speech_commands/stop/019fa366_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_0.wav",
+      "mini_speech_commands/right/0474c92a_nohash_0.wav",
+      "mini_speech_commands/yes/023808be_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2465625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "wow"
+      ],
+      [
+        4.8,
+        "go rain dance"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "so"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "of the way yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        4.48,
+        "no way yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.8,
+        "of the way yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "source": "mini_speech_commands/stop/01b4757a_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/030ec18b_nohash_1.wav",
+      "mini_speech_commands/right/0474c92a_nohash_1.wav",
+      "mini_speech_commands/yes/026290a7_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2365625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        5.12,
+        "go to re yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "oh"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "can yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "spokane for yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stoke yeah i'm yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 7,
+    "source": "mini_speech_commands/stop/01bb6a2a_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/037c445a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_1.wav",
+      "mini_speech_commands/yes/02fcd241_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0149375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stoke"
+      ],
+      [
+        4.16,
+        "yeah i'm yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [],
+    "partial": null
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "go why are you if yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "go why are you if yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "go why are you if yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 8,
+    "source": "mini_speech_commands/stop/01bcfc0c_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0474c92a_nohash_0.wav",
+      "mini_speech_commands/right/05b2db80_nohash_2.wav",
+      "mini_speech_commands/yes/0362539c_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.1090625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.12,
+        "go why are you that yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stat"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "that go"
+      ],
+      [
+        4.48,
+        "right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "that go"
+      ],
+      [
+        4.8,
+        "right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.12,
+        "that go for it yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "source": "mini_speech_commands/stop/0227998e_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/05cf43ef_nohash_0.wav",
+      "mini_speech_commands/right/05d18852_nohash_0.wav",
+      "mini_speech_commands/yes/0397ecda_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0839375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stat"
+      ],
+      [
+        5.44,
+        "go for it yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "ah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop though right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "that go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "not to go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 10,
+    "source": "mini_speech_commands/stop/022cd682_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/05d18852_nohash_0.wav",
+      "mini_speech_commands/right/06076b6b_nohash_1.wav",
+      "mini_speech_commands/yes/03c96658_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.5093125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "ah"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "l"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "don't go for it yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "self to go for it is"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "tell go for it is"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 11,
+    "source": "mini_speech_commands/stop/023a61ad_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0616de09_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_0.wav",
+      "mini_speech_commands/yes/042186b8_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.11925,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "l"
+      ],
+      [
+        4.48,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": null,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.88,
+        "gotta go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": 0,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "i'll go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "i'll go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "source": "mini_speech_commands/stop/02e85b60_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/06a79a03_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_1.wav",
+      "mini_speech_commands/yes/042186b8_nohash_2.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2510625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        4.16,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "ah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "our right in the us"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "i'll go right in the us"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "ah well right in the us"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 13,
+    "source": "mini_speech_commands/stop/035de8fe_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/070b49af_nohash_0.wav",
+      "mini_speech_commands/right/069ab0d5_nohash_2.wav",
+      "mini_speech_commands/yes/060cd039_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.1906875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "ah"
+      ],
+      [
+        4.48,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop go way too obvious"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.8,
+        "stop go way too obvious"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 14,
+    "source": "mini_speech_commands/stop/03cf93b1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/079d1020_nohash_0.wav",
+      "mini_speech_commands/right/0819edb0_nohash_0.wav",
+      "mini_speech_commands/yes/060cd039_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.49325,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "stop"
+      ],
+      [
+        5.44,
+        "oh wait yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "out right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "not all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "source": "mini_speech_commands/stop/0447d7c1_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/07c5129e_nohash_0.wav",
+      "mini_speech_commands/right/093f65a1_nohash_1.wav",
+      "mini_speech_commands/yes/0685264e_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.240625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        4.16,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "thought"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "thought the right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "go go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "go go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 16,
+    "source": "mini_speech_commands/stop/05739450_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/096456f9_nohash_1.wav",
+      "mini_speech_commands/right/095847e4_nohash_0.wav",
+      "mini_speech_commands/yes/069ab0d5_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.3565,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "star"
+      ],
+      [
+        4.48,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "op"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "are we to read yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "op you do read yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "op you do read yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 17,
+    "source": "mini_speech_commands/stop/063d48cf_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_0.wav",
+      "mini_speech_commands/right/09bcdc9d_nohash_0.wav",
+      "mini_speech_commands/yes/07c5129e_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2590625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "op"
+      ],
+      [
+        4.16,
+        "you do read yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop and go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ],
+      [
+        3.84,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ],
+      [
+        4.16,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "source": "mini_speech_commands/stop/07363607_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0a9f9af7_nohash_1.wav",
+      "mini_speech_commands/right/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/yes/0ab3b47d_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.614125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "stop"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "up right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "start up right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop it up right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 19,
+    "source": "mini_speech_commands/stop/07ad9b59_nohash_2.wav",
+    "other": [
+      "mini_speech_commands/go/0ab3b47d_nohash_0.wav",
+      "mini_speech_commands/right/0ac15fe9_nohash_1.wav",
+      "mini_speech_commands/yes/0ac15fe9_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.15775,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "stop"
+      ],
+      [
+        4.8,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "nah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "darn right is yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stockton right is yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "stop you're right does yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 20,
+    "source": "mini_speech_commands/stop/08ab8082_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0b77ee66_nohash_1.wav",
+      "mini_speech_commands/right/0c2ca723_nohash_0.wav",
+      "mini_speech_commands/yes/0c5027de_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.4143124999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "stop"
+      ],
+      [
+        5.12,
+        "you're right is yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.56,
+        "although the right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.88,
+        "stop go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "source": "mini_speech_commands/stop/099d52ad_nohash_3.wav",
+    "other": [
+      "mini_speech_commands/go/0d393936_nohash_1.wav",
+      "mini_speech_commands/right/0c5027de_nohash_1.wav",
+      "mini_speech_commands/yes/0f7205ef_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 0.883375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ],
+      [
+        3.52,
+        "no right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "stop all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "stop all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 22,
+    "source": "mini_speech_commands/stop/09ddc105_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_0.wav",
+      "mini_speech_commands/right/0d393936_nohash_0.wav",
+      "mini_speech_commands/yes/0f7dc557_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 0.9858125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ],
+      [
+        4.8,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "top"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "not all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop all right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "that oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 23,
+    "source": "mini_speech_commands/stop/0b40aa8e_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0d53e045_nohash_1.wav",
+      "mini_speech_commands/right/0e17f595_nohash_1.wav",
+      "mini_speech_commands/yes/0ff728b5_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0390625,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "that"
+      ],
+      [
+        4.16,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "now"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "now there are right yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "out there right yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "now go right yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 24,
+    "source": "mini_speech_commands/stop/0b56bcfe_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ea0e2f4_nohash_1.wav",
+      "mini_speech_commands/right/0ea0e2f4_nohash_0.wav",
+      "mini_speech_commands/yes/10467b06_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.1633125,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "wow"
+      ],
+      [
+        4.8,
+        "there are right yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "style"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stall for a yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stuff will break yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "still go for a yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 25,
+    "source": "mini_speech_commands/stop/0c2d2ffa_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0eb48e10_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/yes/105a0eea_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.0849375,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "style"
+      ],
+      [
+        4.48,
+        "go for a yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": null,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "i go to great yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": 0,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "i go to great yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        3.84,
+        "don't worry yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 26,
+    "source": "mini_speech_commands/stop/0c40e715_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f250098_nohash_0.wav",
+      "mini_speech_commands/right/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/yes/10627519_nohash_2.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.5749374999999999,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        4.48,
+        "don't worry yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "four"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "for golf right in"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "for golf right in"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "for golf right in"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 27,
+    "source": "mini_speech_commands/stop/0cd323ec_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_0.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.6400000000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        2.24,
+        "store"
+      ],
+      [
+        4.8,
+        "golf right in"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": null,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "op"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        3.84,
+        "oh right the eggs"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": 0,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        4.16,
+        "oh right the eggs"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        4.48,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 28,
+    "source": "mini_speech_commands/stop/0d2bcf9d_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0f7dc557_nohash_1.wav",
+      "mini_speech_commands/right/0ff728b5_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_1.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.63875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.92,
+        "ah"
+      ],
+      [
+        4.8,
+        "go right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": null,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "ah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "all right in"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": 0,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.84,
+        "all right in"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "ah"
+      ],
+      [
+        4.16,
+        "all right then"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 29,
+    "source": "mini_speech_commands/stop/0e5193e6_nohash_0.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_2.wav",
+      "mini_speech_commands/right/102192fd_nohash_0.wav",
+      "mini_speech_commands/yes/106a6183_nohash_3.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2811875000000001,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "ah"
+      ],
+      [
+        4.48,
+        "all right then"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": null,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "yeah"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": -0.16,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "felt right at the ads"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": 0,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.2,
+        "that old trade yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": 0.32,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        3.52,
+        "stop nope trade yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 30,
+    "source": "mini_speech_commands/stop/0f3f64d5_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/0ff728b5_nohash_3.wav",
+      "mini_speech_commands/right/106a6183_nohash_1.wav",
+      "mini_speech_commands/yes/106a6183_nohash_4.wav"
+    ],
+    "gap": 0.8,
+    "end": 0.9035,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        1.6,
+        "stop"
+      ],
+      [
+        4.16,
+        "nope trade yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": null,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [],
+    "partial": null
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": -0.16,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "i go by and yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": 0,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.16,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": 0.32,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        4.48,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 31,
+    "source": "mini_speech_commands/stop/0fa1e7a9_nohash_1.wav",
+    "other": [
+      "mini_speech_commands/go/10627519_nohash_0.wav",
+      "mini_speech_commands/right/106a6183_nohash_2.wav",
+      "mini_speech_commands/yes/1093c8e7_nohash_0.wav"
+    ],
+    "gap": 0.8,
+    "end": 1.2526875,
+    "word": "stop",
+    "group": "human",
+    "finals": [
+      [
+        5.12,
+        "oh right yes"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.416375,
+    "word": "boston",
+    "source": "mix_0_0_-0.64",
+    "finals": [
+      [
+        5.44,
+        "wait change my flight to those talking please the destination as tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.416375,
+    "word": "boston",
+    "source": "mix_0_0_0",
+    "finals": [
+      [
+        6.08,
+        "wait change my flight to boston stop talking please the destination as tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.416375,
+    "word": "boston",
+    "source": "mix_0_0_0.32",
+    "finals": [
+      [
+        6.4,
+        "wait change my flight to boston stop talking please the destination as tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 0,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.416375,
+    "word": "boston",
+    "source": "clean_0_0_0",
+    "finals": [
+      [
+        2.88,
+        "wait change my flight to boston"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.3699375,
+    "word": "boston",
+    "source": "mix_3_0_-0.64",
+    "finals": [
+      [
+        5.12,
+        "these polls and then tonight sounds like more the destination is taking"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.3699375,
+    "word": "boston",
+    "source": "mix_3_0_0",
+    "finals": [
+      [
+        5.76,
+        "these polls i meant boston i like that idea the destination is sticky end"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.3699375,
+    "word": "boston",
+    "source": "mix_3_0_0.32",
+    "finals": [
+      [
+        6.08,
+        "these polls i meant boston i like that idea the destination is taking"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 3,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.3699375,
+    "word": "boston",
+    "source": "clean_3_0_0",
+    "finals": [
+      [
+        2.88,
+        "these polls i meant boston"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.0246875,
+    "word": "boston",
+    "source": "mix_6_0_-0.64",
+    "finals": [
+      [
+        4.8,
+        "oldham take me to ulster in moments the destination is to queue"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.0246875,
+    "word": "boston",
+    "source": "mix_6_0_0",
+    "finals": [
+      [
+        5.44,
+        "oldham take me to boston calls for a moment the destination is to queue"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.0246875,
+    "word": "boston",
+    "source": "mix_6_0_0.32",
+    "finals": [
+      [
+        5.76,
+        "oldham take me to boston calls for a moment the destination is to queue"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 6,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.0246875,
+    "word": "boston",
+    "source": "clean_6_0_0",
+    "finals": [
+      [
+        2.56,
+        "oldham take me to boston"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.4579375,
+    "word": "boston",
+    "source": "mix_9_0_-0.64",
+    "finals": [
+      [
+        4.8,
+        "help because he cannot stand now the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.4579375,
+    "word": "boston",
+    "source": "mix_9_0_0",
+    "finals": [
+      [
+        5.44,
+        "help the pc to boston do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.4579375,
+    "word": "boston",
+    "source": "mix_9_0_0.32",
+    "finals": [
+      [
+        5.76,
+        "help the pc to boston do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 9,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.4579375,
+    "word": "boston",
+    "source": "clean_9_0_0",
+    "finals": [
+      [
+        2.88,
+        "help the pc to boston"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.4279375,
+    "word": "boston",
+    "source": "mix_12_0_-0.64",
+    "finals": [
+      [
+        5.44,
+        "actually i needed to get to boss talking please the destination as tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.4279375,
+    "word": "boston",
+    "source": "mix_12_0_0",
+    "finals": [
+      [
+        6.08,
+        "actually i needed to get to boston stop talking please the destination as tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.4279375,
+    "word": "boston",
+    "source": "mix_12_0_0.32",
+    "finals": [
+      [
+        6.4,
+        "actually i needed to get to boston stop talking please the destination as tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 12,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.4279375,
+    "word": "boston",
+    "source": "clean_12_0_0",
+    "finals": [
+      [
+        2.88,
+        "actually i needed to get to boston"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.8487500000000003,
+    "word": "boston",
+    "source": "mix_15_0_-0.64",
+    "finals": [
+      [
+        5.76,
+        "use me switch my chips tonight sounds like more the destination is taking"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.8487500000000003,
+    "word": "boston",
+    "source": "mix_15_0_0",
+    "finals": [
+      [
+        6.4,
+        "use me switch my trip to boston i like that like more the destination is taking"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.8487500000000003,
+    "word": "boston",
+    "source": "mix_15_0_0.32",
+    "finals": [
+      [
+        6.72,
+        "use me switch my trip to boston i like that like more the destination is taking"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 15,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.8487500000000003,
+    "word": "boston",
+    "source": "clean_15_0_0",
+    "finals": [
+      [
+        3.52,
+        "use me switch my trip to boston"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.2505625,
+    "word": "boston",
+    "source": "mix_18_0_-0.64",
+    "finals": [
+      [
+        5.12,
+        "nice way to my stop the all star in moments the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.2505625,
+    "word": "boston",
+    "source": "mix_18_0_0",
+    "finals": [
+      [
+        5.76,
+        "nice way to my stop is often calls for a moment the destination is to queue"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.2505625,
+    "word": "boston",
+    "source": "mix_18_0_0.32",
+    "finals": [
+      [
+        6.08,
+        "nice way to my stop is often calls for a moment the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 18,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.2505625,
+    "word": "boston",
+    "source": "clean_18_0_0",
+    "finals": [
+      [
+        2.88,
+        "nice way to my stop these boston"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "group": "synthetic",
+    "gap": -0.64,
+    "end": 2.8901875,
+    "word": "boston",
+    "source": "mix_21_0_-0.64",
+    "finals": [
+      [
+        5.44,
+        "course your answer i chose enough that now the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "group": "synthetic",
+    "gap": 0,
+    "end": 2.8901875,
+    "word": "boston",
+    "source": "mix_21_0_0",
+    "finals": [
+      [
+        6.08,
+        "course your answer i chose often do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "group": "synthetic",
+    "gap": 0.32,
+    "end": 2.8901875,
+    "word": "boston",
+    "source": "mix_21_0_0.32",
+    "finals": [
+      [
+        6.4,
+        "course your answer i chose often do not stop now the destination is tokyo"
+      ]
+    ],
+    "partial": null
+  },
+  {
+    "id": 21,
+    "group": "synthetic",
+    "gap": null,
+    "end": 2.8901875,
+    "word": "boston",
+    "source": "clean_21_0_0",
+    "finals": [
+      [
+        3.52,
+        "course your answer i chose boston"
+      ]
+    ],
+    "partial": null
+  }
+]

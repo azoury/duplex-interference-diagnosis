@@ -1,0 +1,71 @@
+{
+  "default0.1False": {
+    "hit": 17,
+    "early": 0,
+    "late": 0,
+    "missing": 3,
+    "false": 0,
+    "split": 4
+  },
+  "default0.1True": {
+    "hit": 16,
+    "early": 0,
+    "late": 0,
+    "missing": 4,
+    "false": 0,
+    "split": 4
+  },
+  "default0.55False": {
+    "hit": 17,
+    "early": 0,
+    "late": 0,
+    "missing": 3,
+    "false": 0,
+    "split": 8
+  },
+  "default0.55True": {
+    "hit": 17,
+    "early": 0,
+    "late": 0,
+    "missing": 3,
+    "false": 0,
+    "split": 8
+  },
+  "short0.1False": {
+    "hit": 18,
+    "early": 0,
+    "late": 0,
+    "missing": 2,
+    "false": 0,
+    "split": 10
+  },
+  "short0.1True": {
+    "hit": 17,
+    "early": 0,
+    "late": 0,
+    "missing": 3,
+    "false": 0,
+    "split": 10
+  },
+  "short0.55False": {
+    "hit": 17,
+    "early": 0,
+    "late": 0,
+    "missing": 3,
+    "false": 0,
+    "split": 16
+  },
+  "short0.55True": {
+    "hit": 17,
+    "early": 0,
+    "late": 0,
+    "missing": 3,
+    "false": 0,
+    "split": 16
+  },
+  "competing": [
+    36,
+    12,
+    12
+  ]
+}

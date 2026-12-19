@@ -1,15 +1,18 @@
-No request in the boundary mixtures produced a finalized word early
-enough for timely interruption (72 trials from eight requests).
-A dual path preserves the incremental policy's simulated
-55.6\% timely-stop rate while recording finalized words
-separately. With 640\,ms of injected delivery delay it retains 69.9\%
-of target cities versus 49.5\% for immediate admission. A grace
-window matched to that known delay retains 69.0\% with substantially
-less leakage (0.9 versus 45.8\%). With natural
-delivery, however, joint action and city success changes by $-0.46$
-percentage points and competitor leakage rises. An exploratory
-0.50 record cutoff removes the Tokyo marker but increases clean
-word error from 25.0 to 33.1\% relative to the default dual path.
-These measurements
-identify a deadline constraint and show why stable retention alone
-cannot establish robust speaker selection.
+Can a following voice prevent a timely interruption even without
+acoustic overlap? We pair 32 recorded stop commands with competing
+speech at four offsets. With no gap, nonempty final results within
+the simulated deadline fall from 32 to zero for Vosk and from 30
+to four for PocketSphinx. Vosk eventually recognizes stop in 25
+of those mixtures. Shortening its endpoint silence requirements
+restores 19 timely outputs, only 15 of which contain stop.
+Acting on partials recovers 26 timely triggers under the default
+setting. In spliced sequences from 20 other speakers, shortening
+the silence requirement increases within-sequence splits.
+We separately replay variable delivery delays on 216 scripted
+mixtures, 72 with overlap. A timestamp-adaptive window achieves
+54.4\% joint success requiring a correct action and target city
+without a competing city, versus 30.6\% for development-selected
+word coverage. This gap largely disappears at a post hoc speaker
+threshold. No controller solves both sides of any of 108
+opposite-label enrollment pairs. We identify a configuration-dependent
+deadline failure and distinguish it from lexical and identity errors.

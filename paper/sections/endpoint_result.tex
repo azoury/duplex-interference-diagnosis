@@ -1,0 +1,24 @@
+\paragraph{Following speech can delay a correct word.}
+Figure~\ref{fig:endpoints} and Table~\ref{tab:endpoints} show that
+a zero gap, with no simultaneous samples, reduces timely nonempty
+finals from 32 to zero for default Vosk and from 30 to four for
+PocketSphinx. The matched changes are 32 and 26 losses with no gains
+(two-sided exact sign tests on discordant pairs, both $p<10^{-6}$,
+exploratory). PocketSphinx returns only six correct clean commands
+by deadline. Its availability cannot be interpreted as reliable
+lexical recognition. For default Vosk at zero gap, 25 recordings
+eventually contain the correct final word and 26 already show it
+in a partial or final hypothesis by deadline. The absence of timely
+finals does not imply absence of timely lexical evidence.
+
+\paragraph{The endpoint setting matters.}
+Shortening Vosk silence requirements raises zero-gap availability
+to 19/32 and timely stop matches to 15/32. At 800\,ms the short
+setting reaches 32/32 and 28/32 respectively. The long setting
+loses half the clean deadlines. No setting dominates all possible
+costs: these isolated commands cannot reveal false splits within
+long requests. In a separate equal-gain rerun of eight synthetic
+requests, default Vosk and PocketSphinx each return eight timely
+clean finals and none at $-640$, 0 or 320\,ms. Short Vosk recovers
+two at 320\,ms. The magnitude depends on speech material, gap
+and endpoint configuration.
