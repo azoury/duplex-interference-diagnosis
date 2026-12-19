@@ -1,0 +1,118 @@
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Trigger & Early & Timely & Late & Miss & False\\
+\midrule
+Clock &94&942&0&64&83\\
+Final &10&27&78&985&7\\
+First &160&914&3&23&252\\
+Wait &129&934&6&31&193\\
+Carry &129&942&6&23&252\\
+Dwell &128&933&7&32&192\\
+Stable &122&939&7&32&187\\
+Two &91&932&22&55&78\\
+Content &138&930&5&27&136\\
+Confirmed &94&958&12&36&99\\
+\bottomrule
+\end{tabular*}
+\caption{SID-Bench English. The first four columns partition 1,100
+break clips. False counts triggers on 500 non-break clips. Carry
+allows a queued Wait to execute one tick beyond the recording.}
+\label{tab:sid}
+\end{table}
+Table~\ref{tab:sid} exposes a censoring effect. Wait removes
+59 of the 65 false alarms removed by Stable relative to First.
+Every one returns if queued actions survive clip end (Carry).
+This intervention changes only the scheduler, with no extra
+recognition. The median durations are 3.84 and 0.768\,s for
+positive and negative clips. Even Clock beats Stable on both
+counts. Among clips lasting at least 1.6\,s, First, Wait and
+Stable each fire on 22 of just 27 negatives. Duration filtering
+also changes the population.
+
+Stable gains seven timely cases and loses two versus Wait
+($+0.45$ percentage points, 95\% interval $[-0.08,1.02]$).
+False triggers fall by six ($-1.2$ points, $[-2.14,-0.38]$).
+We resample 263 filename groups with replacement 4,000 times
+and recompute paired rate differences (percentile intervals).
+Groups use the G field when present, otherwise the first six
+characters before the first underscore. These approximate source
+clusters do not certify speaker independence. Among issued
+decisions, first tokens disagree with the last visible hypothesis
+on 288/1,262 Wait versus 199/1,255 Stable trials. Persistence can
+reduce revisions without establishing correctness. Confirmed
+makes more timely decisions than Two but also more false stops.
+
+\subsection{Do the gains survive continued decoding?}
+We append six 160-ms blocks of digital silence to all 500 negatives
+and the first 128 positives after shuffling with Python seed 71.
+The original last block remains intact. This changes the opportunity
+to act without adding lexical input. We score each rerun twice,
+cutting off immediately before padding or retaining all six updates.
+This pairing matters because 62 of 628 original frame sequences
+differed across separate decoder runs. Raw-count differences from
+Table~\ref{tab:sid} therefore need not reflect padding.
+
+\paragraph{Learned control.}
+For an exploratory check, we fit a logistic regression on word
+unigram and bigram TF--IDF features (L2 penalty, $C=1$) in five
+GroupKFold folds using the filename groups above. Training uses
+distinct nonempty hypotheses per training clip, each assigned the
+clip label and weighted by the reciprocal of their count. We fit
+the vocabulary within folds on unpadded speech. We compare the
+first nonempty hypothesis scoring at least 0.5 (LR), waiting one
+update (LR-W), and requiring two consecutive positive updates
+(LR-C). These models reuse SID evaluation labels across folds.
+They are diagnostic controls, not external test results.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Timely / 128}&\multicolumn{2}{c}{False / 500}\\
+Gate & Cut & Extend & Cut & Extend\\
+\midrule
+First &109&110&255&381\\
+Wait &112&113&197&381\\
+Stable &113&114&189&380\\
+Two &109&110&79&106\\
+Confirmed &115&116&99&217\\
+LR &110&111&163&270\\
+LR-W &112&113&128&270\\
+LR-C &112&113&118&262\\
+\bottomrule
+\end{tabular*}
+\caption{Paired truncation and silence extension. Each row uses
+the same decoder trace for both endpoints.}
+\label{tab:extend}
+\end{table}
+
+The false-trigger advantage of Stable over First shrinks from
+66 to one, and LR-C over LR from 45 to eight
+(Table~\ref{tab:extend}). Wait cannot suppress a decision once
+another update is guaranteed. Additional silence also releases
+previously unseen words, raising First by 126 false triggers.
+The Two rule retains a lower false count. Padding is a stress
+test of event availability. It cannot determine a false-stop
+rate per hour of conversation or model a subsequent speaker.
+
+\paragraph{Sensitivity and replication.}
+Among 500 negative clips, seven First, six Wait and six Stable
+binary outcomes differed between the original run and the cut
+rerun. Within the paired rerun, the reduction in the First minus
+Stable false-trigger gap is 13.0 percentage points (95\% interval
+10.5 to 15.5, resampling 147 negative filename groups). All
+paired outcomes for a group are drawn together.
+
+For an independent check we stream each negative through a
+fresh PocketSphinx 5.1.1 decoder, querying its best hypothesis
+at the same boundaries without endpoint resets or forced finals.
+First fires on 492 clips both before and after padding.
+Wait moves from 489 to 492 and Stable from 423 to 492.
+The First minus Stable gap contracts by 13.8 points
+(95\% interval 11.2 to 16.7). Unlike Vosk, waiting alone
+accounts for only three of the original 69 avoided triggers.
+Thus the sensitivity to truncation replicates, but its decomposition
+depends on decoder behavior (Fig.~\ref{fig:checks}). This replication
+uses only negatives and does not assess recall.

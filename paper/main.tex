@@ -8,7 +8,7 @@
 \def\confName{Course Research Paper}
 \def\confYear{2026}
 
-\title{When Words Arrive Late: Endpointing and Delivery Delays\\in Full-Duplex Interruption Control}
+\title{Who Said Stop? Separating Evidence Timing and Speaker Attribution\\in Full-Duplex Interruption Control}
 \author{Liuxu Zhou\\Beijing University of Posts and Telecommunications}
 \begin{document}
 \maketitle
@@ -47,12 +47,17 @@ specified committed output tail. It evaluates the interruption controller; it
 does not generate or evaluate a complete assistant answer. This separation makes
 interfaces observable while bounding the interpretation of the results.
 
-We ask whether a following voice prevents a final result from
-arriving in time even without overlap. We vary endpoint settings
-and inter-speaker gaps on recorded commands, then use a separate
-controller experiment to distinguish delayed delivery from failure
-to recognize target content. We compare word coverage with an
-adaptive window under variable delay. Code and observations are at
+We test three ways that offline estimates of interruption
+behavior can change.
+First, a following voice can delay finalization even at zero overlap.
+Second, waiting for a stable first word may merely eliminate short
+clips from consideration. We isolate that effect by delaying the
+same first emission by one update on SID-Bench. Third, the person
+who spoke most need not own a command. We score these distinct
+targets on AMI meetings and reciprocal two-speaker mixtures.
+The latter hold audio fixed as the enrolled user changes, then
+reverse which speaker gives the command. We also examine delivery
+delay in a scripted controller. Code and observations are at
 \url{https://github.com/azoury/duplex-interference-diagnosis}.
 \section{Related Work}
 \paragraph{Concurrent speech and target selection.}
@@ -101,9 +106,69 @@ The partial trigger below requires one recognized command word,
 whereas HiThink Turn learns when a prefix expresses sufficient
 intent~\cite{hithink}.
 
+\paragraph{Stability and personalized keywords.}
+McGraw and Gruenstein~\cite{stability} estimate whether a prefix
+will persist as more speech arrives. We ask how much of a change
+in decision counts can arise when the next update never arrives.
+Yang et al.~\cite{personal} jointly train keyword and speaker
+verification tasks. We freeze both components and measure the
+interaction between speaking order and the audio interval
+supplied to verification. This is an evaluation contribution.
+
 \input{sections/endpoint}
 \input{sections/phrases}
-\section{Controller Testbed and Data}
+\input{sections/field}
+\paragraph{From gates to a scripted controller.}
+A separate replay (Appendix~\ref{app:ctrl}) tests what happens
+after a decoder update exists. On 216 synthetic mixtures with
+variable delivery delay, a timestamp-adaptive gate achieves
+54.4\% correct action with the requested city retained and no
+competitor city, versus 30.6\% for a word-span rule. This gap
+disappears under a post hoc change in speaker threshold. On
+108 opposite-label pairs no tested controller gets both
+registrations right on any pair. Such failures
+motivate evaluating both decisions on identical input.
+
+\section{Limitations}
+The study evaluates a specific small controller, not an end-to-end full-duplex
+speech LLM. Initial diagnostic speech is synthesized with scripted intent labels, four test
+voices, a fixed competing phrase, and nine first-clause template families. Some
+voice-pair and onset choices are coupled. Template-disjoint splitting does not
+make this an open-domain intent benchmark. The human-read check adds background
+acoustic variation but not human interruption judgments or natural multi-party
+interaction. The separate AMI probe uses headset mixes without
+human judgments of interruption intent. There is no device echo,
+dynamic user registration or generated-answer evaluation.
+
+The admission heuristic does not separate sources. Its cumulative hypotheses
+may contain earlier competitor words, and its activity condition can suppress
+delayed ASR updates. Reference substitutions are privileged and may change
+timing; their rescues cannot uniquely identify internal causes. The learned
+classifier is a limited comparator and fails a reference-swap command phrase.
+Bootstrap intervals describe this finite design, not generalization over
+languages, readers, devices, or template populations. Exploratory timing
+results are kept separate from the original primary comparisons.
+
+Finally, logical update times omit processing backlog. Real-time-factor averages
+and fixed-tail timing cannot substitute for actual hardware playback tests.
+Improving an input-content audit does not establish a better conversational
+experience. A broader claim would require stronger policies, diverse natural
+speech, and actual closed-loop answer evaluation.
+
+
+\section{Conclusion}
+\input{sections/end}
+\paragraph{AI assistance and reproducibility.}
+ARIS's Codex workflows~\cite{aris} assisted research organization, implementation,
+review, and writing. Our measurements come from saved experimental
+outputs. Review records are same-family provisional checks, not conference
+acceptance or independent human validation. Reproduction instructions and
+evidence accompany the submission.
+
+{\small\bibliographystyle{ieeenat_fullname}\bibliography{references,software}}
+
+\appendix
+\section{Controller Testbed and Data}\label{app:ctrl}
 \subsection{Observable controller}
 Figure~\ref{fig:pipeline} shows the processing path. Vosk version 0.3.45 with
 \texttt{vosk-model-small-en-us-0.15} incrementally recognizes 16-kHz
@@ -184,44 +249,6 @@ path shares actions with Immediate and is omitted in (c).}
 \input{sections/findings}
 \input{sections/probes}
 \input{sections/variable}
-\section{Limitations}
-The study evaluates a specific small controller, not an end-to-end full-duplex
-speech LLM. Initial diagnostic speech is synthesized with scripted intent labels, four test
-voices, a fixed competing phrase, and nine first-clause template families. Some
-voice-pair and onset choices are coupled. Template-disjoint splitting does not
-make this an open-domain intent benchmark. The human-read check adds background
-acoustic variation but not human interruption judgments or natural multi-party
-interaction. There is no device echo, dynamic user registration, microphone
-recording, or generated-answer evaluation.
-
-The admission heuristic does not separate sources. Its cumulative hypotheses
-may contain earlier competitor words, and its activity condition can suppress
-delayed ASR updates. Reference substitutions are privileged and may change
-timing; their rescues cannot uniquely identify internal causes. The learned
-classifier is a limited comparator and fails a reference-swap command phrase.
-Bootstrap intervals describe this finite design, not generalization over
-languages, readers, devices, or template populations. Exploratory timing
-results are kept separate from the original primary comparisons.
-
-Finally, logical update times omit processing backlog. Real-time-factor averages
-and fixed-tail timing cannot substitute for actual hardware playback tests.
-Improving an input-content audit does not establish a better conversational
-experience. A broader claim would require stronger policies, diverse natural
-speech, and actual closed-loop answer evaluation.
-
-
-\section{Conclusion}
-\input{sections/end}
-\paragraph{AI assistance and reproducibility.}
-ARIS's Codex workflows~\cite{aris} assisted research organization, implementation,
-review, and writing. Our measurements come from saved experimental
-outputs. Review records are same-family provisional checks, not conference
-acceptance or independent human validation. Reproduction instructions and
-evidence accompany the submission.
-
-{\small\bibliographystyle{ieeenat_fullname}\bibliography{references,software}}
-
-\appendix
 \section{Initial study design}\label{app:initial}
 \subsection{Scripts, voices, and mixtures}
 Scripts contain a first clause expressing a correction, feedback, or speech to

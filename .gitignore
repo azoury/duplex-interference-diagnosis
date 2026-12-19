@@ -1,4 +1,6 @@
 .venv/
+blind*/
+paper/render/
 assets/
 data/speech/
 data/enrollment/

@@ -1,8 +1,36 @@
-# When Words Arrive Late
+# Who Said Stop? Separating Evidence Timing and Speaker Attribution in Full-Duplex Interruption Control
+
+[English PDF](paper/main.pdf) · [Field measurements](field/) · [ARIS review record](review-stage/FIELD_REVIEW.md)
+
+## Reproduce the field studies
+
+Run `python field_report.py` from the repository root with NumPy and Matplotlib to print the tables, paired comparisons and robustness checks and regenerate field.pdf and contrasts.pdf. The field directory contains numeric observations and source identifiers. No SID transcripts or meeting waveforms are distributed. These diagnostics use different labels and must not be pooled.
+
+For full CPU inference, use requirements.txt and the model preparation instructions below (Vosk small en-us 0.15 and speaker.onnx), plus assets/commands.zip. Use a clean working copy without the precomputed field JSONs to rebuild AMI. Install curl and run in this order.
+
+    python fetch_field.py
+    python fetch_field.py sid
+    python ami_fetch.py
+    python scripts/field_inputs.py
+    python sid_decode.py
+    python sid_eval.py
+    python sid_decode.py --pad
+    python sid_eval.py --pad
+    python sid_policy.py
+    python second.py
+    python ami_field.py
+    python joint.py
+    python joint.py --go-first
+    python joint.py --tail
+    python joint.py --offset
+    python check_field.py
+    python field_report.py
+
+Repeat the download step if interrupted. Expect 1,600 SID files, 16 meeting recordings, 10 eligible AMI sessions and 448 two-reader trials. Raw data and decoder caches stay under assets/field. See [SID-Bench](https://huggingface.co/datasets/kxxia/SID-bench), [AMI recordings mirror](https://huggingface.co/datasets/FluidInference/ami-corpus-mirror), [AMI annotations and licenses](https://groups.inf.ed.ac.uk/ami/download/). Credit to the AMI Consortium and the SID-Bench authors. Follow original corpus terms. AMI word-activity counts and derived window labels adapt the AMI annotations under CC BY 4.0. SID gates are descriptive and do not reproduce official benchmark metrics. The logistic regression uses exploratory five-fold cross-fitting within the English evaluation set and is unsuitable for leaderboard comparison.
 
 ## Endpointing and delivery delays
 
-[Paper](paper/main.pdf) · [Endpoint measurements](endpoint/endpoint_summary.json) · [Variable delay](endpoint/jitter.json) · [Latest venue simulation](review-stage/ENDPOINT_REVIEW.md)
+[Endpoint measurements](endpoint/endpoint_summary.json) · [Variable delay](endpoint/jitter.json) · [Earlier venue simulation](review-stage/ENDPOINT_REVIEW.md)
 
 After preparing the boundary audio with capture.py, download [TensorFlow mini Speech Commands](https://storage.googleapis.com/download.tensorflow.org/data/mini_speech_commands.zip) as assets/commands.zip (Pete Warden, Speech Commands, CC BY 4.0, original archive and licenses apply). Check its SHA-256 against endpoint/inputs.json. Run the following from the project root in the Python environment. PocketSphinx uses its packaged English model. The endpoint script creates two local copies of the Vosk model for silence perturbations.
 

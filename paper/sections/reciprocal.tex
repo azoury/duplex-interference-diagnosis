@@ -1,0 +1,85 @@
+\subsection{Reciprocal command ownership}
+We next score timing and identity jointly. In mini Speech Commands
+we take the first 64 lexicographically sorted reader IDs with all
+eight words and pair adjacent IDs. We use the last sorted recording
+per word, trimmed and scaled as in Sec.~\ref{sec:human}. For each
+reader we concatenate left, right, yes, no, up and down for enrollment.
+One person says stop and the other go, then the speakers switch words.
+The recordings can share readers with the endpoint study.
+Mixing starts at the earlier onset with no lead-in, uses equal
+active-clip RMS and ends with 2\,s of silence.
+
+At the first Vosk update containing stop (160-ms grid, partial or
+final), the controller yields only to the nearer of the two
+enrollments by cosine. A pass requires a trigger from stop onset
+through 1.5\,s after its end and correct decisions under both
+enrollments on identical audio. Ignoring enrollment cannot pass.
+Whole uses the mixture from first onset through trigger. Front
+caps this at 400\,ms. Span uses the true stop interval of the mix
+and may look ahead. Clean uses isolated stop for scoring. Both
+privileged controls retain the original trigger and neither is
+an upper bound. Requiring success again after swapping word roles
+prevents one favored voice from solving a pair.
+
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+First voice & Timely & Whole & Front & Span & Clean & Twice\\
+\midrule
+Stop &45&30&41&40&43&6 / 14\\
+Together &12&10&9&11&11&0 / 0\\
+Go &43&17&2&40&40&1 / 0\\
+\bottomrule
+\end{tabular*}
+\caption{Reciprocal trials. The leading voice starts 400\,ms
+earlier unless simultaneous. Counts use all 64 mixtures per row.
+Twice counts reader pairs passing both role assignments out of
+32 for Whole / Front.}
+\label{tab:joint}
+\end{table}
+
+The sign of the Front advantage changes with order
+(Table~\ref{tab:joint}). With stop leading, 12 trials improve and
+one regresses ($+17.2$ points, 95\% interval $[7.8,28.1]$).
+With go leading, one improves and 16 regress ($-23.4$ points,
+$[-34.4,-12.5]$). Intervals resample 32 reader pairs jointly
+across roles 10,000 times (percentile method). At simultaneous
+onset only 12 triggers are timely, so even perfect attribution
+could recover at most two more than Whole. With go first,
+the privileged span passes 40 versus 17 for Whole. This contrast
+motivates localizing the word before assigning its speaker.
+The reversed order was added after observing the stop-first
+gain. Results are exploratory and the 400-ms cap matches the
+imposed offset.
+
+\paragraph{Crossing order and window position.}
+Resampling the same reader pairs across both orders gives a
+Front-minus-Whole interaction of 40.6 points
+(stop-first minus go-first, 95\% interval $[26.6,54.7]$).
+To avoid assuming the keyword starts first we also score causal
+trailing windows ending at the trigger, truncated at mixture onset.
+For lengths 400, 640 and 800\,ms the stop-first counts are
+11, 29 and 29. Go-first gives 22, 30 and 31 and simultaneous
+onset gives 6, 8 and 11. Recent audio can include a following
+speaker or silence because recognition takes time. These windows
+approximate word location without using ground-truth boundaries.
+
+We keep Front at 400\,ms and repeat with 200 and 600\,ms
+leads on the same pairs. At 200\,ms, Whole / Front / trailing
+640\,ms pass 12/16/10 trials when stop leads and 13/5/15
+when go leads. At 600\,ms they pass 33/42/31 and 27/3/30,
+respectively (64 per cell). Thus the sign reversal persists away
+from the matched offset. This is a within-reader sensitivity
+analysis on an additional 256 mixtures, not new participants.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.98\linewidth]{figures/contrasts.pdf}
+\caption{Two sources of apparent improvement. Left, percentage
+of non-break clips on which confirmation avoids a trigger,
+using First versus Stable or LR versus LR-C for the learned gate.
+Cut and Extended use identical pre-cut audio. Right, positive
+offsets mean that the speaker saying stop starts first. Changing
+order reverses the relative performance of the two windows.}
+\label{fig:checks}
+\end{figure*}

@@ -1,0 +1,77 @@
+\section{Does confirmation buy more than time?}
+A partial can change before a command is executed. To distinguish
+confirmation from waiting, we replay all 1,600 English SID-Bench
+clips~\cite{sid} through Vosk small English 0.15, reset per file.
+Every 160\,ms (also at the last truncated block), we append the
+current partial to committed words. A natural endpoint commits
+a segment. We neither append silence nor request a forced final.
+
+\paragraph{One decision per clip.}
+We take the first trigger, even if premature. On positives it must
+fall between 50\,ms before and 1.5\,s after the annotated break.
+A trigger anywhere on a non-break clip is false. Here the clock
+measures decoder audio consumed, excluding playback and runtime.
+This diagnostic window is specific to this study. Evidence gates
+do not predict conversational intent or implement the official
+SID leaderboard score. No SID labels train these gates.
+
+\paragraph{Controls.}
+First fires at the first visible word. Wait schedules the same
+decision for the next update, even after retraction. Dwell requires
+a nonempty hypothesis on both updates. Stable additionally requires
+identical first tokens. It tests persistence of that token alone.
+Final requires a committed word. Clock ignores the signal and fires
+at 1.12\,s if the recording lasts that long. Two requires at least
+two words. Content excludes hypotheses consisting solely of a
+fixed list of English fillers and acknowledgments. Confirmed
+requires a common prefix across adjacent updates containing a
+non-excluded token. These lexical rules are exploratory.
+The exclusion list is \emph{uh, um, hmm, mm, mhm, yeah, yes,
+right, okay, ok, oh, ah, huh, yep, sure, mmm, hm}.
+
+\input{sections/timing}
+\begin{figure*}[t]
+\centering\includegraphics[width=.97\linewidth]{figures/field.pdf}
+\caption{Independent diagnostics. Left, the first trigger remains
+fixed as the scoring deadline changes. Right, a swap passes only if
+the gate accepts the more active speaker and rejects the foil on
+the same waveform. Rotated assigns references to incorrect users.
+The panels have different labels and denominators.}
+\label{fig:field}
+\end{figure*}
+
+\section{Who owns the evidence?}
+\subsection{Meeting speech with enrollment swaps}
+We take the 16 mixed-headset recordings in the AMI mirror
+(ES2004, EN2002, IS1009, TS3003, sessions a--d) and manual word
+annotations v1.6.2~\cite{amidata}. Within the first third of each
+session, we take the first five qualifying nonoverlapping 1.2-s
+blocks per person, or all available if fewer. Each needs at least
+650\,ms of annotated words and none from others. We average
+unit WeSpeaker embeddings~\cite{wespeaker} and renormalize.
+Sessions missing any of four references are excluded.
+
+\paragraph{Fixed waveform, two queries.}
+After a 1.6-s guard, we use disjoint 1.6-s windows on a 10-ms
+annotation grid. The longest word activity must reach 700\,ms
+and exceed the runner-up by at least 200\,ms. For solo speech,
+we draw a random other participant as foil. Otherwise the runner-up
+must reach 150\,ms and becomes the foil. We separate overlap
+(at least 100\,ms simultaneous activity of the top two) from
+transitions. We sample up to 40 per stratum per session with
+seed 738. The positive label denotes greater annotated activity.
+A foil can actually be speaking. Rejecting it is correct for
+this selection task only.
+
+\paragraph{What does a roster add?}
+Cosine tests a single reference. Margin subtracts the largest
+cosine to any other enrolled participant. Rank uses zero margin.
+Rotated cyclically shifts the four references before applying the
+margin gate. For cosine and margin separately we maximize the count
+of correct pairs on ES2004 subject to at most 10\% foil acceptance,
+on a 0.01 grid from $-1$ to 1, breaking ties by fewer false accepts
+then larger thresholds. This development constraint need not hold
+on new meetings. We verify disjoint participant IDs between
+development and test. The roster is extra information.
+\input{sections/roster}
+\input{sections/reciprocal}

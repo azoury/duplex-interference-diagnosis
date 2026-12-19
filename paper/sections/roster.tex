@@ -1,0 +1,40 @@
+\begin{table}[t]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Gate & Accept & Foil & Winner only & Reverse & Neither\\
+\midrule
+Cosine (0.36)&590&75&559&44&78\\
+Rank &617&86&617&86&9\\
+Margin (0.03)&601&74&601&74&37\\
+Rotated &30&182&30&182&500\\
+\bottomrule
+\end{tabular*}
+\caption{AMI test windows ($N=712$). Accept and Foil count
+positive decisions for each query. Winner only means only the designated
+winner passes, Reverse means only the foil passes, and Neither
+means neither passes. Cosine also accepts both voices on 31 windows.}
+\label{tab:ami}
+\end{table}
+
+Five sessions lack usable enrollment for at least one person
+(ES2004a, IS1009b/c, TS3003a/b). EN2002c lists three participants.
+Three sessions supply 301 development windows. Seven supply
+712 test windows from 12 participants. On development, cosine
+passes 233 pairs with 20 foil accepts and margin passes 244 with
+29. Table~\ref{tab:ami} shows the held-out tradeoff. Margin
+recovers 46 pairs and loses four relative to cosine. Only 13 of
+the gains correct double acceptance. Rank alone passes 16 more
+pairs than margin but also accepts 12 more foils.
+
+Margin versus cosine passes 258 versus 235 of 320 EN windows,
+178 versus 171 of 192 IS windows and 165 versus 153 of 200 TS
+windows. For solo, transition and overlap, the corresponding
+counts are 277/263 of 280, 112/94 of 152 and 212/202 of 280
+(Fig.~\ref{fig:field}). Under overlap, foil accepts actually
+increase from 42 to 45. A descriptive sweep choosing thresholds
+on test gives 531/456, 596/551 and 617/566 correct pairs under
+5, 10 and 15\% foil caps. These optimistic envelopes are not
+deployable estimates. With just three test groups we report the
+individual contrasts and avoid window-level significance claims.
+Enrollment selection favors meetings with early solo speech.

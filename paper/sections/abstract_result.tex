@@ -1,18 +1,19 @@
-Can a following voice prevent a timely interruption even without
-acoustic overlap? We pair 32 recorded stop commands with competing
-speech at four offsets. With no gap, nonempty final results within
-the simulated deadline fall from 32 to zero for Vosk and from 30
-to four for PocketSphinx. Vosk eventually recognizes stop in 25
-of those mixtures. Shortening its endpoint silence requirements
-restores 19 timely outputs, only 15 of which contain stop.
-Acting on partials recovers 26 timely triggers under the default
-setting. In spliced sequences from 20 other speakers, shortening
-the silence requirement increases within-sequence splits.
-We separately replay variable delivery delays on 216 scripted
-mixtures, 72 with overlap. A timestamp-adaptive window achieves
-54.4\% joint success requiring a correct action and target city
-without a competing city, versus 30.6\% for development-selected
-word coverage. This gap largely disappears at a post hoc speaker
-threshold. No controller solves both sides of any of 108
-opposite-label enrollment pairs. We identify a configuration-dependent
-deadline failure and distinguish it from lexical and identity errors.
+When a second voice enters, a missed interruption may reflect
+late evidence or attribution to the wrong user. We separate these
+errors with paired interventions on a modular controller.
+Across 32 recorded stop commands, a following voice at zero gap
+eliminates all timely Vosk finals but leaves 26 timely partial
+triggers. On 1,600 English SID-Bench clips, requiring a persistent
+first token removes 65 false triggers. Merely waiting one update
+removes 59, all of which return if queued actions survive clip
+end. On a paired rerun, extending clips with silence reduces the
+false-trigger advantage from 66 to one for Vosk and from 69
+to zero for PocketSphinx. On 712 held-out AMI
+windows a four-person margin selects
+the more active speaker and rejects a foil in 601 cases, versus
+559 for single-reference cosine. Activity alone cannot establish
+command ownership. On reciprocal mixtures from 64 readers,
+limiting attribution to the first 400\,ms improves joint success
+by 17.2 points when stop leads but reduces it by 23.4 points
+when go leads. These tests expose dependencies on recording
+boundaries and speaking order in offline interruption evaluation.
